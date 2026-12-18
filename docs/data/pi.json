@@ -1,0 +1,23 @@
+[
+  {
+    "id": "pi-01",
+    "topic": "Study plans",
+    "prompt": "Please introduce yourself. You will have 25 seconds to read the prompt and prepare, then 30 seconds to speak. Talk about your name, where you are from, and what you plan to study and why.",
+    "sampleAnswer": "Hello, my name is Lin Chen and I come from Chengdu in south-west China. I completed a bachelor's degree in environmental engineering, and I am now planning to study a master's in water resource management. I am interested in this field because my home city depends on a large river system, and I would like to help design cleaner and more reliable water supplies when I return. Thank you.",
+    "explanation": "This task is not scored, but it is sent to the institutions you apply to, so treat it as a first impression. Cover three things in order: who you are, your background, and your plan with a reason. Speak at a relaxed, steady pace and finish a few seconds before the 30-second limit. Prepare and rehearse your own version before test day so you can deliver it naturally."
+  },
+  {
+    "id": "pi-02",
+    "topic": "Career goals",
+    "prompt": "Please introduce yourself. You will have 25 seconds to read the prompt and prepare, then 30 seconds to speak. Talk about your background, your current work or study, and your goals for the next few years.",
+    "sampleAnswer": "Hi, I'm Daniel Okafor. I grew up in Lagos, Nigeria, and I have worked for four years as a software developer at a logistics company. Most of my work involves building tools that help drivers plan delivery routes. Over the next few years I want to move into data science, so I am applying for a graduate program that combines statistics and machine learning. I hope this will let me lead larger projects in the future.",
+    "explanation": "A strong introduction sounds natural rather than memorised word for word. Use simple, clear sentences and link them with time words such as 'currently', 'over the next few years' and 'in the future'. Avoid long lists of achievements; one concrete detail about your work or study is more memorable. Keep within 30 seconds: around 65 to 75 words is a comfortable length at a natural speed."
+  },
+  {
+    "id": "pi-03",
+    "topic": "Migration and work",
+    "prompt": "Please introduce yourself. You will have 25 seconds to read the prompt and prepare, then 30 seconds to speak. Talk about yourself, your interests, and why you are taking this test.",
+    "sampleAnswer": "Good morning. My name is Priya Sharma, and I am a registered nurse from Pune in India. I have spent six years working in intensive care, and outside work I enjoy hiking and volunteering at a community health clinic. I am taking this test because I am applying for registration as a nurse in Australia, where I hope to continue my career and eventually specialise in critical care education. Thank you for listening.",
+    "explanation": "State the reason for taking the test clearly, because it gives the listener context. Mentioning one personal interest makes the introduction feel human without wasting time. Open with a greeting and close with a short thank you so the recording has a clear beginning and end. Practise until you can say it smoothly without pauses longer than a second."
+  }
+]

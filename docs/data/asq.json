@@ -1,0 +1,72 @@
+[
+  {
+    "id": "asq-01",
+    "topic": "Astronomy",
+    "question": "Which planet in our solar system is closest to the Sun?",
+    "answers": ["mercury"],
+    "explanation": "Mercury is the innermost planet. One word is a complete answer; adding a full sentence only creates more chances for a pronunciation or grammar slip. Answer as soon as the recording opens."
+  },
+  {
+    "id": "asq-02",
+    "topic": "Time",
+    "question": "How many minutes are there in a quarter of an hour?",
+    "answers": ["fifteen", "15", "fifteen minutes"],
+    "explanation": "An hour has sixty minutes, so a quarter is fifteen. Number questions are common; listen for the unit asked for, in this case minutes rather than seconds."
+  },
+  {
+    "id": "asq-03",
+    "topic": "Professions",
+    "question": "What do we call a person who designs buildings and supervises their construction?",
+    "answers": ["architect", "an architect"],
+    "explanation": "An architect designs buildings. Do not confuse it with 'engineer', who focuses on structural calculations, or 'builder', who carries out the construction. Answering 'an architect' or just 'architect' both earn the mark."
+  },
+  {
+    "id": "asq-04",
+    "topic": "Biology",
+    "question": "Which organ pumps blood around the human body?",
+    "answers": ["heart", "the heart"],
+    "explanation": "The heart circulates blood. Basic biology and anatomy questions appear frequently; build a list of common organs and their functions as part of your vocabulary practice."
+  },
+  {
+    "id": "asq-05",
+    "topic": "Geometry",
+    "question": "How many sides does a hexagon have?",
+    "answers": ["six", "6"],
+    "explanation": "A hexagon has six sides. Learn the shape names: triangle (three), quadrilateral (four), pentagon (five), hexagon (six), octagon (eight)."
+  },
+  {
+    "id": "asq-06",
+    "topic": "Weather",
+    "question": "What instrument is used to measure air temperature?",
+    "answers": ["thermometer", "a thermometer"],
+    "explanation": "A thermometer measures temperature. A barometer measures air pressure and an anemometer measures wind speed; these are classic distractors in your own mind, so make sure you know the difference."
+  },
+  {
+    "id": "asq-07",
+    "topic": "Calendar",
+    "question": "Which month comes immediately after September?",
+    "answers": ["october"],
+    "explanation": "October follows September. Sequence questions on days, months and seasons are quick marks if you answer immediately and clearly."
+  },
+  {
+    "id": "asq-08",
+    "topic": "Reading",
+    "question": "What is the name of the list at the back of a book that shows where topics are mentioned?",
+    "answers": ["index", "the index", "an index"],
+    "explanation": "The index lists topics alphabetically with page numbers. Do not confuse it with the contents page at the front, which lists chapters in order, or the glossary, which defines terms."
+  },
+  {
+    "id": "asq-09",
+    "topic": "Geography",
+    "question": "What do we call a large area of land with very little rainfall and few plants?",
+    "answers": ["desert", "a desert"],
+    "explanation": "A desert is defined by very low rainfall, not necessarily by heat; Antarctica is also a desert. Pronounce it DEZ-uht, stressed on the first syllable, so it is not confused with 'dessert'."
+  },
+  {
+    "id": "asq-10",
+    "topic": "Transport",
+    "question": "What do you call the document that shows the times when trains or buses leave?",
+    "answers": ["timetable", "a timetable", "schedule", "a schedule"],
+    "explanation": "In British and Australian English this is a timetable; 'schedule' is also accepted. Where two answers are possible, give one clearly rather than both."
+  }
+]

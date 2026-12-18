@@ -1,0 +1,152 @@
+[
+  {
+    "id": "rmcs-01",
+    "topic": "Octopus intelligence",
+    "passage": "Octopuses are among the most intelligent invertebrates. In laboratory tests they can solve mazes, open screw-top jars and recognise individual human keepers, sometimes squirting water at people they dislike. What makes this intelligence remarkable is how differently it is organised from our own. About two-thirds of an octopus's neurons are located not in its brain but in its eight arms. Each arm can taste, touch and respond to its surroundings with a degree of independence; an arm that has been separated from the body will still reach for food and attempt to pass it towards where the mouth would be.\n\nThis distributed nervous system may help octopuses to control arms that can bend at any point and move in almost unlimited ways, a task that would overwhelm a single central brain. Because octopuses and humans last shared a common ancestor more than five hundred million years ago, scientists see octopus intelligence as a striking example of complex minds evolving independently.",
+    "question": "What is the main point the writer makes about octopus intelligence?",
+    "options": [
+      "It is greater than that of most mammals.",
+      "It depends entirely on the arms rather than the brain.",
+      "It was inherited from a common ancestor shared with humans.",
+      "It is mainly used to recognise and avoid humans.",
+      "It developed separately from human intelligence and is organised in a very different way."
+    ],
+    "answer": 4,
+    "explanation": "(E) is correct. The passage stresses 'how differently it is organised from our own' and calls it 'a striking example of complex minds evolving independently'.\n(A) Mammals are never compared.\n(B) 'Entirely' is too strong: about two-thirds of the neurons are in the arms, so a third are elsewhere.\n(C) This is the opposite: the shared ancestor lived so long ago that intelligence evolved independently.\n(D) Recognising keepers is one small example, not the main point.\nTip: for 'main point' questions, choose the option that covers the whole passage, not one detail."
+  },
+  {
+    "id": "rmcs-02",
+    "topic": "Fast fashion",
+    "passage": "Over the past twenty years, the number of garments produced worldwide has roughly doubled, while the average number of times each item is worn before being discarded has fallen sharply. This model, known as fast fashion, relies on cheap production and rapidly changing styles that encourage frequent purchases.\n\nThe environmental costs are considerable. Producing cotton requires large quantities of water and pesticides, while synthetic fibres such as polyester are made from oil and shed tiny plastic fibres when washed. Only a small fraction of used clothing is recycled into new garments, largely because most fabrics are blends of different fibres that are difficult to separate.\n\nSome brands have responded by launching collections made from recycled materials, but critics argue that these initiatives do little to address the central problem, which is the sheer volume of clothing produced and bought. They suggest that buying fewer, higher-quality items, repairing clothes and buying second-hand would have a greater effect than any change in materials.",
+    "question": "According to the critics mentioned in the passage, what is the main problem with fast fashion?",
+    "options": [
+      "The difficulty of separating blended fabrics.",
+      "The quantity of clothing being produced and consumed.",
+      "The high price of second-hand clothing.",
+      "The lack of recycled materials in new collections.",
+      "The use of synthetic fibres instead of cotton."
+    ],
+    "answer": 1,
+    "explanation": "(B) is correct: critics say 'the central problem… is the sheer volume of clothing produced and bought'.\n(E) and (A) are real problems mentioned in the passage, but they are not what the critics identify as central.\n(D) Critics say recycled collections 'do little'; a lack of recycled material is not their main concern.\n(C) Second-hand prices are not mentioned.\nTip: read the question for whose view is asked ('according to the critics'), then find that part of the passage."
+  },
+  {
+    "id": "rmcs-03",
+    "topic": "Daylight saving time",
+    "passage": "Daylight saving time, in which clocks are moved forward by an hour in spring and back in autumn, was widely adopted during the First World War to save fuel used for lighting. More than a century later, its benefits are disputed. Modern studies find that the energy savings are small or non-existent, partly because reduced lighting in the evening is offset by greater use of heating and air conditioning.\n\nAt the same time, researchers have documented short-term costs of the spring transition. In the days after clocks go forward, people sleep less on average, and several studies have recorded small increases in road accidents and heart attacks. Sleep scientists argue that permanent standard time would best match the body's natural rhythms, since it keeps clock time closer to the position of the sun. Others prefer permanent daylight saving time because it provides lighter evenings for leisure and shopping. Despite repeated debates, many countries continue to change their clocks twice a year.",
+    "question": "Why do sleep scientists prefer permanent standard time?",
+    "options": [
+      "It reduces the use of heating and air conditioning.",
+      "It aligns clock time more closely with the sun.",
+      "It saves more energy than daylight saving time.",
+      "It was the original system used during the First World War.",
+      "It provides lighter evenings for leisure activities."
+    ],
+    "answer": 1,
+    "explanation": "(B) is correct: permanent standard time 'keeps clock time closer to the position of the sun', which matches natural body rhythms.\n(C) and (A) Energy savings are described as small or non-existent and are not the scientists' argument.\n(E) Lighter evenings are the argument for permanent daylight saving time — the opposite position.\n(D) Daylight saving time, not standard time, was introduced during the war.\nTip: when a passage gives two sides, make sure the option belongs to the side the question asks about."
+  },
+  {
+    "id": "rmcs-04",
+    "topic": "Ancient DNA",
+    "passage": "Until recently, archaeologists reconstructed the movements of ancient peoples mainly from objects such as pottery, tools and burial styles. When a new style of pottery appeared in a region, it was often unclear whether new people had arrived or whether local people had simply adopted new ideas from their neighbours.\n\nAdvances in the analysis of ancient DNA, extracted from bones and teeth thousands of years old, now allow researchers to address this question directly. In several cases, genetic studies have shown that cultural changes coincided with large-scale migrations. In others, populations remained genetically stable even as their material culture changed dramatically, suggesting that ideas, rather than people, had spread.\n\nSome archaeologists welcome these findings but warn against relying on genetics alone. DNA can reveal who people's ancestors were, but not what language they spoke, what they believed or how they identified themselves. The most convincing reconstructions, they argue, combine genetic evidence with careful study of archaeological remains.",
+    "question": "What question can ancient DNA help archaeologists to answer, according to the passage?",
+    "options": [
+      "Whether cultural change was caused by the arrival of new people or the spread of ideas.",
+      "How ancient people identified themselves.",
+      "What languages ancient people spoke.",
+      "Why ancient people chose particular burial styles.",
+      "When a new style of pottery first appeared in a region."
+    ],
+    "answer": 0,
+    "explanation": "(A) is correct. The passage sets up the question of 'whether new people had arrived or whether local people had simply adopted new ideas', and says DNA allows researchers 'to address this question directly'.\n(C) and (B) The passage says DNA cannot reveal language or identity.\n(E) and (D) Dating pottery and explaining burial choices are not described as things DNA can do.\nTip: a 'this question' reference usually points back to the problem in the previous paragraph."
+  },
+  {
+    "id": "rmcs-05",
+    "topic": "Tipping",
+    "passage": "Tipping customs vary enormously around the world. In the United States, service workers such as waiters often earn a low base wage and depend on tips for much of their income, so customers are expected to add fifteen to twenty per cent to restaurant bills. In Japan, by contrast, leaving a tip can cause confusion or even offence, since good service is considered part of the job. Australia lies somewhere in between: minimum wages for hospitality staff are relatively high, and tipping is appreciated but not expected.\n\nEconomists have long found tipping puzzling, because customers often pay tips in restaurants they will never visit again, where there is no future service to secure. Studies suggest that social norms and the wish to avoid feeling guilty or appearing mean explain much of this behaviour. Research also shows that tip size depends only weakly on the quality of service, and more strongly on factors such as the size of the bill and whether the server introduces themselves by name.",
+    "question": "Why do economists find tipping puzzling?",
+    "options": [
+      "Because tipping is considered offensive in most countries.",
+      "Because people tip even when they gain no future benefit from doing so.",
+      "Because tips are often much larger than the restaurant bill.",
+      "Because service workers in the United States earn high base wages.",
+      "Because tips depend mainly on the quality of service."
+    ],
+    "answer": 1,
+    "explanation": "(B) is correct: customers 'pay tips in restaurants they will never visit again, where there is no future service to secure'.\n(C) Tips are described as fifteen to twenty per cent, not larger than the bill.\n(A) Tipping can cause offence in Japan, not in most countries.\n(D) US base wages are described as low.\n(E) The passage says tip size depends 'only weakly' on service quality — the reverse.\nTip: the answer to a 'why' question is often introduced by 'because' in the passage."
+  },
+  {
+    "id": "rmcs-06",
+    "topic": "Wildfire management",
+    "passage": "For much of the twentieth century, forest agencies in many countries followed a policy of putting out every wildfire as quickly as possible. This approach seemed sensible, but it had an unintended consequence. In many forests, small fires had previously burned through the undergrowth every few years, clearing away dead wood and leaves without damaging mature trees. When these fires were suppressed, fuel built up on the forest floor, so that when fires eventually did break out, they burned far more intensely and were much harder to control.\n\nToday, many land managers deliberately set small, carefully controlled fires in cool, damp conditions to reduce fuel loads. Indigenous communities in Australia and North America practised similar burning for thousands of years, and their knowledge is increasingly being incorporated into modern fire management. Controlled burning carries some risks, including smoke pollution and the occasional escape of fire beyond planned boundaries, but most experts consider these risks smaller than those of allowing fuel to accumulate.",
+    "question": "What was the unintended consequence of suppressing all wildfires?",
+    "options": [
+      "Forests became too damp for controlled burning.",
+      "Smoke pollution increased in nearby communities.",
+      "Mature trees were damaged more frequently by small fires.",
+      "Fuel accumulated, leading to more intense fires later.",
+      "Indigenous burning practices were abandoned."
+    ],
+    "answer": 3,
+    "explanation": "(D) is correct: 'fuel built up on the forest floor, so that when fires eventually did break out, they burned far more intensely'.\n(C) Small fires did not damage mature trees, and suppression reduced small fires.\n(E) The passage does not say suppression caused indigenous practices to be abandoned.\n(B) Smoke pollution is listed as a risk of controlled burning, not of suppression.\n(A) Dampness is a condition chosen for controlled burns, not a consequence of suppression.\nTip: 'unintended consequence' questions usually point to a cause-and-effect chain ('so that…')."
+  },
+  {
+    "id": "rmcs-07",
+    "topic": "Music and exercise",
+    "passage": "Many people listen to music while exercising, and research suggests this habit can genuinely improve performance. In studies on treadmills and exercise bikes, participants who listened to music they enjoyed tended to exercise for longer and rated the effort as easier than those who exercised in silence. The effect is strongest during low- to moderate-intensity exercise; at very high intensities, the body's signals of fatigue appear to override the distraction that music provides.\n\nTempo also matters. When the beat of the music matches the rhythm of movement, such as the pace of steps or pedal strokes, people tend to move more efficiently and use slightly less oxygen. Researchers suggest that the brain uses the beat as an external timekeeper, reducing the effort needed to coordinate repetitive movements. For this reason, some coaches recommend choosing music with a tempo close to the athlete's target cadence. Listening to music during warm-ups may also raise arousal and confidence before competition.",
+    "question": "According to the passage, when does music have the least effect on exercise?",
+    "options": [
+      "When the listener enjoys the music.",
+      "When the music is synchronised with movement.",
+      "When the exercise involves repetitive movements.",
+      "When the exercise is very intense.",
+      "When the exercise is of moderate intensity."
+    ],
+    "answer": 3,
+    "explanation": "(D) is correct: 'at very high intensities, the body's signals of fatigue appear to override the distraction that music provides'.\n(B), (A) and (C) are all conditions in which music helps.\n(E) The effect is 'strongest' at moderate intensity — the opposite of the question.\nTip: watch for questions asking about the least or the weakest effect; the passage may mainly describe the strongest one."
+  },
+  {
+    "id": "rmcs-08",
+    "topic": "Language extinction",
+    "passage": "Of the roughly seven thousand languages spoken in the world today, linguists estimate that around forty per cent are endangered, meaning that children are no longer learning them as their first language. When the last fluent speakers of such a language die, a unique way of describing the world may be lost. Languages encode detailed knowledge of local plants, animals and landscapes, as well as stories, songs and ways of organising relationships.\n\nLanguage loss is not inevitable, however. Hebrew, which for centuries was used mainly in religious and scholarly contexts, was revived as an everyday spoken language in the late nineteenth and twentieth centuries and now has millions of native speakers. Welsh, Māori and Hawaiian have also seen increases in the number of young speakers, thanks largely to immersion schools in which children are taught entirely in the language. Digital tools, such as online dictionaries and recordings of elders, are helping smaller communities to document and teach their languages.",
+    "question": "What is the purpose of the second paragraph?",
+    "options": [
+      "To describe the knowledge contained in endangered languages.",
+      "To explain why languages become endangered.",
+      "To argue that digital tools are more effective than schools.",
+      "To compare Hebrew with Welsh, Māori and Hawaiian.",
+      "To show that endangered languages can be revived."
+    ],
+    "answer": 4,
+    "explanation": "(E) is correct. The paragraph opens with 'Language loss is not inevitable, however' and then gives examples of successful revival.\n(B) and (A) belong to the first paragraph.\n(C) The paragraph mentions both tools and schools but never says one is more effective.\n(D) The languages are given as examples, not compared with each other.\nTip: the first sentence of a paragraph often states its purpose, especially after 'however'."
+  },
+  {
+    "id": "rmcs-09",
+    "topic": "Open-plan offices",
+    "passage": "Open-plan offices, without walls or private rooms, became popular partly because employers believed they would encourage collaboration. By removing physical barriers, the reasoning went, colleagues would talk to each other more often and share ideas more freely.\n\nA widely cited study tested this assumption by tracking employees at two companies before and after they moved from individual offices to open-plan spaces. Participants wore sensors that recorded when they were speaking face to face. Contrary to expectations, face-to-face interaction fell by about seventy per cent after the move, while the use of email and instant messaging rose. The researchers concluded that, when constantly visible to others, people protect their privacy by withdrawing and wearing headphones.\n\nThis does not mean open-plan offices have no advantages; they are cheaper to build and allow more flexible use of space. But the study suggests that if collaboration is the main goal, a mix of quiet areas and dedicated meeting spaces may be more effective.",
+    "question": "What did the study find?",
+    "options": [
+      "Open-plan offices increased face-to-face conversations.",
+      "Employees stopped using email after moving to open-plan offices.",
+      "Employees communicated more electronically and less in person after moving to open-plan offices.",
+      "Employees preferred open-plan offices because they were more flexible.",
+      "Open-plan offices were more expensive to build than individual offices."
+    ],
+    "answer": 2,
+    "explanation": "(C) is correct: 'face-to-face interaction fell by about seventy per cent… while the use of email and instant messaging rose.'\n(A) This was the expectation, which the study contradicted.\n(E) Open-plan offices are described as cheaper, and this was not a finding of the study.\n(D) Employee preferences were not measured.\n(B) Email use rose.\nTip: 'contrary to expectations' signals that the finding is the opposite of the belief described earlier."
+  },
+  {
+    "id": "rmcs-10",
+    "topic": "Seed banks",
+    "passage": "Deep inside a mountain on the Norwegian island of Spitsbergen, the Svalbard Global Seed Vault stores more than one million samples of seeds from crops around the world. The vault acts as a backup for national seed banks, which can be damaged by war, natural disasters or simple equipment failure. Its location was chosen because the surrounding permafrost keeps the seeds cold even if the electricity supply fails, and because it lies well above sea level.\n\nThe vault's value was demonstrated in 2015, when researchers from a seed bank near Aleppo, damaged during the Syrian conflict, withdrew samples to re-establish their collection in Lebanon and Morocco. These seeds included drought-tolerant varieties of wheat and barley that may become increasingly important as the climate warms.\n\nSeed banks are not a complete solution, however. Stored seeds cannot adapt to changing conditions, so many scientists argue that farmers should also be supported in growing diverse traditional varieties in their fields, where they continue to evolve.",
+    "question": "Why do some scientists argue that seed banks alone are not enough?",
+    "options": [
+      "Because drought-tolerant varieties are not stored in the vault.",
+      "Because seeds stored in vaults lose their ability to grow.",
+      "Because national seed banks are more reliable than the vault.",
+      "Because the vault may be flooded as sea levels rise.",
+      "Because stored seeds do not continue to evolve with changing conditions."
+    ],
+    "answer": 4,
+    "explanation": "(E) is correct: 'Stored seeds cannot adapt to changing conditions', whereas seeds grown in fields 'continue to evolve'.\n(B) The passage does not say stored seeds stop growing; the Aleppo samples were successfully used.\n(D) The vault 'lies well above sea level'.\n(C) The vault exists as a backup because national banks can fail.\n(A) Drought-tolerant wheat and barley were withdrawn from the vault.\nTip: 'not a complete solution, however' introduces the limitation that the question asks about."
+  }
+]

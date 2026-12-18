@@ -1,0 +1,442 @@
+[
+  {
+    "id": "rwfib-01",
+    "topic": "Coral reefs",
+    "text": "Coral reefs cover less than one per cent of the ocean floor, yet they {{1}} roughly a quarter of all marine species. This remarkable diversity depends on a partnership between corals and tiny algae that live inside their tissues. The algae supply the coral with sugars produced by photosynthesis, and in {{2}} the coral provides shelter and nutrients. When water temperatures rise even slightly above the seasonal maximum, this relationship breaks down and the coral expels the algae, a process known as bleaching. A bleached reef is not necessarily dead, but it is {{3}} vulnerable to disease and starvation. If cool conditions return quickly, the algae can recolonise the coral and the reef may {{4}}. Repeated bleaching events, however, leave too little time for such recovery.",
+    "blanks": [
+      {
+        "options": [
+          "support",
+          "consist",
+          "contain of",
+          "rely"
+        ],
+        "answer": "support"
+      },
+      {
+        "options": [
+          "return",
+          "reverse",
+          "addition to",
+          "spite"
+        ],
+        "answer": "return"
+      },
+      {
+        "options": [
+          "highly",
+          "deeply",
+          "widely",
+          "strongly"
+        ],
+        "answer": "highly"
+      },
+      {
+        "options": [
+          "recover",
+          "recovery",
+          "restore",
+          "remain"
+        ],
+        "answer": "recover"
+      }
+    ],
+    "explanation": "1) 'support' takes a direct object (reefs support species). 'consist' needs 'of', 'contain of' is ungrammatical, and 'rely' needs 'on'.\n2) 'in return' is the fixed phrase for giving something back. 'in reverse' means in the opposite order, and 'in addition to' and 'in spite' need a noun after them, so the sentence breaks.\n3) 'highly vulnerable' is the standard collocation. 'deeply' goes with emotions ('deeply upset') and 'widely' with spread ('widely used').\n4) After the modal 'may' you need a bare verb. 'recovery' is a noun, 'restore' needs an object, and 'remain' leaves the sentence incomplete.\nTip: check grammar first (part of speech, verb pattern), then collocation."
+  },
+  {
+    "id": "rwfib-02",
+    "topic": "Printing press",
+    "text": "When Johannes Gutenberg introduced movable metal type in the mid-fifteenth century, the cost of producing books fell {{1}}. Before then, texts had to be copied by hand, a slow process that kept written knowledge in the hands of a small elite. Within fifty years, printing shops had {{2}} up in more than two hundred European towns, and millions of volumes were in circulation. Historians argue that this rapid spread of information {{3}} a crucial role in the Reformation and, later, in the Scientific Revolution, because ideas could be checked, criticised and built upon by readers far {{4}}. Printing also encouraged the standardisation of spelling, since printers preferred consistent forms that were easier to set in type. Some scholars even credit the press with helping to fix national languages, as regional dialects gave way to the forms used in widely sold books.",
+    "blanks": [
+      {
+        "options": [
+          "dramatically",
+          "dramatic",
+          "drama",
+          "dramatise"
+        ],
+        "answer": "dramatically"
+      },
+      {
+        "options": [
+          "sprung",
+          "sprang",
+          "spring",
+          "springing"
+        ],
+        "answer": "sprung"
+      },
+      {
+        "options": [
+          "played",
+          "made",
+          "took",
+          "had"
+        ],
+        "answer": "played"
+      },
+      {
+        "options": [
+          "apart",
+          "away",
+          "out",
+          "beyond"
+        ],
+        "answer": "away"
+      }
+    ],
+    "explanation": "1) An adverb is needed to modify the verb 'fell': 'dramatically'. The others are an adjective, a noun and a verb.\n2) After 'had' you need the past participle: 'had sprung up'. 'sprang' is the simple past.\n3) 'play a role' is the fixed collocation. You do not 'make', 'take' or 'have' a role in this sense.\n4) 'far away' describes readers at a distance. 'far apart' needs two things separated from each other, 'far out' is informal and not used of people's location, and 'far beyond' needs an object.\nTip: learn whole chunks such as 'play a crucial role' rather than single words."
+  },
+  {
+    "id": "rwfib-03",
+    "topic": "Sleep and memory",
+    "text": "Sleep was once regarded as a passive state in which the brain simply rested. Research over the past three decades has {{1}} this view. During deep sleep, the brain replays patterns of activity recorded during the day, and this replay appears to {{2}} newly learned information into long-term memory. In one well-known study, students who slept after learning a list of word pairs recalled significantly more of them the next morning than students who stayed awake for the same {{3}} of time. Interestingly, the benefit was greatest for material that participants had been told they would be tested on, {{4}} that the sleeping brain prioritises information it judges to be useful. Researchers now recommend that students avoid sacrificing sleep before examinations, since a tired brain both stores and retrieves information less efficiently.",
+    "blanks": [
+      {
+        "options": [
+          "overturned",
+          "overcome",
+          "overtaken",
+          "overrun"
+        ],
+        "answer": "overturned"
+      },
+      {
+        "options": [
+          "consolidate",
+          "consolidation",
+          "consolidating",
+          "consolidated"
+        ],
+        "answer": "consolidate"
+      },
+      {
+        "options": [
+          "length",
+          "quantity",
+          "number",
+          "size"
+        ],
+        "answer": "length"
+      },
+      {
+        "options": [
+          "suggesting",
+          "suggested",
+          "suggests",
+          "suggestion"
+        ],
+        "answer": "suggesting"
+      }
+    ],
+    "explanation": "1) To 'overturn a view' means to show it is wrong. You 'overcome' a difficulty, 'overtake' a vehicle or rival, and 'overrun' a place or a time limit.\n2) 'appears to' is followed by a bare infinitive: 'appears to consolidate'.\n3) 'the same length of time' is the natural collocation for a duration. 'quantity', 'number' and 'size' do not collocate with 'of time' in this way.\n4) A participle clause after a comma adds a consequence or interpretation: ', suggesting that…'. 'suggests' would need a subject, and 'suggestion' is a noun.\nTip: a comma followed by a blank and 'that' often signals an -ing participle (suggesting, indicating, showing)."
+  },
+  {
+    "id": "rwfib-04",
+    "topic": "Urban heat islands",
+    "text": "Cities are often several degrees warmer than the surrounding countryside, a {{1}} known as the urban heat island effect. Dark surfaces such as asphalt and roofing absorb sunlight during the day and release the stored heat slowly at night. At the same time, the lack of vegetation {{2}} cities of the cooling provided by evaporation from leaves and soil. Higher temperatures increase demand for air conditioning, which in turn {{3}} even more waste heat into the streets. Planners are responding by planting trees, installing green roofs and using lighter-coloured paving materials. Studies suggest that such measures can lower peak summer temperatures by up to two degrees, a {{4}} that could significantly reduce heat-related illness among older residents. Because heatwaves are expected to become more frequent, many city councils now include such cooling measures in their long-term development plans.",
+    "blanks": [
+      {
+        "options": [
+          "phenomenon",
+          "phenomena",
+          "phenomenal",
+          "phenomenally"
+        ],
+        "answer": "phenomenon"
+      },
+      {
+        "options": [
+          "deprives",
+          "prevents",
+          "removes",
+          "lacks"
+        ],
+        "answer": "deprives"
+      },
+      {
+        "options": [
+          "releases",
+          "realises",
+          "relieves",
+          "relies"
+        ],
+        "answer": "releases"
+      },
+      {
+        "options": [
+          "reduction",
+          "reduce",
+          "reducing",
+          "reduced"
+        ],
+        "answer": "reduction"
+      }
+    ],
+    "explanation": "1) After 'a' you need a singular noun: 'phenomenon'. 'phenomena' is plural, and the others are an adjective and an adverb.\n2) The pattern is 'deprive somebody of something'. 'prevent' would need 'from + -ing', 'remove' would need 'from', and 'lack' cannot take 'cities of'.\n3) Air conditioning 'releases' heat. 'realises', 'relieves' and 'relies' are look-alike words with unrelated meanings.\n4) After 'a' you need a noun, and the phrase renames the drop in temperature just mentioned: 'a reduction that…'.\nTip: watch for look-alike distractors (releases / realises / relieves) and read each one carefully."
+  },
+  {
+    "id": "rwfib-05",
+    "topic": "Microfinance",
+    "text": "Microfinance institutions provide small loans to people who lack the collateral or credit history required by conventional banks. The idea gained international {{1}} in the 1980s, when lenders in South Asia showed that borrowers in rural villages repaid their loans at very high rates. Early supporters claimed that access to credit would {{2}} lift millions of households out of poverty. Later evaluations using randomised trials produced a more {{3}} picture: loans helped some existing businesses expand, but average household incomes rose only modestly. Most economists now see microfinance as a useful financial service rather than a cure for poverty, and argue that it works best when {{4}} with savings accounts, insurance and training. In several countries, regulators have also introduced limits on interest rates to protect borrowers from taking on debts they cannot realistically repay.",
+    "blanks": [
+      {
+        "options": [
+          "attention",
+          "attendance",
+          "intention",
+          "tension"
+        ],
+        "answer": "attention"
+      },
+      {
+        "options": [
+          "rapidly",
+          "rapid",
+          "rapidity",
+          "rapids"
+        ],
+        "answer": "rapidly"
+      },
+      {
+        "options": [
+          "nuanced",
+          "positive",
+          "nuance",
+          "simple"
+        ],
+        "answer": "nuanced"
+      },
+      {
+        "options": [
+          "combined",
+          "combining",
+          "combines",
+          "combination"
+        ],
+        "answer": "combined"
+      }
+    ],
+    "explanation": "1) 'gain international attention' is the collocation. 'attendance' is about being present, and 'intention' and 'tension' make no sense here.\n2) An adverb is needed between 'would' and 'lift': 'would rapidly lift'.\n3) 'a more nuanced picture' contrasts with the early optimistic claims. 'positive' contradicts the modest results described next, 'simple' contradicts 'some helped, but…', and 'nuance' is a noun.\n4) 'when combined with' is a reduced passive clause ('when it is combined with'). 'combining' would need an object.\nTip: read the sentence after the blank. Here 'helped some… but… only modestly' signals a mixed, nuanced result."
+  },
+  {
+    "id": "rwfib-06",
+    "topic": "Antibiotic resistance",
+    "text": "Antibiotics have saved countless lives since penicillin entered widespread use in the 1940s. However, every time an antibiotic is used, bacteria that happen to carry resistance genes are more likely to survive and {{1}}. Over time, resistant strains can become dominant, making common infections harder to treat. The problem is {{2}} by unnecessary prescriptions, for example for viral illnesses that antibiotics cannot cure, and by the routine use of these drugs in livestock farming. Health authorities now encourage doctors to prescribe antibiotics only when clearly needed, and patients to complete the {{3}} course as directed. Meanwhile, the development of new antibiotics has slowed, partly because they offer drug companies {{4}} financial returns than medicines for chronic conditions. Governments are therefore experimenting with prizes and guaranteed purchase agreements to make research into new antibiotics more attractive to investors.",
+    "blanks": [
+      {
+        "options": [
+          "multiply",
+          "multiple",
+          "multiplication",
+          "multiplied"
+        ],
+        "answer": "multiply"
+      },
+      {
+        "options": [
+          "worsened",
+          "worsening",
+          "worse",
+          "worst"
+        ],
+        "answer": "worsened"
+      },
+      {
+        "options": [
+          "full",
+          "fully",
+          "fill",
+          "fulfil"
+        ],
+        "answer": "full"
+      },
+      {
+        "options": [
+          "lower",
+          "low",
+          "lowest",
+          "less"
+        ],
+        "answer": "lower"
+      }
+    ],
+    "explanation": "1) 'survive and multiply' needs two parallel bare verbs after 'are more likely to'.\n2) Passive 'is worsened by' matches the agents introduced with 'by'.\n3) An adjective before the noun 'course': 'the full course'. 'fully' is an adverb.\n4) A comparative is needed before 'than': 'lower financial returns'. Returns are described as high or low, so 'less' (used with uncountable amounts) is not the natural choice, and 'lowest' is a superlative.\nTip: 'than' after the blank always means a comparative form."
+  },
+  {
+    "id": "rwfib-07",
+    "topic": "Volcanic eruptions and climate",
+    "text": "Large volcanic eruptions can cool the planet for several years. The key factor is not the ash, which falls out of the atmosphere within weeks, but sulphur dioxide gas {{1}} high into the stratosphere. There it forms tiny droplets that reflect sunlight back into space. The 1815 eruption of Mount Tambora in Indonesia was {{2}} for the so-called 'year without a summer' in 1816, when crop failures caused food shortages across Europe and North America. Scientists study such events closely because they provide a natural experiment in how the climate {{3}} to sudden changes in incoming sunlight. The data also help to test proposals to cool the Earth {{4}} by injecting reflective particles into the upper atmosphere. Critics warn, however, that such schemes could alter rainfall patterns in unpredictable ways and would not address the underlying causes of warming.",
+    "blanks": [
+      {
+        "options": [
+          "injected",
+          "injecting",
+          "injects",
+          "injection"
+        ],
+        "answer": "injected"
+      },
+      {
+        "options": [
+          "responsible",
+          "response",
+          "responsive",
+          "responsibility"
+        ],
+        "answer": "responsible"
+      },
+      {
+        "options": [
+          "responds",
+          "corresponds",
+          "answers",
+          "replies"
+        ],
+        "answer": "responds"
+      },
+      {
+        "options": [
+          "artificially",
+          "artificial",
+          "art",
+          "artistically"
+        ],
+        "answer": "artificially"
+      }
+    ],
+    "explanation": "1) A passive participle describes the gas: 'gas (that is) injected high into the stratosphere'. The gas does not inject anything itself.\n2) 'be responsible for' is the pattern. 'response' and 'responsibility' are nouns that do not fit after 'was… for' here, and 'responsive' means quick to react.\n3) The climate 'responds to' changes. 'corresponds to' means 'matches', and 'answers' and 'replies' are used for people answering questions.\n4) An adverb modifies 'to cool': 'cool the Earth artificially'.\nTip: 'respond to' is the standard verb for how a system changes after a disturbance."
+  },
+  {
+    "id": "rwfib-08",
+    "topic": "Child language acquisition",
+    "text": "By the age of four, most children have mastered the basic grammar of their first language, despite receiving very little {{1}} instruction. This observation led the linguist Noam Chomsky to propose that humans are born with an innate capacity for language. Critics have {{2}} that children hear far more speech than was once assumed, and that they are skilled at detecting statistical patterns in the sounds around them. In laboratory studies, eight-month-old infants were able to {{3}} likely word boundaries after listening to just two minutes of a made-up language. Most researchers today accept that both innate abilities and rich {{4}} to language play a part, although they still disagree about their relative importance. Studies of deaf children who create their own sign systems have added further evidence to this long-running and lively debate among scientists.",
+    "blanks": [
+      {
+        "options": [
+          "explicit",
+          "explicitly",
+          "implicit",
+          "explain"
+        ],
+        "answer": "explicit"
+      },
+      {
+        "options": [
+          "countered",
+          "encountered",
+          "accounted",
+          "discounted"
+        ],
+        "answer": "countered"
+      },
+      {
+        "options": [
+          "identify",
+          "identity",
+          "identical",
+          "identification"
+        ],
+        "answer": "identify"
+      },
+      {
+        "options": [
+          "exposure",
+          "expose",
+          "exposed",
+          "exposition"
+        ],
+        "answer": "exposure"
+      }
+    ],
+    "explanation": "1) An adjective before 'instruction'. 'explicit instruction' (direct teaching) fits the contrast with innate ability. 'implicit' contradicts 'very little', since children constantly receive implicit input.\n2) 'Critics have countered that…' means they replied with an opposing argument. 'encountered' and 'discounted' take objects and do not fit 'that', and 'accounted' needs 'for'.\n3) After 'were able to' a bare verb: 'identify'.\n4) 'exposure to language' is the fixed noun phrase.\nTip: a verb + 'that' blank often needs a reporting verb (argue, counter, claim, note)."
+  },
+  {
+    "id": "rwfib-09",
+    "topic": "Renewable electricity grids",
+    "text": "As wind and solar power supply a growing share of electricity, grid operators face a new challenge: output from these sources {{1}} with the weather rather than with demand. On a still, cloudy evening, generation may fall just as households switch on lights and appliances. Several strategies can help to {{2}} supply and demand. Large batteries can store surplus energy produced at midday and release it after sunset. Long-distance transmission lines allow regions with different weather patterns to share power. Pricing schemes can also encourage consumers to shift flexible tasks, such as charging electric vehicles, to periods when renewable electricity is {{3}}. No single measure is sufficient on its own, but in {{4}} they can make a largely renewable grid reliable.",
+    "blanks": [
+      {
+        "options": [
+          "varies",
+          "various",
+          "variety",
+          "variable"
+        ],
+        "answer": "varies"
+      },
+      {
+        "options": [
+          "balance",
+          "balanced",
+          "balancing",
+          "balances"
+        ],
+        "answer": "balance"
+      },
+      {
+        "options": [
+          "abundant",
+          "abundance",
+          "abundantly",
+          "abound"
+        ],
+        "answer": "abundant"
+      },
+      {
+        "options": [
+          "combination",
+          "combine",
+          "combined",
+          "combining"
+        ],
+        "answer": "combination"
+      }
+    ],
+    "explanation": "1) The subject 'output' needs a main verb: 'varies with the weather'.\n2) 'help to' takes a bare infinitive: 'help to balance supply and demand'.\n3) After 'is' an adjective describes the electricity: 'is abundant'.\n4) 'in combination' is the fixed phrase meaning 'together'.\nTip: 'in + noun' phrases are common answers: in combination, in practice, in contrast, in return."
+  },
+  {
+    "id": "rwfib-10",
+    "topic": "Museums and digitisation",
+    "text": "Many of the world's major museums display only a small fraction of their collections; the rest is kept in storage, {{1}} to the public. Digitisation projects aim to change this by photographing objects in high resolution and publishing them online with detailed descriptions. Supporters argue that open digital collections {{2}} access for students and researchers who cannot travel, and allow people to rediscover overlooked items. Some curators, however, worry that a screen cannot {{3}} the experience of standing in front of an original artwork. There are also practical concerns: digitising millions of objects is expensive, and digital files must be maintained and {{4}} to new formats as technology changes. Despite these challenges, many institutions report that their online collections now attract far more visitors each year than their physical galleries do, including large numbers of schoolchildren.",
+    "blanks": [
+      {
+        "options": [
+          "inaccessible",
+          "unavailable of",
+          "impossible",
+          "inaccessibility"
+        ],
+        "answer": "inaccessible"
+      },
+      {
+        "options": [
+          "widen",
+          "wide",
+          "width",
+          "widely"
+        ],
+        "answer": "widen"
+      },
+      {
+        "options": [
+          "replicate",
+          "replica",
+          "reply",
+          "replenish"
+        ],
+        "answer": "replicate"
+      },
+      {
+        "options": [
+          "migrated",
+          "emigrated",
+          "immigrated",
+          "migrating"
+        ],
+        "answer": "migrated"
+      }
+    ],
+    "explanation": "1) An adjective phrase describing the stored objects: 'inaccessible to the public'. 'unavailable of' is ungrammatical, 'impossible to the public' is not idiomatic, and 'inaccessibility' is a noun.\n2) The subject 'collections' needs a verb: 'widen access'.\n3) After 'cannot' a bare verb meaning 'reproduce exactly': 'replicate'. 'replenish' means 'refill'.\n4) Parallel passive with 'maintained': 'must be maintained and migrated to new formats'. In computing, data is 'migrated', whereas people 'emigrate' and 'immigrate'.\nTip: in 'and' structures, the blank usually copies the form of the word before 'and'."
+  }
+]

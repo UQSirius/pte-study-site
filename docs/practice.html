@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice — PTE Study Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="./">PTE Study Hub</a>
+  <nav>
+    <a href="./">Home</a>
+    <a href="practice.html" aria-current="page">Practice</a>
+    <a href="mock.html">Mock test</a>
+    <a href="notes.html">Question types</a>
+    <a href="templates.html">Templates</a>
+    <a href="drills.html">Drills</a>
+    <a href="tracker.html">Score tracker</a>
+  </nav>
+</div></header>
+<main>
+  <div id="overview">
+    <h1>Practice by question type</h1>
+    <p class="lead">Original questions written for this site, each with an answer key and explanation. Timings follow the real test. Your last result on each question is saved in this browser.</p>
+    <div id="type-lists"></div>
+  </div>
+
+  <div id="runner" hidden>
+    <p class="small"><a href="practice.html">← All question types</a></p>
+    <h1 id="type-name"></h1>
+    <div class="item-picker" id="picker"></div>
+    <div class="card" id="stage"></div>
+  </div>
+
+  <details class="card" id="settings-panel">
+    <summary>Audio and microphone settings</summary>
+    <div id="settings"></div>
+  </details>
+</main>
+<footer><p class="small">Original practice material. Not affiliated with Pearson.</p></footer>
+<script type="module">
+import { TYPES, SECTIONS, loadItems, runItem, review, score, h, voicesReady, stopSpeaking } from "./js/engine.js";
+import { settingsForm } from "./js/settings-ui.js";
+
+const RESULTS_KEY = "pte-practice-v1";
+const results = JSON.parse(localStorage.getItem(RESULTS_KEY) || "{}");
+const params = new URLSearchParams(location.search);
+const type = params.get("type");
+
+document.getElementById("settings").append(settingsForm());
+
+if (!type) {
+  const lists = document.getElementById("type-lists");
+  SECTIONS.forEach((section, si) => {
+    const card = h("div", { class: "card type-list" }, h("h2", { style: "margin-top:0" }, section));
+    Object.entries(TYPES).filter(([, t]) => t.section === si).forEach(([key, t]) => {
+      const progress = h("span", { class: "progress" }, "");
+      card.append(h("a", { href: `?type=${key}` }, h("span", {}, t.name), progress));
+      loadItems(key).then((items) => {
+        const done = items.filter((it) => results[it.id]).length;
+        progress.textContent = `${done} / ${items.length} done`;
+      });
+    });
+    lists.append(card);
+  });
+} else {
+  document.getElementById("overview").hidden = true;
+  document.getElementById("runner").hidden = false;
+  document.getElementById("type-name").textContent = TYPES[type].name;
+  document.title = `${TYPES[type].name} — PTE Study Hub`;
+  const items = await loadItems(type);
+  await voicesReady();
+  const picker = document.getElementById("picker");
+  const stage = document.getElementById("stage");
+  let current = Math.max(0, items.findIndex((it) => it.id === params.get("item")));
+
+  const drawPicker = () => {
+    picker.replaceChildren(...items.map((it, i) => {
+      const r = results[it.id];
+      const cls = r ? (r.max == null || r.score / r.max >= 0.7 ? "done-good" : "done-bad") : "";
+      return h("button", { type: "button", class: cls, "aria-current": i === current ? "true" : "false",
+        title: it.topic, onclick: () => start(i) }, String(i + 1));
+    }));
+  };
+
+  const start = (i) => {
+    stopSpeaking();
+    current = i;
+    history.replaceState(null, "", `?type=${type}&item=${items[i].id}`);
+    drawPicker();
+    const item = items[i];
+    const begin = h("button", { type: "button", class: "primary" }, "Start");
+    stage.replaceChildren(
+      h("h3", {}, `Question ${i + 1} · ${item.topic}`),
+      TYPES[type].record ? h("p", { class: "small" }, "Your browser will ask for microphone access. Recordings stay in this page and are discarded when you leave.") : "",
+      begin,
+    );
+    begin.onclick = async () => {
+      const area = h("div");
+      stage.replaceChildren(h("h3", {}, `Question ${i + 1} · ${item.topic}`), area);
+      const response = await runItem(type, item, area, { mode: "practice", nextLabel: "Submit" });
+      const result = score(type, item, response);
+      results[item.id] = { score: result?.score ?? null, max: result?.max ?? null, date: new Date().toISOString().slice(0, 10) };
+      localStorage.setItem(RESULTS_KEY, JSON.stringify(results));
+      drawPicker();
+      area.querySelectorAll("input, select, textarea, button").forEach((x) => { x.disabled = true; });
+      const nav = h("div", { class: "row" },
+        h("button", { type: "button", onclick: () => start(i) }, "Try again"),
+        i + 1 < items.length ? h("button", { type: "button", class: "primary", onclick: () => start(i + 1) }, "Next question") : "");
+      stage.append(review(type, item, response), nav);
+    };
+  };
+  start(current);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "rfib-01",
+    "topic": "Glaciers",
+    "text": "Glaciers form where more snow falls in winter than {{1}} in summer. Over many years, the accumulated snow is compressed into dense ice, which begins to flow slowly downhill under its own {{2}}. As it moves, a glacier acts like a giant file, scraping rock from the valley floor and carrying it great distances. When glaciers retreat, they leave behind distinctive {{3}}, such as U-shaped valleys and ridges of loose rock called moraines. Studying these features allows scientists to {{4}} how far ice sheets extended during past ice ages.",
+    "blanks": [
+      {
+        "answer": "melts"
+      },
+      {
+        "answer": "weight"
+      },
+      {
+        "answer": "landforms"
+      },
+      {
+        "answer": "reconstruct"
+      }
+    ],
+    "distractors": [
+      "freezes",
+      "heavy",
+      "construction"
+    ],
+    "explanation": "1) 'more snow falls… than melts' compares gain with loss. 'freezes' does not describe a loss of snow.\n2) 'under its own weight' is the fixed phrase. 'heavy' is an adjective and cannot follow 'its own'.\n3) A plural noun is needed, and 'such as U-shaped valleys' shows these are 'landforms'.\n4) After 'allows scientists to' you need a bare verb: 'reconstruct' (work out the past). 'construction' is a noun.\nTip: place the words you are sure of first; the remaining options become easier."
+  },
+  {
+    "id": "rfib-02",
+    "topic": "Citizen science",
+    "text": "Citizen science projects invite members of the public to {{1}} to genuine research. Volunteers might count birds in their gardens, classify galaxies in telescope images or record the dates when local plants flower. Individually, each observation is small, but together they produce data sets far larger than any research team could {{2}} on its own. Critics once questioned the {{3}} of data gathered by non-specialists. However, studies comparing volunteer and expert observations have found that, with clear instructions and simple checks, the results are often just as {{4}}.",
+    "blanks": [
+      {
+        "answer": "contribute"
+      },
+      {
+        "answer": "collect"
+      },
+      {
+        "answer": "quality"
+      },
+      {
+        "answer": "reliable"
+      }
+    ],
+    "distractors": [
+      "contribution",
+      "rely",
+      "qualified"
+    ],
+    "explanation": "1) 'invite… to contribute to research' needs a bare verb. 'contribution' is a noun.\n2) A research team 'could collect' data sets.\n3) 'the quality of data' is a noun phrase. 'qualified' is an adjective describing people.\n4) 'just as reliable' needs an adjective after 'as'. 'rely' is a verb.\nTip: distractors are often other forms of the right word family (contribute / contribution, reliable / rely)."
+  },
+  {
+    "id": "rfib-03",
+    "topic": "Ancient Egyptian medicine",
+    "text": "Ancient Egyptian doctors were highly {{1}} throughout the Mediterranean world. Medical papyri dating from around 1600 BCE describe the treatment of wounds, fractures and a wide {{2}} of illnesses. Some remedies, such as applying honey to wounds, are now known to be effective, because honey has antibacterial {{3}}. Other treatments mixed practical medicine with religious ritual, and doctors often recited spells while they {{4}} the patient. Archaeologists have also found well-made surgical instruments in tombs, showing that some operations were carried out with considerable skill.",
+    "blanks": [
+      {
+        "answer": "respected"
+      },
+      {
+        "answer": "range"
+      },
+      {
+        "answer": "properties"
+      },
+      {
+        "answer": "examined"
+      }
+    ],
+    "distractors": [
+      "respectful",
+      "ranging",
+      "examination"
+    ],
+    "explanation": "1) Doctors 'were highly respected' (passive: other people respected them). 'respectful' would mean they showed respect to others.\n2) 'a wide range of' is the fixed phrase. 'ranging' cannot follow 'a wide'.\n3) 'antibacterial properties' is a noun phrase meaning the characteristics of honey.\n4) A past-tense verb is needed after 'while they': 'examined'. 'examination' is a noun.\nTip: '-ed' and '-ful' adjectives differ in meaning: 'respected' (receives respect) vs 'respectful' (shows respect)."
+  },
+  {
+    "id": "rfib-04",
+    "topic": "Procrastination",
+    "text": "Procrastination is often blamed on laziness or poor time management, but psychologists increasingly see it as a problem of {{1}} regulation. People tend to delay tasks that make them feel anxious, bored or uncertain, because putting them off brings {{2}} relief. Unfortunately, the relief is short-lived, and the task usually becomes more stressful as the deadline {{3}}. One effective strategy is to break a large task into small, specific steps, which makes it easier to {{4}} started. Setting a timer for a short period of focused work can also help.",
+    "blanks": [
+      {
+        "answer": "emotional"
+      },
+      {
+        "answer": "immediate"
+      },
+      {
+        "answer": "approaches"
+      },
+      {
+        "answer": "get"
+      }
+    ],
+    "distractors": [
+      "emotionally",
+      "delayed",
+      "approach"
+    ],
+    "explanation": "1) An adjective modifying the noun 'regulation': 'emotional regulation', which links to 'feel anxious, bored or uncertain'. 'emotionally' is an adverb and cannot describe a noun.\n2) 'immediate relief' contrasts with 'short-lived' later. 'delayed relief' contradicts the logic.\n3) The singular subject 'deadline' needs 'approaches'. 'approach' is the wrong form.\n4) 'get started' is the fixed expression.\nTip: subject–verb agreement (the deadline approaches) helps you choose between word forms."
+  },
+  {
+    "id": "rfib-05",
+    "topic": "Vertical farming",
+    "text": "Vertical farms grow crops in stacked layers inside buildings, using LED lights instead of sunlight and nutrient solutions instead of soil. Because conditions are carefully {{1}}, crops can be harvested all year round without pesticides. Supporters also highlight that vertical farms use far less water and can be located close to {{2}} in cities, reducing transport costs. The main {{3}} is energy: lighting and climate control are expensive, so most vertical farms currently {{4}} on high-value crops such as salad leaves and herbs.",
+    "blanks": [
+      {
+        "answer": "controlled"
+      },
+      {
+        "answer": "consumers"
+      },
+      {
+        "answer": "drawback"
+      },
+      {
+        "answer": "focus"
+      }
+    ],
+    "distractors": [
+      "controlling",
+      "consume",
+      "benefit"
+    ],
+    "explanation": "1) Passive 'are carefully controlled'. 'controlling' would make the conditions do the controlling.\n2) 'close to consumers' needs a noun for people. 'consume' is a verb.\n3) 'The main drawback is energy' — the sentence then describes a cost. 'benefit' contradicts 'expensive'.\n4) 'focus on' after the plural subject 'farms'.\nTip: logic words such as 'expensive' tell you whether the blank is positive or negative."
+  },
+  {
+    "id": "rfib-06",
+    "topic": "Mapmaking",
+    "text": "Every flat map of the world {{1}} the Earth's surface in some way, because it is impossible to represent a sphere on a flat sheet without stretching or tearing it. The Mercator projection, developed in 1569, preserves the shapes of coastlines and angles, which made it extremely {{2}} for navigation at sea. However, it greatly exaggerates the size of regions far from the equator, so Greenland {{3}} almost as large as Africa, although Africa is actually about fourteen times bigger. Mapmakers therefore choose a projection {{4}} on the purpose of the map.",
+    "blanks": [
+      {
+        "answer": "distorts"
+      },
+      {
+        "answer": "useful"
+      },
+      {
+        "answer": "appears"
+      },
+      {
+        "answer": "depending"
+      }
+    ],
+    "distractors": [
+      "distortion",
+      "usefully",
+      "depends"
+    ],
+    "explanation": "1) The singular subject 'map' needs a verb: 'distorts'. 'distortion' is a noun.\n2) 'made it extremely useful' — an adjective after 'made it'. 'usefully' is an adverb.\n3) 'Greenland appears almost as large as Africa' — it looks large but is not.\n4) 'depending on' introduces a condition after a complete clause. 'depends' would need its own subject.\nTip: 'make + object + adjective' (made it useful) is a pattern worth remembering."
+  },
+  {
+    "id": "rfib-07",
+    "topic": "Microplastics",
+    "text": "Microplastics are plastic particles smaller than five millimetres. Some are manufactured at this size, but most result from larger items breaking down as they are {{1}} to sunlight and waves. These particles have been found almost everywhere scientists have looked, from deep ocean trenches to Arctic snow and even human blood. Researchers are still {{2}} what effects they have on health. Laboratory studies show that microplastics can cause inflammation in cells, but it is difficult to {{3}} these results to the low levels most people are exposed to. Reducing plastic waste remains the most {{4}} way to limit the problem.",
+    "blanks": [
+      {
+        "answer": "exposed"
+      },
+      {
+        "answer": "investigating"
+      },
+      {
+        "answer": "apply"
+      },
+      {
+        "answer": "effective"
+      }
+    ],
+    "distractors": [
+      "exposure",
+      "investigation",
+      "effectively"
+    ],
+    "explanation": "1) Passive 'as they are exposed to sunlight'. 'exposure' is a noun.\n2) Present continuous 'are still investigating'. 'investigation' is a noun.\n3) 'apply these results to' — to use findings in another situation.\n4) An adjective after 'the most' and before 'way': 'the most effective way'. 'effectively' is an adverb.\nTip: 'be exposed to' and 'apply X to Y' are common academic patterns."
+  },
+  {
+    "id": "rfib-08",
+    "topic": "Inflation",
+    "text": "Inflation is the general rise in prices over time, which {{1}} the purchasing power of money. Most central banks aim to keep inflation low and stable, typically at around two per cent a year. When prices rise too {{2}}, people find it hard to plan, and savings lose their value. However, falling prices can also be harmful: if consumers expect goods to become cheaper, they may {{3}} purchases, which slows economic activity. For this reason, central banks treat a small, {{4}} level of inflation as healthy.",
+    "blanks": [
+      {
+        "answer": "reduces"
+      },
+      {
+        "answer": "quickly"
+      },
+      {
+        "answer": "postpone"
+      },
+      {
+        "answer": "predictable"
+      }
+    ],
+    "distractors": [
+      "increases",
+      "quick",
+      "prediction"
+    ],
+    "explanation": "1) Rising prices mean money buys less, so inflation 'reduces' purchasing power. 'increases' reverses the meaning.\n2) An adverb modifies 'rise': 'rise too quickly'. 'quick' is an adjective.\n3) If goods will be cheaper later, consumers 'postpone' (delay) purchases.\n4) An adjective in the list 'a small, predictable level' — this links to 'low and stable'. 'prediction' is a noun.\nTip: when a distractor is an antonym of the answer (increases / reduces), reason from cause to effect."
+  },
+  {
+    "id": "rfib-09",
+    "topic": "Animal migration",
+    "text": "Each year, billions of animals {{1}} long migrations between feeding and breeding grounds. The Arctic tern holds the record, travelling from the Arctic to the Antarctic and back, a round trip that can {{2}} seventy thousand kilometres. Migrating animals use a range of cues to find their way, including the position of the sun, the {{3}} of stars and the Earth's magnetic field. Young birds of some species migrate alone on their first journey, which suggests that their sense of direction is at least partly {{4}} rather than learned from adults.",
+    "blanks": [
+      {
+        "answer": "undertake"
+      },
+      {
+        "answer": "exceed"
+      },
+      {
+        "answer": "patterns"
+      },
+      {
+        "answer": "inherited"
+      }
+    ],
+    "distractors": [
+      "excessive",
+      "patterned",
+      "inheritance"
+    ],
+    "explanation": "1) The plural subject 'animals' needs a present-tense verb: 'undertake long migrations' (carry out a long journey).\n2) After the modal 'can' you need a bare verb: 'can exceed seventy thousand kilometres'. 'excessive' is an adjective.\n3) A plural noun in the list: 'the patterns of stars'. 'patterned' is an adjective.\n4) 'inherited rather than learned' — two parallel past participles. 'inheritance' is a noun.\nTip: 'rather than' links words of the same form, so match the form on the other side."
+  },
+  {
+    "id": "rfib-10",
+    "topic": "Group work at university",
+    "text": "Many university courses include group assignments, partly because employers value the ability to work in teams. Students, however, often {{1}} about unequal contributions, with some members doing most of the work. To address this, lecturers increasingly ask students to {{2}} each other's contributions at the end of a project, and adjust individual marks {{3}}. Setting clear roles and deadlines at the first meeting can also prevent many {{4}} later on. Many students report that, once these expectations are agreed, working together becomes far more enjoyable and productive.",
+    "blanks": [
+      {
+        "answer": "complain"
+      },
+      {
+        "answer": "evaluate"
+      },
+      {
+        "answer": "accordingly"
+      },
+      {
+        "answer": "conflicts"
+      }
+    ],
+    "distractors": [
+      "complaint",
+      "evaluation",
+      "according"
+    ],
+    "explanation": "1) After 'Students… often' you need a verb: 'complain about'. 'complaint' is a noun.\n2) 'ask students to evaluate' needs a bare verb. 'evaluation' is a noun.\n3) 'adjust marks accordingly' — an adverb meaning 'in a way that matches'. 'according' needs 'to'.\n4) 'prevent many conflicts' — a plural noun after 'many'.\nTip: 'accordingly' at the end of a clause is a common answer; 'according' never stands alone."
+  }
+]

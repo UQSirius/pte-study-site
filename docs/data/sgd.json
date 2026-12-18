@@ -1,0 +1,338 @@
+[
+  {
+    "id": "sgd-01",
+    "topic": "Banning phones in schools",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "I think schools should ban mobile phones completely during the school day. Students can't concentrate when notifications keep arriving, and teachers spend too much time telling people to put them away. In my experience, even a phone lying face down on the desk pulls attention away from the lesson."
+      },
+      {
+        "speaker": "B",
+        "text": "I understand the concern about distraction, but a total ban seems too strict to me. Phones can be useful learning tools. Students look up information, use dictionaries and record notes. Instead of banning them, schools should teach responsible use. Learning to manage technology is a skill they will need for the rest of their lives, at university and at work."
+      },
+      {
+        "speaker": "C",
+        "text": "I'm somewhere in between. I agree with you that phones are distracting in lessons, but I also think parents need to be able to contact their children. Maybe phones could be kept in lockers and used only at lunchtime. That way the school day stays focused, but families still have some reassurance."
+      },
+      {
+        "speaker": "A",
+        "text": "Parents can always call the school office if there's an emergency. And it's not only about lessons. At break time students sit on their phones instead of talking to each other or playing sport. Children are losing the habit of face-to-face conversation, and that worries me more than the lessons."
+      },
+      {
+        "speaker": "B",
+        "text": "That's a fair point about break times. But teenagers will use phones anyway once they leave school, so surely it's better to learn self-control in a supervised environment?"
+      },
+      {
+        "speaker": "C",
+        "text": "Perhaps the answer depends on age. Younger students might need a firm rule, while older students could be trusted with more freedom, as long as there are clear consequences if they misuse their phones. Schools already treat age groups differently for things like homework, so this wouldn't be unusual."
+      },
+      {
+        "speaker": "A",
+        "text": "I could accept that, as long as the rules are applied consistently by every teacher."
+      }
+    ],
+    "sampleAnswer": "The group discussed whether schools should ban mobile phones. The first speaker supported a complete ban during the school day, arguing that notifications distract students, teachers waste time enforcing rules, and students use phones at break time instead of socialising or playing sport. This speaker also said parents could contact the school office in an emergency. The second speaker disagreed with a total ban. This speaker argued that phones are useful learning tools for research, dictionaries and notes, and that schools should teach responsible use, because students need to develop self-control in a supervised environment before they leave school. The third speaker took a middle position. This speaker agreed that phones distract students in lessons but felt parents need to contact their children, and so suggested keeping phones in lockers and allowing them only at lunchtime. The third speaker then proposed that rules should depend on age, with firm rules for younger students and more freedom for older ones, backed by clear consequences. By the end, the first speaker accepted this compromise, provided the rules were applied consistently. Overall, the speakers agreed that phones can be distracting, but disagreed on whether a ban or teaching self-control is the better solution.",
+    "explanation": "Summarize Group Discussion is scored on whether you capture each speaker's position, their reasons, and the relationship between views (agreement, disagreement, compromise). Use a three-column note grid labelled A, B and C and write two or three keywords per turn. Report how the discussion developed — here, speaker A moves towards C's age-based compromise. Two minutes is long: plan an introduction, one section per speaker, and a final sentence on points of agreement and disagreement, and keep a steady pace throughout."
+  },
+  {
+    "id": "sgd-02",
+    "topic": "Four-day working week",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "I've been reading about trials of a four-day working week, and the results look impressive. Many companies reported that productivity stayed the same while staff were less stressed and took fewer sick days. Some firms even said their staff became more focused because they knew time was limited."
+      },
+      {
+        "speaker": "B",
+        "text": "Those trials are interesting, but most of the companies that took part volunteered. They were probably already well organised and enthusiastic. I'm not convinced the results would apply to every business. A small software start-up is very different from a factory or a busy restaurant."
+      },
+      {
+        "speaker": "C",
+        "text": "I think the type of work matters. In an office, people can cut unnecessary meetings and work more efficiently. But hospitals or shops need someone there every day, so they'd need to hire more staff, which costs money. For those sectors, a four-day week could easily mean higher prices for customers."
+      },
+      {
+        "speaker": "A",
+        "text": "That's true, but businesses also save money when staff are healthier and stay longer. Recruiting and training new employees is very expensive, and a four-day week is a powerful way to attract talent. In a competitive job market, that benefit could easily outweigh the extra costs."
+      },
+      {
+        "speaker": "B",
+        "text": "I'd agree that retention matters. My concern is that some workers would simply squeeze five days of work into four, which could make them more exhausted, not less. Longer days carry their own risks, especially in jobs that are physically demanding."
+      },
+      {
+        "speaker": "C",
+        "text": "So maybe the key is flexibility. Organisations could trial it in departments where it fits and measure the results carefully, instead of introducing one rule for everyone. That evidence would tell us much more than trials run by enthusiastic volunteers."
+      },
+      {
+        "speaker": "B",
+        "text": "A careful trial with honest measurement is something I'd support."
+      }
+    ],
+    "sampleAnswer": "The group was discussing the idea of a four-day working week. The first speaker was strongly in favour. This speaker referred to trials in which productivity stayed the same while staff were less stressed and took fewer sick days, and later added that companies save money because healthier employees stay longer and a shorter week helps attract talent. The second speaker was more sceptical. This speaker pointed out that the companies in the trials were volunteers and probably already well organised, so the results might not apply to every business. The same speaker also worried that workers might squeeze five days of work into four and become more exhausted, while agreeing that staff retention is important. The third speaker focused on the type of work. This speaker argued that offices could become more efficient, but hospitals and shops would need to hire extra staff, which is costly. The third speaker's conclusion was that organisations should be flexible, trialling the idea in suitable departments and measuring results carefully. In the end, the second speaker expressed support for such a trial. Overall, the group agreed that the idea has benefits but disagreed about how widely it could work.",
+    "explanation": "Track stance words: \"impressive\" (support), \"not convinced\" (scepticism), \"the type of work matters\" (conditional view). Speakers often partially agree (\"I'd agree that retention matters\") before raising a new concern; reporting such partial agreement accurately earns content marks. End your summary with the outcome of the discussion — here a shared acceptance of careful trials — because examiners look for the overall conclusion."
+  },
+  {
+    "id": "sgd-03",
+    "topic": "Group assignments at university",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Honestly, I find group assignments frustrating. There's always one person who does almost nothing, but everyone gets the same mark. It doesn't seem fair. I end up doing extra work just to protect my own grade, which is stressful. Last semester I practically wrote the whole report myself."
+      },
+      {
+        "speaker": "B",
+        "text": "I've had that experience too, but I still think group work is valuable. In almost every job you have to work with people you didn't choose, so university should prepare us for that. Learning to negotiate and divide tasks is a skill that employers value highly."
+      },
+      {
+        "speaker": "C",
+        "text": "I agree it's valuable, but the way it's assessed is the problem. If lecturers included peer evaluation, where each member rates the others' contribution, the marks would be fairer. At the moment the lecturer only sees the final report, not the process behind it. It would also encourage everyone to contribute from the beginning, because they know they'll be assessed by their teammates."
+      },
+      {
+        "speaker": "A",
+        "text": "Peer evaluation can help, but students are often reluctant to give a friend a low score. And international students who are less confident speaking up sometimes get overlooked even when they work hard. Cultural differences in how people participate can make the situation even harder."
+      },
+      {
+        "speaker": "B",
+        "text": "That's an important point. Maybe teams need clear roles from the start, and regular check-ins with a tutor, so problems are noticed early rather than at the deadline. Tutors are much better placed to solve problems in week four than in week twelve."
+      },
+      {
+        "speaker": "C",
+        "text": "Yes, and keeping a shared record of who did each task would give evidence if there's a dispute. Something as simple as a shared online document with names beside each task would work."
+      },
+      {
+        "speaker": "A",
+        "text": "If those things were in place, I'd probably feel much more positive about group work."
+      }
+    ],
+    "sampleAnswer": "The group discussed group assignments at university. The first speaker found them frustrating and unfair, because one member often does very little but everyone receives the same mark. The first speaker also noted that peer evaluation has limits, since students are reluctant to give friends low scores, and less confident international students can be overlooked even when they work hard. The second speaker agreed that this happens but still believed group work is valuable, as almost every job requires working with people you did not choose. This speaker suggested giving teams clear roles from the start and regular check-ins with a tutor so that problems are noticed early. The third speaker agreed that group work is useful but argued that assessment is the real problem. This speaker proposed peer evaluation, in which members rate each other's contribution, and later suggested keeping a shared record of who completed each task as evidence in disputes. By the end, the first speaker said they would feel more positive if these measures were introduced. Overall, all three agreed that the current assessment is the main weakness, and the discussion moved from complaints towards practical solutions.",
+    "explanation": "Notice how each turn builds on the previous one: a complaint, a defence of group work, a proposed fix, a limitation of the fix, and further fixes. Your summary should show this development, not just list opinions. Phrases such as \"agreed that ... but argued that\" let you report nuanced positions in one sentence. The final shift in speaker A's attitude is the discussion's outcome and makes a strong closing point."
+  },
+  {
+    "id": "sgd-04",
+    "topic": "Electric scooters in cities",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Our city council is deciding whether to keep the shared electric scooter scheme. Personally, I think it's been a success. They're cheap, quick for short trips, and they reduce car use. For a quick trip to the station or the shops, they're often faster than waiting for a bus."
+      },
+      {
+        "speaker": "B",
+        "text": "I'm not so sure they reduce car use. Some studies suggest most scooter trips replace walking or public transport, not driving. So the environmental benefit may be smaller than people assume. If that's true, we might be encouraging people to stop walking without reducing traffic at all."
+      },
+      {
+        "speaker": "C",
+        "text": "My biggest concern is safety. I've seen scooters left lying across footpaths, which is dangerous for elderly people and anyone with a vision impairment. And there have been quite a few injuries among riders. Hospitals in several cities have reported more head injuries since these schemes started."
+      },
+      {
+        "speaker": "A",
+        "text": "Those problems are real, but they come from poor regulation rather than the scooters themselves. Designated parking areas and lower speed limits in busy streets would solve a lot of that. Other cities have introduced fines for riders who leave scooters in the wrong place, and it has worked."
+      },
+      {
+        "speaker": "B",
+        "text": "Regulation would help with parking. Still, if the council wants to cut emissions, investing in buses and cycle lanes might achieve more for the same money. Buses carry far more people, and protected cycle lanes benefit everyone, not only scooter users."
+      },
+      {
+        "speaker": "C",
+        "text": "I could support keeping the scheme for a trial year with strict parking rules and better data on what trips they actually replace. The operators should be required to share their trip data with the council."
+      },
+      {
+        "speaker": "A",
+        "text": "That seems reasonable. Good data would settle a lot of these arguments."
+      }
+    ],
+    "sampleAnswer": "The group was discussing whether the city should keep its shared electric scooter scheme. The first speaker considered it a success because scooters are cheap, quick for short trips and, in this speaker's view, reduce car use. When safety problems were raised, the first speaker argued that they result from poor regulation rather than the scooters themselves, and suggested designated parking areas and lower speed limits. The second speaker questioned the environmental benefit, pointing to studies showing that most scooter trips replace walking or public transport rather than driving. Although accepting that regulation could fix parking, the second speaker argued that spending on buses and cycle lanes might cut emissions more effectively. The third speaker's main concern was safety. This speaker described scooters blocking footpaths, which endangers elderly people and those with vision impairments, and mentioned injuries to riders. The third speaker proposed keeping the scheme for a trial year with strict parking rules and collecting data on which trips scooters replace. The first speaker agreed, saying that good data would settle many of the arguments. Overall, the group agreed that the scheme has problems, but disagreed about its environmental value and the best use of public money.",
+    "explanation": "Each speaker here has a distinct angle: convenience and environment (A), evidence about trip replacement and cost-effectiveness (B), and safety (C). Labelling each speaker's angle in your notes makes the summary easy to organise. When a speaker cites evidence (\"some studies suggest\"), include it, because evidence is part of their argument. Close by naming both the agreement reached (a trial year) and the remaining disagreement."
+  },
+  {
+    "id": "sgd-05",
+    "topic": "Artificial intelligence in assessment",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Our department is considering using AI software to mark first-year essays. I think it could be a good idea. Lecturers spend hours marking, and an AI system could give students feedback within minutes. Students often wait several weeks for comments, and by then they've moved on to the next assignment. It could also help with consistency, because different markers sometimes grade the same essay quite differently."
+      },
+      {
+        "speaker": "B",
+        "text": "Fast feedback is useful, but I worry about accuracy. These systems can reward long sentences and sophisticated vocabulary even when the argument is weak. Students would quickly learn to write for the machine. There have also been cases where software produced very different marks for essays of similar quality."
+      },
+      {
+        "speaker": "C",
+        "text": "There's also a question of trust. If a student fails and wants to know why, someone has to explain the decision. I don't think students would accept a mark they can't question. Marks affect scholarships and progression, so the stakes are too high for a system nobody can explain. Being able to discuss your mark with a real person is part of learning from it."
+      },
+      {
+        "speaker": "A",
+        "text": "I'm not suggesting the AI should decide the final mark. It could give draft feedback on structure and grammar, and the lecturer could focus on the ideas. That would actually give lecturers more time to comment on argument and critical thinking."
+      },
+      {
+        "speaker": "B",
+        "text": "As a feedback tool on drafts, I'd be much more comfortable. The final grade should stay with a human. Students could revise their work before submitting it, which is where feedback helps most. Used that way, it would support learning instead of replacing the judgement of experienced academics."
+      },
+      {
+        "speaker": "C",
+        "text": "Agreed. And the department would need to be transparent with students about exactly how the software is used. Students should know what data is collected and who can see it."
+      }
+    ],
+    "sampleAnswer": "The group discussed whether their department should use AI software to mark first-year essays. The first speaker was positive, explaining that lecturers spend many hours marking and that AI could give students feedback within minutes. When the others raised concerns, the first speaker clarified that the aim was not for AI to decide final marks; instead, it could provide draft feedback on structure and grammar, allowing lecturers to concentrate on ideas. The second speaker was worried about accuracy. This speaker argued that such systems may reward long sentences and sophisticated vocabulary even when the argument is weak, so students would learn to write for the machine. However, the second speaker said they would be comfortable using AI as a feedback tool on drafts, provided the final grade remained with a human. The third speaker raised the issue of trust, pointing out that students who fail need someone to explain the decision and would not accept a mark they cannot question. The third speaker agreed with the compromise and added that the department must be transparent about how the software is used. Overall, the group agreed that AI could support feedback on drafts but should not replace human grading.",
+    "explanation": "A clarification (\"I'm not suggesting ...\") changes how a speaker's position should be reported: speaker A supports AI feedback, not AI grading. Missing this would misrepresent the speaker's view. This discussion reaches clear consensus, so the summary should end by stating it explicitly. Use reporting verbs with different strengths — explained, argued, warned, clarified, agreed — to show precision and range of vocabulary."
+  },
+  {
+    "id": "sgd-06",
+    "topic": "Tourism in historic towns",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Some historic towns are now so crowded with tourists that local residents are moving out. I think they should limit visitor numbers, for example with daily caps or entry fees. In some places, the number of people actually living in the old centre has halved in twenty years."
+      },
+      {
+        "speaker": "B",
+        "text": "But tourism pays for a lot in those places, from restaurants to the maintenance of old buildings. If you cap numbers, small businesses could lose their income. Many families have run the same shop or café for generations, and they depend on visitors. Many old buildings would fall into disrepair without the income from visitors."
+      },
+      {
+        "speaker": "C",
+        "text": "The problem is often concentration rather than total numbers. Everyone visits the same three streets in July. If visits were spread across the year and across more neighbourhoods, the pressure would be much lower. Most of the town is barely visited, while a few famous sights are overwhelmed. Better information and off-season discounts could encourage people to travel at different times."
+      },
+      {
+        "speaker": "A",
+        "text": "That would help, but I still think entry fees make sense. The money could go directly to residents, for example to fund affordable housing, which short-term holiday rentals have made scarce. Housing is the real crisis, because teachers and nurses can no longer afford to live there."
+      },
+      {
+        "speaker": "B",
+        "text": "If the fee revenue genuinely went back to the community, I'd be more open to it. My fear is that it just becomes another tax. We've all seen charges introduced for one purpose and then spent on something else entirely. Visitors are also less likely to accept a fee if they can't see where the money goes."
+      },
+      {
+        "speaker": "C",
+        "text": "Limiting short-term rentals might be more important than limiting tourists. That's what really pushes rents up for local people. Every flat that becomes a holiday rental is a home that a local family can no longer use."
+      }
+    ],
+    "sampleAnswer": "The group was talking about overcrowding from tourism in historic towns. The first speaker argued that visitor numbers should be limited through daily caps or entry fees, because residents are being forced to move out. The first speaker added that fee revenue could go directly to residents, for instance to fund affordable housing, which has become scarce because of short-term holiday rentals. The second speaker disagreed with caps, explaining that tourism supports restaurants, small businesses and the maintenance of old buildings, so limiting visitors could cost local people their income. However, the second speaker said they would be more open to fees if the money genuinely returned to the community rather than becoming another tax. The third speaker suggested the real problem was concentration rather than total numbers, since most tourists visit the same few streets in summer. This speaker proposed spreading visits across the year and across more neighbourhoods. The third speaker also argued that restricting short-term rentals might be more important than restricting tourists, as rentals push up rents. Overall, the speakers agreed that residents are under pressure, but they disagreed about whether limiting visitor numbers is the right solution.",
+    "explanation": "This discussion does not end in full agreement, so the summary should not invent one. Instead, state what they share (residents are under pressure) and where they differ (caps versus spreading visitors versus rental limits). Conditional agreement (\"if the revenue genuinely went back\") is an important nuance to report with \"provided that\" or \"if\". Keep each speaker's section roughly equal in length to show balanced coverage."
+  },
+  {
+    "id": "sgd-07",
+    "topic": "Library study spaces",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "The library is planning to convert one of the silent reading rooms into a collaborative study space with whiteboards and group tables. I think that's a mistake. Quiet study space is already hard to find during exams. Many students depend on the library because they share noisy accommodation where they can't work. Students were queuing for seats at eight in the morning during the last exam period."
+      },
+      {
+        "speaker": "B",
+        "text": "I actually welcome the change. Most courses now include group projects, and right now students end up meeting in noisy cafés because there's nowhere suitable on campus. Group work needs space to talk, write on a board and share a screen, and cafés offer none of that."
+      },
+      {
+        "speaker": "C",
+        "text": "Both needs are real. Maybe the issue is timing. During semester, more group space makes sense, but during exam weeks the room could return to silent study. The demand for each type of space changes a lot over the academic year. Some flexibility would mean we don't have to choose one group over the other."
+      },
+      {
+        "speaker": "A",
+        "text": "A flexible arrangement like that would be better than a permanent conversion. But it would need to be clearly signposted and enforced, otherwise people will keep talking. Without clear rules, the quiet students will simply give up and stop using the room."
+      },
+      {
+        "speaker": "B",
+        "text": "I'd support that. The library could also extend opening hours in exam periods to create more quiet capacity. Some universities keep their libraries open all night during exams, and students really appreciate it. That would ease the pressure without taking anything away from group study."
+      },
+      {
+        "speaker": "C",
+        "text": "And they should survey students first, so the decision is based on actual demand rather than assumptions. A short online survey would take little time and would show which spaces are actually full."
+      }
+    ],
+    "sampleAnswer": "The group discussed the library's plan to convert a silent reading room into a collaborative study space. The first speaker opposed the plan, arguing that quiet study space is already hard to find, especially during exams. The first speaker later accepted a flexible arrangement but insisted that it would need clear signs and enforcement so that people did not keep talking. The second speaker welcomed the change, explaining that most courses now include group projects and students currently have to meet in noisy cafés because there is nowhere suitable on campus. The second speaker supported the flexible approach and suggested extending opening hours during exam periods to create more quiet space. The third speaker acknowledged that both needs are real and suggested that the problem was one of timing. This speaker proposed using the room for group work during semester and returning it to silent study during exam weeks. The third speaker also recommended surveying students first, so that the decision would be based on actual demand rather than assumptions. Overall, the speakers began with opposing views but reached agreement on a flexible, evidence-based solution that meets the needs of both quiet and collaborative study.",
+    "explanation": "The turning point is speaker C's suggestion about timing; after it, all three build on a shared solution. Mark such turning points in your notes with an arrow or star. A high-scoring summary reports the starting positions, the turning point and each speaker's later addition (enforcement, longer hours, a survey). Sentences like \"The first speaker later accepted ... but insisted ...\" show how positions changed, which is exactly what this task tests."
+  },
+  {
+    "id": "sgd-08",
+    "topic": "Learning a musical instrument",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "I think every child should learn a musical instrument at primary school. Research links music training to better memory and concentration, and it teaches discipline because you have to practise regularly. Performing in front of others also builds confidence, which helps in many other subjects. It's also simply a source of joy that many children would otherwise never experience."
+      },
+      {
+        "speaker": "B",
+        "text": "Music is wonderful, but making it compulsory is another matter. Instruments and lessons are expensive, and schools already struggle to fit maths and literacy into the timetable. There are only so many hours in the school day, and something else would have to be cut."
+      },
+      {
+        "speaker": "C",
+        "text": "I'd be cautious about the research too. Children who learn instruments often come from families with more money and education, so it's hard to know whether music causes the benefits. Those families also tend to read more with their children and support them in other ways. A careful study would need to compare children from similar backgrounds."
+      },
+      {
+        "speaker": "A",
+        "text": "That's a fair point, but even apart from the research, music is part of a rounded education. And if it's left to parents, only wealthier children get the opportunity. Art and sport are in the curriculum for the same reason, even though they're not tested in exams."
+      },
+      {
+        "speaker": "B",
+        "text": "The equity argument is a strong one. Perhaps schools could offer free group lessons rather than individual tuition, which would be much cheaper. Some schools already do this with recorders or ukuleles, which cost very little. Group teaching is also more social, which suits young children."
+      },
+      {
+        "speaker": "C",
+        "text": "Group lessons for a year or two, and then let children choose whether to continue. That way everyone gets the experience without forcing it on those who aren't interested. Children who discover a real interest could then move on to individual lessons."
+      }
+    ],
+    "sampleAnswer": "The group was discussing whether every child should learn a musical instrument at primary school. The first speaker strongly supported this, saying research links music training to better memory and concentration and that regular practice teaches discipline. When this evidence was questioned, the first speaker argued that music is part of a rounded education anyway, and that if lessons are left to parents, only wealthier children will benefit. The second speaker liked music but opposed making it compulsory, because instruments and lessons are expensive and schools already struggle to fit maths and literacy into the timetable. However, the second speaker found the equity argument convincing and suggested free group lessons, which would be cheaper than individual tuition. The third speaker was cautious about the research, explaining that children who learn instruments often come from wealthier, better-educated families, so it is unclear whether music actually causes the benefits. This speaker proposed group lessons for one or two years, after which children could choose whether to continue. Overall, the speakers disagreed at first about compulsory music, but they converged on free group lessons as a fair and affordable compromise.",
+    "explanation": "Speaker C's point is about correlation versus causation, a common academic idea. Summarise it in plain words (\"it is unclear whether music causes the benefits\") rather than using jargon you might mispronounce. Watch for which argument persuades whom: B is moved by the equity argument, not the research. Reporting what changed a speaker's mind is a high-value detail."
+  },
+  {
+    "id": "sgd-09",
+    "topic": "Eating less meat",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Our student union wants to make Mondays meat-free in all campus cafés to reduce the university's carbon footprint. I think it's a sensible step. Meat, especially beef, produces far more emissions than plant-based food. Universities should lead by example, and the cafés serve thousands of meals every day."
+      },
+      {
+        "speaker": "B",
+        "text": "I agree that diet matters for the climate, but forcing people doesn't feel right. Students should be able to choose what they eat, and a ban might just send them to off-campus fast-food outlets. Students already have very little control over their lives on campus, and food is a personal choice. There's also a risk that the cafés lose income if students eat elsewhere on Mondays."
+      },
+      {
+        "speaker": "C",
+        "text": "What if instead of a ban, the cafés made the vegetarian options cheaper and placed them first on the menu? Studies show people often choose whatever is most convenient. If the vegetarian meal is the first thing they see and costs less, many students will take it."
+      },
+      {
+        "speaker": "A",
+        "text": "That could work, but it might be slower. One day a week without meat is not a huge sacrifice, and it sends a strong message about the university's values. Climate change is urgent, so we can't wait years for small changes in behaviour."
+      },
+      {
+        "speaker": "B",
+        "text": "I think the message would be stronger if students chose it themselves. A voluntary pledge or a campaign could raise awareness without causing resentment. People who feel forced are more likely to resist the idea of eating less meat altogether."
+      },
+      {
+        "speaker": "C",
+        "text": "We could try the menu changes for one semester and measure how much meat consumption falls. If it doesn't work, the union could reconsider the meat-free day. That way the decision would be based on evidence rather than on who argues the loudest."
+      }
+    ],
+    "sampleAnswer": "The group discussed a student union proposal to make Mondays meat-free in campus cafés to reduce the university's carbon footprint. The first speaker supported the proposal, explaining that meat, particularly beef, produces far more emissions than plant-based food. This speaker argued that one meat-free day is not a big sacrifice and that it would send a strong message about the university's values, while admitting that alternatives could work but might be slower. The second speaker agreed that diet affects the climate but objected to forcing people, arguing that students should choose what they eat and that a ban might push them towards off-campus fast-food outlets. The second speaker preferred a voluntary pledge or awareness campaign, believing a chosen change sends a stronger message and avoids resentment. The third speaker suggested an alternative: making vegetarian options cheaper and listing them first on menus, since studies show people often choose the most convenient option. The third speaker proposed testing these changes for one semester and measuring the fall in meat consumption, with the meat-free day reconsidered if they failed. Overall, the group agreed on the goal of reducing meat consumption but disagreed about whether compulsion or encouragement is the best method.",
+    "explanation": "All three speakers share the same goal but disagree on the method — a very common pattern. Make that distinction explicit in your conclusion (\"agreed on the goal but disagreed about the method\"), because it shows you understood the structure of the debate. Include each speaker's reasoning, not just their position: emissions (A), freedom and unintended effects (B), convenience and evidence (C)."
+  },
+  {
+    "id": "sgd-10",
+    "topic": "Online versus in-person lectures",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Since lectures started being recorded, I hardly ever attend in person. I can watch at double speed, pause to take notes, and rewatch difficult parts before the exam. Some lecturers speak quite slowly, so I can cover a whole week's material in a single afternoon. Being able to choose when I study fits much better around my part-time job."
+      },
+      {
+        "speaker": "B",
+        "text": "I find that recordings make me procrastinate. I tell myself I'll watch them later, and then I have ten hours to catch up at the end of semester. Going to the lecture hall gives my week some structure. I know several friends who fell so far behind that they never really caught up."
+      },
+      {
+        "speaker": "C",
+        "text": "For me the main benefit of attending is being able to ask questions and meet classmates. Especially in first year, that's how you form study groups and feel part of the university. It's much easier to approach a lecturer at the end of a class than to send an email. I met most of my current friends by sitting next to them in first-year lectures."
+      },
+      {
+        "speaker": "A",
+        "text": "That's true for first-year students, I suppose. But for people who work part-time or live far away, recordings make it possible to study at all. For them, compulsory attendance would mean dropping out or failing."
+      },
+      {
+        "speaker": "B",
+        "text": "I'm not saying recordings should be removed. They're a great backup. I just think students should be encouraged to attend when they can. Universities could remind students that attendance is linked to better results. Recordings are excellent for revision, but they shouldn't replace the weekly routine."
+      },
+      {
+        "speaker": "C",
+        "text": "Maybe lectures in person could include more interaction, like short discussions or live problem solving, so there's a real reason to be there that a recording can't replace. If students actively take part, the experience becomes more valuable than simply listening."
+      }
+    ],
+    "sampleAnswer": "The group discussed whether students should attend lectures in person or watch recordings. The first speaker rarely attends in person because recordings make it possible to watch at double speed, pause to take notes and rewatch difficult sections before exams. This speaker also stressed that recordings make study possible for students who work part-time or live far away, while accepting that attending is useful for first-year students. The second speaker said that recordings lead to procrastination and many hours of catching up at the end of semester, while attending gives the week structure. This speaker clarified that recordings should not be removed, as they are a valuable backup, but believed students should be encouraged to attend when possible. The third speaker valued in-person lectures mainly for the chance to ask questions and meet classmates, which helps first-year students form study groups and feel part of the university. This speaker suggested making lectures more interactive, with short discussions or live problem solving, so that attending offers something a recording cannot. Overall, the speakers agreed that recordings are useful, but felt in-person lectures should give students a real reason to attend.",
+    "explanation": "Personal experiences in a discussion should be summarised as reasons (\"recordings lead to procrastination\") rather than as anecdotes. Each speaker also concedes something to another; including those concessions shows the discussion's balance. The final suggestion from speaker C reframes the debate, so it belongs near the end of your summary, followed by a one-sentence overall conclusion."
+  }
+]

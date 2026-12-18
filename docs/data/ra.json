@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ra-01",
+    "topic": "Marine biology",
+    "text": "Coral reefs cover less than one per cent of the ocean floor, yet they support roughly a quarter of all known marine species. Because reef-building corals depend on algae living inside their tissues, even a small rise in water temperature can cause them to expel these partners, leaving the reef pale, weakened and vulnerable.",
+    "hardWords": ["roughly", "species", "reef-building", "algae", "tissues", "temperature", "expel", "vulnerable"],
+    "explanation": "Pause briefly at each comma and at the full stop; the second sentence is long, so break it after 'tissues' and after 'partners'. 'Algae' is pronounced AL-jee and 'species' SPEE-sheez. Stress the contrast word 'yet' slightly to show the logic. Keep the three final adjectives evenly paced rather than rushing the list."
+  },
+  {
+    "id": "ra-02",
+    "topic": "Economic history",
+    "text": "The introduction of paper money in eleventh-century China transformed long-distance trade. Merchants no longer had to carry heavy strings of copper coins between cities. Instead, they deposited their coins with trusted shops and received printed notes in return, a system that eventually came under government control as officials recognised its enormous potential.",
+    "hardWords": ["eleventh-century", "transformed", "merchants", "deposited", "eventually", "government", "officials", "recognised", "enormous", "potential"],
+    "explanation": "This passage has three sentences of increasing length. Read 'eleventh-century China' as a single unit with the stress on CHI-na. Pause after 'Instead' and after 'in return'. Words such as 'eventually' and 'officials' have unstressed syllables that should be reduced, not over-pronounced; natural rhythm scores better than careful word-by-word reading."
+  },
+  {
+    "id": "ra-03",
+    "topic": "Psychology",
+    "text": "Researchers studying memory have found that people recall information more accurately when they are tested on it than when they simply reread it. This effect, often called retrieval practice, appears to strengthen the pathways the brain uses to locate stored knowledge, which explains why regular low-stakes quizzes can be more valuable than additional revision.",
+    "hardWords": ["researchers", "accurately", "retrieval", "strengthen", "pathways", "low-stakes", "quizzes", "additional", "revision"],
+    "explanation": "Mark a short pause after 'reread it', after 'retrieval practice' and after 'knowledge'. 'Strengthen' contains a difficult consonant cluster; say it as STRENG-thun without adding an extra vowel. The phrase 'often called retrieval practice' is an aside, so lower your voice slightly and keep it moving. Finish with steady falling intonation on 'revision'."
+  },
+  {
+    "id": "ra-04",
+    "topic": "Urban planning",
+    "text": "Many cities are replacing car parks with small public spaces known as pocket parks. Although each one occupies only a few hundred square metres, together they can lower local temperatures, absorb rainwater during storms and give residents somewhere to meet. Planners argue that their value lies in being close to home rather than in their size.",
+    "hardWords": ["replacing", "occupies", "hundred", "metres", "temperatures", "absorb", "residents", "planners"],
+    "explanation": "The middle sentence contains a list of three benefits; read it with a slight rise on 'temperatures' and 'storms' and a fall on 'meet'. Pause after 'square metres'. In 'temperatures' the middle syllable is reduced: TEM-pruh-chuhz. Do not stop to correct a mispronounced word; continuing smoothly protects your fluency score."
+  },
+  {
+    "id": "ra-05",
+    "topic": "Astronomy",
+    "text": "When astronomers observe a distant galaxy, they are seeing light that left it millions or even billions of years ago. In this sense, a telescope works like a time machine. By comparing galaxies at different distances, scientists can reconstruct how these vast systems formed, merged and changed over the history of the universe.",
+    "hardWords": ["astronomers", "galaxy", "billions", "telescope", "reconstruct", "systems", "merged", "universe"],
+    "explanation": "Stress 'astronomers' on the second syllable: uh-STRON-uh-muhz. The short middle sentence is a good place to reset your breath. Group 'formed, merged and changed' as a rhythmic list. Avoid reading every word with equal weight; content words such as 'distant', 'light' and 'time machine' should carry the stress."
+  },
+  {
+    "id": "ra-06",
+    "topic": "Public health",
+    "text": "Handwashing is one of the cheapest and most effective ways to prevent the spread of infection. Yet it only became standard practice in hospitals during the nineteenth century, after doctors noticed that death rates fell dramatically on wards where staff cleaned their hands between patients. Today, it remains central to infection control worldwide.",
+    "hardWords": ["effective", "infection", "standard", "nineteenth", "dramatically", "wards", "patients", "worldwide"],
+    "explanation": "Break the long second sentence after 'nineteenth century' and after 'dramatically'. 'Dramatically' has five syllables with stress on the second: druh-MAT-ik-lee. Emphasise 'Yet' to signal the contrast. Practise linking 'death rates fell' smoothly; it is easy to swallow the final consonants, which can reduce your pronunciation score."
+  },
+  {
+    "id": "ra-07",
+    "topic": "Linguistics",
+    "text": "Children acquire their first language with remarkable speed, often producing complex sentences before the age of four. Linguists continue to debate how much of this ability is innate and how much depends on exposure. What is clear, however, is that frequent conversation with caregivers plays a decisive role in building vocabulary.",
+    "hardWords": ["acquire", "remarkable", "producing", "linguists", "innate", "exposure", "caregivers", "decisive", "vocabulary"],
+    "explanation": "Pause after 'speed', after 'innate' and around the word 'however', which is set off by commas. 'Vocabulary' is stressed on the second syllable: voh-KAB-yuh-luh-ree. 'Innate' is stressed on the second syllable as well. Use the 30 to 40 seconds of preparation to say the hard words silently, then begin promptly when recording starts."
+  },
+  {
+    "id": "ra-08",
+    "topic": "Agriculture",
+    "text": "Vertical farms grow crops in stacked layers inside buildings, using artificial lighting and carefully controlled nutrients. Supporters say they use far less water and land than conventional farms and can operate close to the consumers they supply. Critics, however, point out that the electricity required for lighting can make them expensive to run.",
+    "hardWords": ["vertical", "artificial", "nutrients", "conventional", "consumers", "critics", "electricity", "expensive"],
+    "explanation": "The passage moves from description to support to criticism, so mark a pause before 'Supporters' and before 'Critics'. 'Electricity' is stressed on the third syllable: ih-lek-TRIS-ih-tee. Keep 'stacked layers' crisp by pronouncing the final -ed as a soft t sound. A natural, conversational pace scores better than a slow, deliberate one."
+  },
+  {
+    "id": "ra-09",
+    "topic": "Architecture",
+    "text": "Traditional courtyard houses, found from Morocco to northern China, share a surprisingly similar design. Rooms face inward onto an open central space, which provides light, encourages air to circulate and offers privacy from the street. Architects are now revisiting this layout as a low-energy way to keep dense urban housing cool.",
+    "hardWords": ["traditional", "courtyard", "Morocco", "surprisingly", "circulate", "privacy", "architects", "revisiting", "urban"],
+    "explanation": "Treat 'found from Morocco to northern China' as an aside between commas. 'Architects' begins with a k sound: AR-kih-tekts. 'Circulate' is SUR-kyuh-layt. The three functions of the courtyard form a list; rise slightly on 'light' and 'circulate' and fall on 'street'. Do not hesitate on proper nouns; say them confidently and move on."
+  },
+  {
+    "id": "ra-10",
+    "topic": "Behavioural economics",
+    "text": "Shoppers frequently judge a price by comparing it with the first figure they see, a tendency researchers call anchoring. A jacket reduced from three hundred dollars to one hundred and fifty can appear to be a bargain, even if similar jackets usually sell for less. Retailers use this effect deliberately when displaying discounts.",
+    "hardWords": ["frequently", "tendency", "anchoring", "reduced", "bargain", "similar", "retailers", "deliberately", "displaying"],
+    "explanation": "Read the numbers smoothly as words: 'three hundred dollars' and 'one hundred and fifty'. 'Anchoring' begins with the sound ANG-ker. Pause after 'see' and after 'bargain'. 'Deliberately' has five syllables, stressed on the second: dih-LIB-uh-ruht-lee. Keeping an even rhythm through the numbers is the main challenge in this passage."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "wfd-01",
+    "topic": "Library services",
+    "text": "Students must return all borrowed books before the end of semester.",
+    "explanation": "Eleven words, one point each. Listen for the modal 'must' and the plural 'books'; a missing -s on 'books' costs a point. 'Borrowed' ends in a soft -ed that is easy to drop. 'End of semester' has no article in this sentence, so do not add 'the'. Tip: type the content words first in a skeleton (students return borrowed books end semester), then fill the small grammar words from what sounds natural."
+  },
+  {
+    "id": "wfd-02",
+    "topic": "Climate science",
+    "text": "Rising ocean temperatures are changing the migration patterns of many species.",
+    "explanation": "Eleven words. The subject 'temperatures' is plural, so the verb is 'are changing', not 'is changing'. 'Migration patterns' is a common academic collocation; spell 'migration' with one g and one r before the -ation. 'Species' is both singular and plural, so it never takes an extra -s. Tip: check subject–verb agreement before submitting; it is the most common lost point in this task."
+  },
+  {
+    "id": "wfd-03",
+    "topic": "Research methods",
+    "text": "The research team collected data from three hundred participants over two years.",
+    "explanation": "Twelve words. Write numbers exactly as you hear them; words such as 'three hundred' are safest when typed as words. 'Data' is often misheard as 'date'; the context of a research team makes 'data' the only sensible choice. 'Participants' is plural after a number. Tip: use meaning to repair sounds you are unsure of: researchers collect data, not dates."
+  },
+  {
+    "id": "wfd-04",
+    "topic": "Assessment",
+    "text": "Assignments submitted after the deadline will receive a penalty of ten percent.",
+    "explanation": "Twelve words. 'Submitted' doubles the t before -ed. 'Will receive' follows the 'i before e except after c' pattern: receive. 'Percent' may be written as one word. The passive structure 'assignments submitted after the deadline' has no 'that are', so do not insert words you did not hear. Tip: extra words do not lose points directly, but they often replace a correct word you would otherwise have scored."
+  },
+  {
+    "id": "wfd-05",
+    "topic": "Urban planning",
+    "text": "Public transport networks play a vital role in reducing traffic congestion.",
+    "explanation": "Eleven words. 'Play a vital role in' is a fixed academic phrase; knowing it lets you fill 'a' and 'in' even if they were spoken quickly. 'Congestion' is spelled with -gestion. 'Reducing' follows the preposition 'in', so it takes -ing. Tip: learn common collocations such as 'play a role', 'have an impact on', 'pose a threat to'; they make dictation sentences predictable."
+  },
+  {
+    "id": "wfd-06",
+    "topic": "Nutrition",
+    "text": "A balanced diet provides the energy needed for both physical and mental activity.",
+    "explanation": "Fourteen words, which is long for this task. Chunk it: 'A balanced diet / provides the energy / needed for / both physical and mental activity'. 'Provides' agrees with the singular 'diet'. 'Physical' is spelled with ph and y. 'Both … and' is a paired structure, so if you hear 'both', expect 'and'. Tip: hold long sentences as three or four meaning chunks rather than a list of words."
+  },
+  {
+    "id": "wfd-07",
+    "topic": "Economics",
+    "text": "Small businesses often struggle to access affordable credit during economic downturns.",
+    "explanation": "Eleven words. 'Businesses' is plural and has the spelling b-u-s-i-n-e-s-s-e-s. 'Struggle to access' uses the infinitive. 'Affordable' has a double f, and 'downturns' is plural after 'during economic'. Tip: words with many syllables are usually the content words carrying the meaning, so prioritise spelling them correctly; each still earns only one point, the same as 'to'."
+  },
+  {
+    "id": "wfd-08",
+    "topic": "Campus life",
+    "text": "The orientation session for new students begins at nine tomorrow morning.",
+    "explanation": "Eleven words. 'Orientation' has the pattern o-r-i-e-n-t-a-t-i-o-n. 'Session' has a double s twice. 'Begins' agrees with the singular 'session', not with 'students'. Numbers spoken as words such as 'nine' can be typed as words. Tip: when a plural noun sits between the subject and the verb, find the real subject before choosing the verb form."
+  },
+  {
+    "id": "wfd-09",
+    "topic": "History",
+    "text": "Ancient trade routes connected distant civilisations and spread new ideas across continents.",
+    "explanation": "Twelve words. 'Civilisations' uses British spelling with s; the z spelling is also accepted if used consistently, but the plural -s must be there. 'Connected' and 'spread' are both past tense; 'spread' does not change form. 'Across continents' has no article. Tip: notice when a sentence lists two verbs joined by 'and'; both usually share the same tense."
+  },
+  {
+    "id": "wfd-10",
+    "topic": "Technology",
+    "text": "Artificial intelligence is increasingly used to analyse large sets of medical images.",
+    "explanation": "Twelve words. 'Analyse' is the British spelling; 'analyze' is also accepted. 'Increasingly' is an adverb ending in -ly; listen for the final syllable. 'Sets of medical images' needs plural -s on both 'sets' and 'images'. Tip: passive verbs such as 'is used to' are frequent in academic sentences, so expect 'is … used' when the subject is a technology."
+  }
+]

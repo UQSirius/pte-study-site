@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rs-01",
+    "topic": "Library services",
+    "text": "The library will extend its opening hours during the final week of semester.",
+    "explanation": "Chunk the sentence into three groups: 'The library will extend' / 'its opening hours' / 'during the final week of semester'. Remembering meaning units is far easier than remembering thirteen separate words. Keep the article 'the' before 'final week'; small function words count towards your content score."
+  },
+  {
+    "id": "rs-02",
+    "topic": "Assessment",
+    "text": "Students who submit their assignments late without an extension will lose marks each day.",
+    "explanation": "The core message is 'students ... will lose marks each day'; the relative clause 'who submit their assignments late without an extension' is the detail. Hold the overall shape in mind and fill in the middle. Even if you miss 'without an extension', repeating the rest fluently still earns a solid score."
+  },
+  {
+    "id": "rs-03",
+    "topic": "Laboratory safety",
+    "text": "Please make sure that all chemicals are returned to the cabinet before you leave the laboratory.",
+    "explanation": "Instructions like this are common in the test. Chunks: 'Please make sure' / 'that all chemicals are returned' / 'to the cabinet' / 'before you leave the laboratory'. Pronounce 'laboratory' in British style as luh-BOR-uh-tree. Copy the speaker's intonation, which falls at the end of an instruction."
+  },
+  {
+    "id": "rs-04",
+    "topic": "Climate science",
+    "text": "Rising sea temperatures are changing the migration patterns of many species of fish.",
+    "explanation": "Focus on the noun phrases: 'rising sea temperatures', 'migration patterns', 'many species of fish'. These carry the meaning and most of the content marks. Start speaking immediately after the tone; a delay of three seconds closes the microphone in the real test."
+  },
+  {
+    "id": "rs-05",
+    "topic": "Course enrolment",
+    "text": "If you want to change your elective, you need to speak to the course coordinator first.",
+    "explanation": "This is a conditional sentence: 'If you want to change your elective' / 'you need to speak to the course coordinator first'. Notice the word 'first' at the end; final words are often dropped under pressure. Rehearse imitating the rise on 'elective' and the fall on 'first'."
+  },
+  {
+    "id": "rs-06",
+    "topic": "History",
+    "text": "The printing press made books cheaper and helped spread new ideas across Europe.",
+    "explanation": "Two parallel verb phrases share one subject: 'made books cheaper' and 'helped spread new ideas across Europe'. Recognising parallel structure helps you recall both halves. Link 'helped spread' smoothly; dropping the -ed ending is a common pronunciation error."
+  },
+  {
+    "id": "rs-07",
+    "topic": "Research methods",
+    "text": "A larger sample size would make the results of the survey much more reliable.",
+    "explanation": "Chunks: 'A larger sample size' / 'would make the results of the survey' / 'much more reliable'. The modal 'would' is easy to drop; it changes the meaning, so keep it. Stress the content words 'larger', 'sample', 'results', 'survey' and 'reliable'."
+  },
+  {
+    "id": "rs-08",
+    "topic": "Student services",
+    "text": "Counselling appointments can be booked online or by visiting the student centre in person.",
+    "explanation": "The sentence offers two options joined by 'or': 'booked online' or 'by visiting the student centre in person'. Listening for the connector helps you rebuild the structure. If you lose a word, keep going at the same pace instead of stopping; fluency is scored separately from content."
+  },
+  {
+    "id": "rs-09",
+    "topic": "Economics",
+    "text": "Inflation tends to rise when demand grows faster than the economy can produce goods.",
+    "explanation": "This is a cause-and-effect statement: 'Inflation tends to rise' / 'when demand grows faster' / 'than the economy can produce goods'. Understanding the logic lets you reconstruct words you did not catch exactly. Pronounce 'economy' with stress on the second syllable: ih-KON-uh-mee."
+  },
+  {
+    "id": "rs-10",
+    "topic": "Group work",
+    "text": "Each member of the group is expected to contribute equally to the final presentation.",
+    "explanation": "Chunks: 'Each member of the group' / 'is expected to contribute equally' / 'to the final presentation'. 'Contribute' is stressed on the second syllable: kun-TRIB-yoot. Short, high-frequency academic sentences like this appear often, so practise until you can repeat them in one smooth breath."
+  }
+]

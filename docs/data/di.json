@@ -1,0 +1,236 @@
+[
+  {
+    "id": "di-01",
+    "topic": "Renewable electricity",
+    "chart": {
+      "kind": "bar",
+      "title": "Share of electricity from renewable sources, 2023",
+      "unit": "%",
+      "yLabel": "Share of total generation (%)",
+      "categories": ["Norway", "Brazil", "Germany", "Australia", "Japan", "India"],
+      "series": [{ "name": "Renewable share", "values": [98, 89, 52, 39, 26, 21] }]
+    },
+    "sampleAnswer": "The bar chart compares the share of electricity generated from renewable sources in six countries in 2023. Overall, there is a very wide gap between the leading and the trailing countries. Norway has by far the highest proportion, at ninety-eight per cent, followed by Brazil at eighty-nine per cent. Germany produces just over half of its electricity from renewables, while Australia stands at thirty-nine per cent. At the other end, Japan and India have the lowest shares, at twenty-six and twenty-one per cent respectively. In conclusion, renewable use varies enormously between these economies.",
+    "keyFeatures": [
+      "Norway highest at 98%, Brazil second at 89%",
+      "Germany just over half (52%), Australia 39%",
+      "Japan (26%) and India (21%) lowest",
+      "Very large gap between leaders and the rest"
+    ],
+    "explanation": "A single-series bar chart rewards a ranking: name the highest, the middle group and the lowest, each with its value. You do not need every number; six bars can be covered in pairs (\"Japan and India ... respectively\"). Start with what the chart shows, give an overall comparison, then specifics, then a one-line conclusion. Saying numbers as words keeps fluency smooth. Content scores depend on mentioning the main features accurately, so double-check that the two extremes are right before you start speaking."
+  },
+  {
+    "id": "di-02",
+    "topic": "University enrolment by gender",
+    "chart": {
+      "kind": "bar",
+      "title": "New university enrolments by field of study, by gender",
+      "unit": "thousand students",
+      "yLabel": "Students (thousands)",
+      "categories": ["Engineering", "Health", "Education", "Business", "Arts"],
+      "series": [
+        { "name": "Male", "values": [42, 18, 9, 35, 14] },
+        { "name": "Female", "values": [13, 51, 27, 33, 22] }
+      ]
+    },
+    "sampleAnswer": "This bar chart shows new university enrolments in five fields of study, divided by gender and measured in thousands of students. The most striking feature is the contrast between engineering and health. Engineering attracted forty-two thousand men but only thirteen thousand women, whereas health was dominated by women, with fifty-one thousand compared with eighteen thousand men. Education and the arts also had more female students. Business, however, was almost evenly balanced, at thirty-five thousand men and thirty-three thousand women. Overall, the choice of field differs considerably between the genders.",
+    "keyFeatures": [
+      "Engineering male-dominated: 42k men vs 13k women",
+      "Health female-dominated: 51k women vs 18k men",
+      "Education and arts more female",
+      "Business nearly equal (35k vs 33k)"
+    ],
+    "explanation": "With two series, the examiner wants comparison, not a list of ten numbers. Pick the largest contrasts (engineering and health), group the categories that follow the same pattern (education and arts), and mention the exception (business is balanced). Linking words such as \"whereas\", \"compared with\" and \"however\" show the relationships and raise both content and fluency. Always state the unit once (thousands of students) so the figures make sense."
+  },
+  {
+    "id": "di-03",
+    "topic": "Household water use",
+    "chart": {
+      "kind": "pie",
+      "title": "Average household water use by activity",
+      "unit": "%",
+      "slices": [
+        { "label": "Showers and baths", "value": 34 },
+        { "label": "Toilet flushing", "value": 22 },
+        { "label": "Laundry", "value": 17 },
+        { "label": "Garden", "value": 14 },
+        { "label": "Kitchen", "value": 9 },
+        { "label": "Other", "value": 4 }
+      ]
+    },
+    "sampleAnswer": "The pie chart illustrates how an average household uses water across six activities. Showers and baths account for the largest share, at thirty-four per cent, which is roughly one third of all water use. Toilet flushing comes second with twenty-two per cent, followed by laundry at seventeen per cent. Watering the garden represents fourteen per cent, while the kitchen uses only nine per cent. Other activities make up just four per cent. Overall, bathroom activities together consume more than half of household water.",
+    "keyFeatures": [
+      "Showers and baths largest at 34% (about a third)",
+      "Toilet 22%, laundry 17%",
+      "Garden 14%, kitchen 9%, other 4%",
+      "Bathroom uses together exceed half"
+    ],
+    "explanation": "For pie charts, describe parts of a whole: the largest slice, the order of the others, and the smallest. A useful upgrade is a combined observation that is not printed on the chart, such as \"bathroom activities together consume more than half\" (34 + 22 = 56). This shows understanding rather than reading out labels. Fractions (\"roughly one third\") add variety. Keep the pace even; with six slices it is fine to merge the last two into one sentence."
+  },
+  {
+    "id": "di-04",
+    "topic": "Smartphone ownership",
+    "chart": {
+      "kind": "line",
+      "title": "Smartphone ownership by age group, 2012–2024",
+      "unit": "%",
+      "yLabel": "Adults owning a smartphone (%)",
+      "categories": ["2012", "2015", "2018", "2021", "2024"],
+      "series": [
+        { "name": "18–34", "values": [66, 86, 94, 96, 97] },
+        { "name": "35–54", "values": [45, 70, 85, 90, 93] },
+        { "name": "55 and over", "values": [14, 30, 52, 68, 79] }
+      ]
+    },
+    "sampleAnswer": "The line graph shows the percentage of adults owning a smartphone in three age groups between 2012 and 2024. Ownership rose in every group. Young adults aged eighteen to thirty-four started highest, at sixty-six per cent, and reached ninety-seven per cent by 2024, levelling off after 2018. The middle group climbed from forty-five to ninety-three per cent. The most dramatic change was among people aged fifty-five and over, whose ownership increased from just fourteen per cent to seventy-nine per cent. In short, the gap between generations narrowed considerably.",
+    "keyFeatures": [
+      "All three groups increased",
+      "18–34: 66% to 97%, flattening after 2018",
+      "35–54: 45% to 93%",
+      "55+: 14% to 79%, fastest growth; gap narrowed"
+    ],
+    "explanation": "Line graphs are about trends over time. For each line give the start and end values and the shape (steady rise, levelling off). Then identify the most significant change and the overall pattern — here, the narrowing gap between age groups. Vocabulary for trends (rose, climbed, levelled off, increased dramatically) is what the content and vocabulary criteria look for. Do not describe every year; start, end and one turning point are enough within 40 seconds."
+  },
+  {
+    "id": "di-05",
+    "topic": "Coffee production process",
+    "chart": {
+      "kind": "process",
+      "title": "From coffee cherry to roasted bean",
+      "steps": [
+        "Ripe cherries are picked by hand",
+        "Pulp is removed from the beans",
+        "Beans are fermented and washed",
+        "Beans are dried in the sun for two weeks",
+        "Dried beans are sorted and graded",
+        "Beans are roasted and packaged"
+      ]
+    },
+    "sampleAnswer": "The diagram illustrates the six stages involved in turning coffee cherries into roasted beans. The process begins when ripe cherries are picked by hand. Next, the pulp is removed, and the beans are fermented and washed. After that, they are spread out and dried in the sun for about two weeks. Once dry, the beans are sorted and graded according to quality. Finally, they are roasted and packaged for sale. Overall, the process moves from harvesting, through cleaning and drying, to grading and roasting.",
+    "keyFeatures": [
+      "Six stages from picking to packaging",
+      "Pulp removal, fermentation and washing",
+      "Two weeks of sun drying",
+      "Sorting and grading before roasting"
+    ],
+    "explanation": "Process diagrams need sequence language: \"begins\", \"next\", \"after that\", \"once\", \"finally\". Use the passive voice (\"the pulp is removed\") because the focus is on what happens to the product, not who does it. State how many stages there are at the start and group them into phases in the conclusion. If a step contains a time or quantity (two weeks), include it — specific details count as content."
+  },
+  {
+    "id": "di-06",
+    "topic": "Public transport use",
+    "chart": {
+      "kind": "table",
+      "title": "Average weekday passengers on city public transport (thousands)",
+      "columns": ["Mode", "2019", "2021", "2023"],
+      "rows": [
+        ["Train", "410", "190", "360"],
+        ["Bus", "320", "210", "300"],
+        ["Tram", "150", "80", "140"],
+        ["Ferry", "25", "12", "31"]
+      ]
+    },
+    "sampleAnswer": "The table shows average weekday passenger numbers, in thousands, for four types of public transport in 2019, 2021 and 2023. All four modes followed a similar pattern: a sharp fall in 2021 and a recovery by 2023. Trains carried the most passengers, dropping from four hundred and ten thousand to one hundred and ninety thousand before recovering to three hundred and sixty thousand. Buses and trams also recovered most of their losses. Interestingly, the ferry was the only mode to exceed its 2019 level, reaching thirty-one thousand. Overall, demand largely returned after the dip.",
+    "keyFeatures": [
+      "All modes fell sharply in 2021 then recovered",
+      "Train largest: 410k → 190k → 360k",
+      "Bus and tram recovered most losses",
+      "Ferry only mode above 2019 level (25k → 31k)"
+    ],
+    "explanation": "Tables tempt candidates to read out every cell, which wastes time and sounds unnatural. Instead, find the shared pattern (fall then recovery), give full figures for the biggest row, summarise the similar rows, and highlight the exception — the ferry surpassed its earlier level. Words such as \"interestingly\" or \"the only\" signal that you have spotted something important. Mention the unit (thousands) once at the beginning."
+  },
+  {
+    "id": "di-07",
+    "topic": "Global forest area",
+    "chart": {
+      "kind": "line",
+      "title": "Forest area in three regions, 1990–2020",
+      "unit": "million hectares",
+      "yLabel": "Forest area (million hectares)",
+      "categories": ["1990", "2000", "2010", "2020"],
+      "series": [
+        { "name": "South America", "values": [974, 922, 870, 844] },
+        { "name": "Europe", "values": [994, 1002, 1014, 1017] },
+        { "name": "Africa", "values": [742, 710, 676, 637] }
+      ]
+    },
+    "sampleAnswer": "The line graph compares forest area in South America, Europe and Africa from 1990 to 2020, measured in million hectares. The regions moved in different directions. Europe's forests expanded slightly, from nine hundred and ninety-four to one thousand and seventeen million hectares. In contrast, South America lost forest steadily, falling from nine hundred and seventy-four to eight hundred and forty-four million. Africa showed a similar decline, from seven hundred and forty-two to six hundred and thirty-seven million hectares. Overall, forest cover grew in Europe but shrank in the two southern regions.",
+    "keyFeatures": [
+      "Europe grew slightly: 994 → 1,017",
+      "South America fell steadily: 974 → 844",
+      "Africa fell: 742 → 637",
+      "Opposite trends: growth in Europe, loss elsewhere"
+    ],
+    "explanation": "When lines move in opposite directions, the key feature is the contrast, so structure the answer around it: one line rising, two falling. Use \"in contrast\" and \"a similar decline\" to connect them. Large numbers are hard to say fluently; practise saying them in advance or round them (\"just over a thousand million\"). Accuracy of direction matters more than exact digits, but avoid stating a wrong trend, which damages content."
+  },
+  {
+    "id": "di-08",
+    "topic": "Student spending",
+    "chart": {
+      "kind": "pie",
+      "title": "How international students spend their monthly budget",
+      "unit": "%",
+      "slices": [
+        { "label": "Rent", "value": 45 },
+        { "label": "Food", "value": 20 },
+        { "label": "Transport", "value": 10 },
+        { "label": "Study materials", "value": 8 },
+        { "label": "Entertainment", "value": 12 },
+        { "label": "Savings", "value": 5 }
+      ]
+    },
+    "sampleAnswer": "The pie chart shows how international students divide their monthly budget among six categories. Rent is by far the biggest expense, taking forty-five per cent, which is almost half of the total. Food comes second at twenty per cent. Entertainment accounts for twelve per cent, slightly more than transport at ten per cent. Study materials represent eight per cent, and only five per cent is put into savings. Overall, housing and food together consume nearly two thirds of students' money, leaving relatively little for other purposes.",
+    "keyFeatures": [
+      "Rent dominant at 45% (almost half)",
+      "Food 20%",
+      "Entertainment 12%, transport 10%, study materials 8%",
+      "Savings smallest at 5%; rent + food ≈ two thirds"
+    ],
+    "explanation": "Rank the slices from largest to smallest rather than following the order of the legend. A comparison between close values (entertainment 12% vs transport 10%) and a combined total (rent and food 65%, nearly two thirds) show analytical ability. Phrases like \"by far the biggest\" and \"only five per cent\" add precision. Finish with a conclusion that interprets the data rather than repeating a number."
+  },
+  {
+    "id": "di-09",
+    "topic": "Museum visitors",
+    "chart": {
+      "kind": "bar",
+      "title": "Annual visitors to four city museums",
+      "unit": "thousand visitors",
+      "yLabel": "Visitors (thousands)",
+      "categories": ["Science Museum", "Art Gallery", "History Museum", "Maritime Museum"],
+      "series": [
+        { "name": "2019", "values": [820, 640, 450, 210] },
+        { "name": "2024", "values": [910, 580, 470, 300] }
+      ]
+    },
+    "sampleAnswer": "The bar chart compares the number of visitors to four city museums in 2019 and 2024, in thousands. The Science Museum was the most popular in both years, and its visitors rose from eight hundred and twenty thousand to nine hundred and ten thousand. The Maritime Museum showed the largest relative growth, increasing from two hundred and ten to three hundred thousand. The History Museum grew only slightly. In contrast, the Art Gallery was the only venue to lose visitors, falling from six hundred and forty to five hundred and eighty thousand. Overall, three of the four museums became busier.",
+    "keyFeatures": [
+      "Science Museum most popular, 820k → 910k",
+      "Maritime Museum largest relative growth, 210k → 300k",
+      "History Museum slight rise (450k → 470k)",
+      "Art Gallery only decline, 640k → 580k"
+    ],
+    "explanation": "Two-year bar charts are really about change. For each category decide: up, down, or stable. Then report the most important — the leader, the biggest growth and the only decline. \"Relative growth\" is a useful idea: the Maritime Museum added only 90,000, but that is a 43% increase, larger than any other. Exceptions (\"the only venue to lose visitors\") are high-value content points that examiners expect you to notice."
+  },
+  {
+    "id": "di-10",
+    "topic": "Average temperatures",
+    "chart": {
+      "kind": "bar",
+      "title": "Average monthly maximum temperature in two cities",
+      "unit": "°C",
+      "yLabel": "Temperature (°C)",
+      "categories": ["Jan", "Mar", "May", "Jul", "Sep", "Nov"],
+      "series": [
+        { "name": "Brisbane", "values": [30, 28, 23, 21, 25, 28] },
+        { "name": "London", "values": [8, 11, 18, 23, 19, 11] }
+      ]
+    },
+    "sampleAnswer": "The bar chart compares average maximum temperatures in Brisbane and London across six months of the year. The two cities show opposite seasonal patterns. Brisbane is warmest in January, at thirty degrees, and coolest in July, at twenty-one degrees. London, on the other hand, peaks in July at twenty-three degrees and is coldest in January, at only eight degrees. Brisbane is warmer than London in every month shown except July. Overall, Brisbane has a much smaller temperature range and a generally warmer climate.",
+    "keyFeatures": [
+      "Opposite seasons in the two hemispheres",
+      "Brisbane: high 30°C in Jan, low 21°C in Jul",
+      "London: high 23°C in Jul, low 8°C in Jan",
+      "Brisbane warmer except in July; smaller range"
+    ],
+    "explanation": "Look for the relationship between the series before speaking: here the peaks and troughs are reversed, which reflects the southern and northern hemispheres. Give each city's highest and lowest values, then note the single exception (London is warmer in July). Saying \"degrees\" rather than reading the symbol keeps speech natural. A conclusion about range or overall climate turns data into an insight and completes the structure."
+  }
+]

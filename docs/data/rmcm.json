@@ -1,0 +1,196 @@
+[
+  {
+    "id": "rmcm-01",
+    "topic": "Honeybee communication",
+    "passage": "In the 1940s the Austrian zoologist Karl von Frisch made a discovery that many of his colleagues initially refused to believe: honeybees tell one another where to find food. A forager that has located a rich patch of flowers returns to the hive and performs a 'waggle dance' on the vertical surface of the honeycomb. The bee runs forward in a straight line while vibrating its abdomen, then circles back to the start and repeats the movement many times.\n\nVon Frisch showed that the dance encodes two pieces of information. The angle of the straight run relative to vertical corresponds to the angle between the food source and the sun, as seen from the hive. The duration of the waggle run indicates distance: the longer the run, the farther away the flowers are. Other bees follow the dancer closely, sensing these movements in the darkness of the hive, and then fly out to search the indicated area.\n\nLater researchers confirmed von Frisch's interpretation using robotic bees that performed artificial dances, which successfully sent recruits to particular locations. They also found that the dance is not perfectly precise, so recruits must use the scent of flowers carried on the dancer's body to locate the exact patch. In 1973, von Frisch shared the Nobel Prize in Physiology or Medicine for his work on animal behaviour.",
+    "question": "According to the passage, which of the following statements are true? Select all that apply.",
+    "options": [
+      "Bees watch the dance by the light that enters the hive.",
+      "The dance alone is sufficient for recruits to find the exact flowers.",
+      "The direction of the waggle run indicates where the food is in relation to the sun.",
+      "Experiments with robotic bees supported von Frisch's conclusions.",
+      "The length of time spent waggling signals how far away the food is.",
+      "Von Frisch's colleagues immediately accepted his findings."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Correct: (C) 'The angle of the straight run… corresponds to the angle between the food source and the sun.' (D) Robotic bees 'successfully sent recruits to particular locations', which confirmed his interpretation. (E) 'The duration of the waggle run indicates distance.'\nWrong: (A) Bees sense the dance 'in the darkness of the hive', not by light. (B) The dance 'is not perfectly precise', so recruits also use scent. (F) Colleagues 'initially refused to believe' him.\nTip: negative marking applies, so only select options you can match to a specific sentence."
+  },
+  {
+    "id": "rmcm-02",
+    "topic": "Four-day working week",
+    "passage": "Over the past decade, a growing number of companies have experimented with a four-day working week in which employees work around thirty-two hours for the same pay. The largest coordinated trial so far took place in the United Kingdom in 2022, when sixty-one organisations, ranging from small marketing firms to a fish-and-chip shop, reduced working hours for six months.\n\nThe results, collected by independent researchers, were broadly positive. Revenue across the participating firms stayed roughly the same over the trial period, while the number of staff leaving fell substantially. Employees reported lower levels of stress and burnout and said they had more time for family, exercise and hobbies. At the end of the trial, the great majority of organisations chose to continue with the shorter week, and only a handful returned to their previous schedules.\n\nCritics point out that the companies taking part were volunteers and therefore probably more enthusiastic about the idea than a typical employer would be. They also note that the model is harder to apply in sectors such as healthcare or retail, where a fixed number of staff must be present at all times. In these settings, a shorter week may require hiring extra workers, which raises costs. Supporters respond that reduced sick leave and lower recruitment costs may offset some of this expense, but agree that further research in a wider range of industries is needed.",
+    "question": "Which of the following are mentioned as limitations or criticisms of the trial or the four-day week? Select all that apply.",
+    "options": [
+      "Some sectors might need to employ additional staff, increasing costs.",
+      "Employees felt more stressed because of longer working days.",
+      "The model is difficult to apply where staff must be present continuously.",
+      "Participating firms chose to take part and may have been unusually keen.",
+      "Revenue fell sharply in most participating firms.",
+      "The trial lasted for less than three months."
+    ],
+    "answers": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Correct: (D) 'the companies taking part were volunteers and therefore probably more enthusiastic'. (C) 'harder to apply in sectors such as healthcare or retail, where a fixed number of staff must be present'. (A) 'a shorter week may require hiring extra workers, which raises costs.'\nWrong: (E) Revenue 'stayed roughly the same'. (B) Employees reported 'lower levels of stress'; longer days are never mentioned. (F) The trial lasted 'six months'.\nTip: read the question carefully. Here it asks for limitations, so true statements about benefits are still wrong answers."
+  },
+  {
+    "id": "rmcm-03",
+    "topic": "Roman concrete",
+    "passage": "Many concrete structures built today begin to crack and crumble within a century, yet some Roman harbours and buildings made of concrete have survived for nearly two thousand years. Scientists have long wondered why ancient Roman concrete is so durable, especially in sea water, which usually attacks modern concrete aggressively.\n\nPart of the answer lies in the volcanic ash the Romans mixed with lime. When sea water seeps into the material, it reacts with the ash to form rare minerals that fill cracks and strengthen the structure over time. In other words, contact with the sea, which damages modern concrete, gradually makes Roman marine concrete stronger.\n\nA second clue came from small white lumps of lime found throughout Roman concrete. Researchers once assumed that these lumps were evidence of careless mixing. More recent analysis suggests the opposite: the Romans appear to have mixed lime in a highly reactive form at high temperatures, deliberately leaving lime-rich fragments. When cracks form and water enters, these fragments dissolve and then recrystallise, sealing the cracks. Laboratory samples made using this method repaired themselves within weeks, whereas comparable samples without lime fragments did not.\n\nEngineers are now exploring whether these principles could be used to create longer-lasting modern materials. Because cement production is responsible for a significant share of global carbon dioxide emissions, concrete that lasts longer and needs fewer repairs could offer environmental as well as economic benefits.",
+    "question": "According to the passage, which factors help to explain the durability of Roman concrete? Select all that apply.",
+    "options": [
+      "Protective coatings that kept sea water out of the structures.",
+      "Lime fragments that dissolve and recrystallise to seal cracks.",
+      "Reactions between sea water and volcanic ash that produce new minerals.",
+      "Careful mixing that removed all lumps of lime.",
+      "The use of steel reinforcement inside the concrete."
+    ],
+    "answers": [
+      1,
+      2
+    ],
+    "explanation": "Correct: (C) Sea water 'reacts with the ash to form rare minerals that fill cracks'. (B) Lime-rich fragments 'dissolve and then recrystallise, sealing the cracks.'\nWrong: (E) Steel reinforcement is never mentioned. (D) This is the opposite of the passage: the lumps were kept deliberately, and the old 'careless mixing' idea has been rejected. (A) Sea water actually enters the concrete and strengthens it.\nTip: options that reverse a point in the passage (D) or contradict its key idea (A) are classic traps."
+  },
+  {
+    "id": "rmcm-04",
+    "topic": "Bilingualism and the brain",
+    "passage": "For much of the twentieth century, parents were often advised to raise children in a single language, out of concern that learning two would confuse them or delay their development. Research since the 1960s has largely overturned this advice. Bilingual children do sometimes mix their languages in a single sentence, but linguists now regard this as a normal and skilful use of both systems rather than a sign of confusion. Bilingual children also reach major language milestones, such as their first words, at roughly the same ages as monolingual children, although each of their individual vocabularies may be somewhat smaller.\n\nA more controversial claim is that bilingualism improves general thinking skills. Because bilingual speakers must constantly select one language while suppressing the other, some researchers proposed that they develop stronger 'executive control', the ability to manage attention and switch between tasks. Early studies reported such an advantage, but several large studies over the past decade have failed to replicate it, and some scientists now suspect that the original findings reflected small samples and the tendency of journals to publish positive results.\n\nThere is somewhat stronger evidence for a different benefit: several studies have found that, among people who develop dementia, lifelong bilinguals tend to show symptoms several years later than monolinguals. Even here, however, researchers caution that bilinguals may differ from monolinguals in education, occupation or immigration history, factors that are difficult to separate from language itself.",
+    "question": "Which of the following statements are supported by the passage? Select all that apply.",
+    "options": [
+      "Publication practices may have contributed to early reports of a cognitive advantage.",
+      "Recent large studies have confirmed a clear thinking advantage for bilinguals.",
+      "Bilingual children say their first words much later than monolingual children.",
+      "It has been proven that bilingualism itself delays dementia.",
+      "Each of a bilingual child's vocabularies may be smaller than a monolingual child's.",
+      "Mixing languages within a sentence is now regarded as normal for bilingual children."
+    ],
+    "answers": [
+      0,
+      4,
+      5
+    ],
+    "explanation": "Correct: (F) Mixing is 'a normal and skilful use of both systems'. (A) The findings may 'reflect… the tendency of journals to publish positive results'. (E) 'each of their individual vocabularies may be somewhat smaller'.\nWrong: (C) Milestones are reached 'at roughly the same ages'. (B) Large studies 'failed to replicate' the advantage. (D) Researchers 'caution' that other factors are hard to separate, so nothing is 'proven'.\nTip: strong words such as 'proven', 'always' and 'clear' are often wrong when the passage is cautious."
+  },
+  {
+    "id": "rmcm-05",
+    "topic": "Urban beekeeping",
+    "passage": "Rooftop beehives have become a familiar sight in cities such as London, Paris and New York. Supporters present urban beekeeping as a way to help pollinators, which have declined in many regions because of habitat loss, pesticides and disease. Hotels, offices and universities have installed hives, often advertising the honey they produce as evidence of their environmental commitment.\n\nEcologists, however, have raised concerns. Honeybees are a single domesticated species, and the decline that worries conservationists mainly affects wild pollinators, including hundreds of species of solitary bees and bumblebees. A study in Paris found that as the number of honeybee hives in the city increased, visits by wild pollinators to flowers decreased, suggesting that the introduced honeybees were competing with wild species for limited nectar and pollen. Large numbers of managed hives can also spread diseases to wild bees.\n\nThe researchers do not argue that urban beekeeping should be banned. Instead, they suggest that cities should limit the density of hives and focus on increasing the supply of flowers. Planting a variety of native species in parks, along roads and on green roofs benefits both honeybees and wild pollinators. Some cities have also reduced the mowing of grass verges, allowing wild flowers to bloom. According to the researchers, the most effective help for pollinators comes from improving habitat rather than from adding more bees.",
+    "question": "According to the passage, what are the concerns about urban beekeeping? Select all that apply.",
+    "options": [
+      "Urban honey is unsafe to eat because of air pollution.",
+      "Honeybees are more aggressive towards people in cities.",
+      "Honeybees may compete with wild pollinators for food.",
+      "Managed hives can pass diseases to wild bees.",
+      "It may do little to address the decline of wild pollinators."
+    ],
+    "answers": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Correct: (C) Honeybees 'were competing with wild species for limited nectar and pollen'. (D) 'managed hives can also spread diseases to wild bees.' (E) The decline 'mainly affects wild pollinators', and 'the most effective help… comes from improving habitat rather than from adding more bees'.\nWrong: (A) Honey safety and air pollution are not discussed. (B) Aggression towards people is never mentioned.\nTip: an option can be a paraphrase of the passage's overall argument (E), not just of one sentence."
+  },
+  {
+    "id": "rmcm-06",
+    "topic": "Deep-sea mining",
+    "passage": "On the floor of the Pacific Ocean, between Hawaii and Mexico, lie billions of potato-sized lumps called polymetallic nodules. They contain nickel, cobalt, manganese and copper, metals needed for the batteries of electric vehicles and for renewable energy systems. Several companies are seeking permission to collect these nodules with robotic vehicles that would move across the seabed and pump the material up to ships at the surface.\n\nSupporters argue that deep-sea mining could reduce pressure on land-based mines, some of which are associated with deforestation, water pollution and poor working conditions. They also point out that the nodules lie loose on the seabed, so they can be collected without blasting or digging deep pits.\n\nMarine scientists, however, warn that very little is known about the ecosystems of the deep sea. Recent expeditions to the area have found thousands of species that had never been described, many of which live attached to the nodules themselves. Because the nodules grow by only a few millimetres every million years, any removal would effectively be permanent. Experiments in which small areas of seabed were disturbed decades ago show that animal communities have still not recovered. There are also concerns that clouds of sediment stirred up by mining vehicles could spread over large distances and smother filter-feeding animals.\n\nThe International Seabed Authority, which regulates mining in international waters, has not yet agreed rules for commercial extraction, and a number of governments have called for a pause until more research is completed.",
+    "question": "Which of the following are given as reasons for caution about deep-sea mining? Select all that apply.",
+    "options": [
+      "Sediment stirred up by mining could affect animals over a wide area.",
+      "The nodules regrow within a few decades of being removed.",
+      "Disturbed areas of seabed have not recovered even after many years.",
+      "Mining would require blasting deep pits in the seabed.",
+      "The metals in the nodules are not useful for batteries.",
+      "Many species living in the area have not yet been described."
+    ],
+    "answers": [
+      0,
+      2,
+      5
+    ],
+    "explanation": "Correct: (F) Expeditions 'found thousands of species that had never been described'. (C) Areas disturbed 'decades ago' still show communities that 'have not recovered'. (A) Sediment clouds 'could spread over large distances and smother filter-feeding animals.'\nWrong: (B) Nodules grow 'only a few millimetres every million years'. (D) Supporters say nodules can be collected 'without blasting or digging deep pits'. (E) The metals are 'needed for the batteries of electric vehicles'.\nTip: distractors often take a supporters' point (D) and present it as the opposite."
+  },
+  {
+    "id": "rmcm-07",
+    "topic": "Placebo effect",
+    "passage": "A placebo is a treatment with no active ingredient, such as a sugar pill, given in a way that leads patients to expect a benefit. In clinical trials, new drugs are compared with placebos to separate the effects of the medicine from improvements caused by other factors. Those other factors are surprisingly powerful. Patients receiving placebos frequently report reduced pain, better sleep and improved mood.\n\nNot all of this apparent improvement is caused by the placebo itself. Many conditions improve naturally over time, and patients often enrol in trials when their symptoms are at their worst, so some recovery would be expected anyway. Nevertheless, brain-imaging studies have shown that, in the case of pain, expecting relief can trigger the release of the body's own pain-relieving chemicals, demonstrating a genuine physical response.\n\nThe context of treatment also matters. In several experiments, more expensive-looking placebo pills produced stronger effects than cheap ones, and injections tended to outperform tablets. Perhaps most surprisingly, some studies have found that placebos can work even when patients are told openly that they are taking an inactive pill, particularly for conditions such as irritable bowel syndrome and chronic back pain. Researchers think that the ritual of taking a treatment, combined with a supportive relationship with a doctor, may account for part of this effect.\n\nPlacebos have limits, however. They have not been shown to shrink tumours or cure infections, and relying on them in place of effective treatment can be dangerous.",
+    "question": "According to the passage, which of the following can influence the strength of a placebo response? Select all that apply.",
+    "options": [
+      "The colour of the room in which the treatment is given.",
+      "The apparent price of the pill.",
+      "The amount of sugar contained in the pill.",
+      "The relationship between the patient and the doctor.",
+      "Whether the placebo is given as an injection or a tablet."
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Correct: (B) 'more expensive-looking placebo pills produced stronger effects'. (E) 'injections tended to outperform tablets.' (D) 'a supportive relationship with a doctor may account for part of this effect.'\nWrong: (A) Room colour is never mentioned. (C) Sugar is only an example of an inactive pill; the amount of sugar is not said to matter.\nTip: (C) reuses a word from the passage ('sugar pill'). Matching words is not the same as matching meaning."
+  },
+  {
+    "id": "rmcm-08",
+    "topic": "Easter Island",
+    "passage": "Rapa Nui, also known as Easter Island, is famous for its nearly one thousand giant stone statues, or moai. For decades, the island was presented as a warning about environmental self-destruction. According to this account, the islanders cut down all the trees to transport the statues, causing soil erosion, food shortages and warfare that reduced a large population to a few thousand people by the time Europeans arrived in 1722.\n\nMore recent research has challenged this story. Radiocarbon dating suggests that people arrived on the island later than once thought, around 1200 CE, leaving less time for a large population to build up and then collapse. Studies of ancient seeds indicate that rats, which arrived with the first settlers, ate the seeds of the island's palm trees and contributed greatly to deforestation. Archaeologists have also found evidence that the islanders adapted to the loss of trees by developing 'rock gardens', in which stones were scattered over fields to protect crops from wind and retain moisture.\n\nExperiments have shown that the statues could have been 'walked' upright by small teams using ropes to rock them from side to side, a method that requires far less timber than rolling them on logs. Many researchers now argue that the major population decline came after 1722, when contact with Europeans brought diseases and the slave raids of the 1860s.",
+    "question": "Which of the following points does recent research, as described in the passage, suggest? Select all that apply.",
+    "options": [
+      "The islanders were unable to grow food after the trees disappeared.",
+      "Much of the population decline happened after European contact.",
+      "The statues may have been moved without large quantities of wood.",
+      "Rats played a significant role in the loss of the island's palm trees.",
+      "People first settled the island earlier than previously believed."
+    ],
+    "answers": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Correct: (D) Rats 'ate the seeds of the island's palm trees and contributed greatly to deforestation'. (C) Walking the statues upright 'requires far less timber than rolling them on logs'. (B) 'the major population decline came after 1722'.\nWrong: (A) The islanders 'adapted' with rock gardens to protect crops. (E) Dating suggests people arrived 'later than once thought'.\nTip: when a passage contrasts an old view with new research, check which view each option belongs to."
+  },
+  {
+    "id": "rmcm-09",
+    "topic": "Online learning",
+    "passage": "When universities moved teaching online during the COVID-19 pandemic, educators gained an unplanned, large-scale opportunity to compare online and face-to-face learning. The results were mixed. On average, students performed slightly worse in online courses than in comparable in-person courses, but the size of the gap varied considerably between groups.\n\nStudents who were already strong academically and who had quiet places to study and reliable internet connections often did as well online as in the classroom. Some appreciated being able to rewatch recorded lectures at their own pace, particularly when the language of instruction was not their first language. By contrast, students who were struggling before the switch, or who were sharing crowded homes with family members, tended to fall further behind. Many students also reported feeling isolated and finding it harder to stay motivated without the routine of attending classes.\n\nResearchers emphasise that the emergency shift was not a fair test of well-designed online education, since most courses were converted in a matter of days with little training for staff. Courses designed for online delivery from the start, with short videos, frequent low-stakes quizzes and active discussion forums, have shown results closer to those of in-person teaching. Many universities now offer blended courses, combining recorded lectures with face-to-face tutorials, in an attempt to capture the advantages of both formats. Early evaluations of these blended courses have been encouraging.",
+    "question": "According to the passage, which students tended to do well in online courses during the pandemic? Select all that apply.",
+    "options": [
+      "Students who preferred the routine of attending classes.",
+      "Students with a quiet place to study.",
+      "Students who were already high achievers.",
+      "Students living in crowded homes.",
+      "Students with reliable internet access."
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Correct: (E), (C) and (B) all come from one sentence: students 'already strong academically and who had quiet places to study and reliable internet connections often did as well online as in the classroom.'\nWrong: (D) Students in 'crowded homes… tended to fall further behind.' (A) Missing the routine of classes made students less motivated; nothing says they did well.\nTip: one sentence can contain several correct answers. Read it slowly and split it into its parts."
+  },
+  {
+    "id": "rmcm-10",
+    "topic": "Light pollution",
+    "passage": "Artificial light at night has transformed human life, extending the hours available for work and leisure. Yet scientists increasingly regard excessive outdoor lighting as a form of pollution. Satellite measurements suggest that the area of the Earth's surface lit at night grew by around two per cent per year during the last decade, and that most people in Europe and North America can no longer see the Milky Way from where they live.\n\nThe effects extend well beyond astronomy. Many animals rely on natural patterns of light and dark. Newly hatched sea turtles find the ocean by moving towards the brightest horizon, which on an undeveloped beach is the sky over the sea; near lit roads and hotels they often crawl inland instead. Migrating birds can become disoriented by brightly lit buildings, and millions die each year in collisions. Insects are drawn to street lamps, where many die from exhaustion or are eaten, which may contribute to declines in insect populations.\n\nIn humans, exposure to light in the evening suppresses the hormone melatonin, which helps to regulate sleep. Researchers are investigating whether long-term exposure to artificial light at night is linked to health problems, although the evidence so far is not conclusive.\n\nUnlike many forms of pollution, light pollution can be reduced quickly and cheaply. Shielded lamps that direct light downwards, warmer colours, motion sensors and switching off unnecessary lighting late at night can all reduce its impact without compromising safety.",
+    "question": "Which of the following are mentioned as effects of artificial light at night? Select all that apply.",
+    "options": [
+      "Young sea turtles moving away from the ocean.",
+      "Insects becoming more active during daylight hours.",
+      "A proven increase in cancer rates among city residents.",
+      "Birds colliding with illuminated buildings.",
+      "Reduced production of a sleep-related hormone in humans.",
+      "Increased rainfall in urban areas."
+    ],
+    "answers": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "Correct: (A) Hatchlings 'often crawl inland instead'. (D) Birds 'die each year in collisions' with lit buildings. (E) Evening light 'suppresses the hormone melatonin'.\nWrong: (F) Rainfall is never mentioned. (C) Health links are being investigated, but 'the evidence so far is not conclusive', so nothing is 'proven'. (B) Insects are drawn to lamps at night; daytime activity is not mentioned.\nTip: the number of correct answers varies. Do not stop at two if a third is clearly supported."
+  }
+]

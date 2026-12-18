@@ -1,0 +1,137 @@
+[
+  {
+    "id": "smw-01",
+    "topic": "Urban heat",
+    "audio": "Cities are often several degrees warmer than the countryside around them, an effect known as the urban heat island. Dark roofs and roads absorb sunlight during the day and release the heat slowly at night, while buildings block the breeze that would otherwise cool the streets. Trees help in two ways: they shade surfaces, and they release water vapour from their leaves, which cools the surrounding air. Several cities have therefore launched programmes to plant thousands of trees and to paint roofs white. Early measurements suggest that streets with good tree cover can be up to five degrees cooler on summer afternoons. For local governments looking for an affordable way to protect residents during heatwaves, planting trees may be",
+    "options": [
+      "a highly effective tool",
+      "too expensive to justify",
+      "less useful than roads",
+      "the main cause of heat",
+      "a problem, not a solution"
+    ],
+    "answer": 0,
+    "explanation": "The talk builds a positive case: trees shade surfaces, cool air and measurably lower street temperatures, and the final sentence mentions 'an affordable way to protect residents'. Only 'a highly effective tool' continues that argument. 'Too expensive' contradicts 'affordable'. 'A problem, not a solution' and 'the main cause of heat' reverse the speaker's point. 'Less useful than roads' is never discussed, and roads were described as part of the problem. Tip: the missing words almost always complete the speaker's overall message, so track the direction of the argument."
+  },
+  {
+    "id": "smw-02",
+    "topic": "Bilingualism",
+    "audio": "For much of the twentieth century, parents were warned that raising a child with two languages might cause confusion and delay. More recent research paints a very different picture. Bilingual children may mix languages at first, but they generally reach the main milestones at the same age as other children. Some studies also suggest that switching between languages gives the brain regular practice in controlling attention, although the size of this advantage is still debated. What is clear is that a second language opens doors to other cultures, family connections and job opportunities. So rather than seeing two languages as a burden, parents today are more likely to see them as",
+    "options": [
+      "a passing fashion",
+      "a valuable gift",
+      "a reason to delay school",
+      "a source of confusion"
+    ],
+    "answer": 1,
+    "explanation": "The phrase 'rather than seeing two languages as a burden' sets up a positive contrast, and the speaker has just listed cultural, family and career benefits. 'A valuable gift' is the only positive option. 'A source of confusion' repeats the old view the speaker rejects. 'A reason to delay school' contradicts the evidence that milestones are reached on time. 'A passing fashion' is not supported anywhere. Tip: 'rather than X' tells you the answer will be the opposite of X."
+  },
+  {
+    "id": "smw-03",
+    "topic": "Supply chains",
+    "audio": "Modern manufacturing relies on long and complex supply chains. A single car may contain parts from dozens of countries, each delivered just in time to keep stock levels low. This system saves money when everything runs smoothly. But recent years have shown how fragile it can be. A factory fire, a blocked shipping canal or a sudden lockdown can halt production on the other side of the world. In response, many companies are reviewing their strategies. Some are holding larger reserves of key components, while others are moving production closer to their main markets. These changes may increase costs in the short term, but managers argue that they will make the whole system",
+    "options": [
+      "cheaper to run",
+      "easier to ignore",
+      "completely local",
+      "more resilient",
+      "less profitable forever"
+    ],
+    "answer": 3,
+    "explanation": "The talk contrasts efficiency with fragility, then describes changes intended to protect against disruption. The final sentence concedes short-term costs 'but' promises a benefit, which must be the opposite of fragile: 'more resilient'. 'Cheaper to run' contradicts the admitted cost increase. 'Completely local' overstates the moves described. 'Less profitable forever' is negative and not argued. 'Easier to ignore' makes no sense in context. Tip: after a concession with 'but', expect the advantage the speaker has been building towards."
+  },
+  {
+    "id": "smw-04",
+    "topic": "Migratory birds",
+    "audio": "Every autumn, billions of birds leave their breeding grounds and fly south, some travelling more than ten thousand kilometres. For a long time, scientists wondered how such small animals found their way. We now know that birds use several systems together. They follow the position of the sun during the day and the pattern of stars at night. Many species can also sense the Earth's magnetic field, and they recognise landmarks such as coastlines and mountain ranges. Young birds on their first journey often travel with experienced adults. If one system fails, for example on a cloudy night, birds can rely on the others. In short, their remarkable accuracy comes from",
+    "options": [
+      "a single magnetic sense",
+      "flying only in clear weather",
+      "combining several sources of information",
+      "following ships at sea"
+    ],
+    "answer": 2,
+    "explanation": "The speaker stresses that birds 'use several systems together' and can switch when one fails, and 'in short' signals a summary of that idea. 'Combining several sources of information' summarises it. 'A single magnetic sense' contradicts 'several systems'. 'Following ships at sea' is never mentioned. 'Flying only in clear weather' is contradicted by the cloudy-night example. Tip: 'in short', 'in other words' and 'overall' introduce a summary of the main point."
+  },
+  {
+    "id": "smw-05",
+    "topic": "Museums",
+    "audio": "Museums have traditionally been places where visitors look at objects behind glass and read short labels. Over the last two decades, however, many institutions have rethought their role. Interactive displays allow visitors to handle replicas, listen to recordings and explore digital archives. Some museums invite local communities to help choose which stories are told, especially when collections include objects taken from other countries during colonial times. A few have even returned items to their places of origin. Supporters see these developments as a way of making museums more relevant and inclusive. As one director put it, the modern museum is no longer just a storehouse of the past but",
+    "options": [
+      "a building to be demolished",
+      "a closed archive for experts",
+      "an expensive mistake",
+      "a shop for selling replicas",
+      "a place for public dialogue"
+    ],
+    "answer": 4,
+    "explanation": "The structure 'no longer just X but Y' requires Y to be the new, broader role the speaker has described: interaction, community involvement and inclusivity. 'A place for public dialogue' matches. 'A closed archive for experts' is the opposite. 'A shop for selling replicas' picks up a word from the talk but not its meaning. 'A building to be demolished' and 'an expensive mistake' are negative and unsupported. Tip: distractors often reuse a word you heard, such as 'replicas'; check meaning, not just familiar vocabulary."
+  },
+  {
+    "id": "smw-06",
+    "topic": "Antibiotic resistance",
+    "audio": "Antibiotics transformed medicine in the twentieth century, turning many once deadly infections into minor illnesses. Yet every time an antibiotic is used, bacteria that happen to survive can pass on their resistance. Overuse speeds up this process. In some countries, antibiotics are sold without a prescription, and in many farms they are given to healthy animals to promote growth. Meanwhile, very few new antibiotics have been developed in recent decades because they are not profitable for drug companies. Health experts warn that, unless action is taken on several fronts at once, routine operations such as hip replacements could once again become",
+    "options": [
+      "much more dangerous",
+      "completely free of charge",
+      "faster to perform",
+      "unnecessary for older people"
+    ],
+    "answer": 0,
+    "explanation": "The talk is a warning: resistance is spreading and new drugs are scarce. 'Unless action is taken' signals a negative consequence, and 'once again' points back to the time before antibiotics, when infections were deadly. So routine operations could become 'much more dangerous'. 'Completely free of charge' and 'faster to perform' are unrelated to infection. 'Unnecessary for older people' is not discussed. Tip: 'unless' plus a warning usually introduces a bad outcome."
+  },
+  {
+    "id": "smw-07",
+    "topic": "Remote work",
+    "audio": "When offices closed during the pandemic, millions of employees suddenly began working from home. Many discovered that they could concentrate better without interruptions and enjoyed saving hours each week on travel. Employers, too, noticed that productivity often stayed the same or even improved. However, working from home also brought challenges. Junior staff found it harder to learn from experienced colleagues, and some workers felt isolated. As a result, many organisations have now settled on a hybrid model, with staff spending part of the week in the office and part at home. This arrangement attempts to keep the flexibility that people valued while restoring",
+    "options": [
+      "lower productivity",
+      "the interruptions people disliked",
+      "the missing face-to-face contact",
+      "full-time office attendance",
+      "the long daily commute"
+    ],
+    "answer": 2,
+    "explanation": "The hybrid model is presented as a compromise: keep flexibility, fix the problems of remote work. The problems named were isolation and difficulty learning from colleagues, so the missing words are 'the missing face-to-face contact'. 'The long daily commute' and 'the interruptions people disliked' were drawbacks, not something to restore. 'Full-time office attendance' contradicts 'part of the week'. 'Lower productivity' is not a goal. Tip: in 'keep X while restoring Y', Y is what was lost; look back for the problems mentioned."
+  },
+  {
+    "id": "smw-08",
+    "topic": "Soil health",
+    "audio": "Soil may look like simple dirt, but a single handful contains billions of living organisms, including bacteria, fungi and tiny insects. These organisms break down dead plants, recycle nutrients and help soil hold water. Intensive farming, with heavy ploughing and large amounts of chemical fertiliser, can damage this underground ecosystem and cause soil to erode. Some farmers are now trying regenerative methods, such as planting cover crops in winter and disturbing the soil as little as possible. Early results show improved soil structure and, in some cases, similar yields with lower costs. If these results continue, regenerative farming could offer a way to produce food while",
+    "options": [
+      "protecting the soil long-term",
+      "abandoning farmland altogether",
+      "increasing erosion",
+      "using more chemical fertiliser"
+    ],
+    "answer": 0,
+    "explanation": "The speaker presents regenerative farming as a solution to soil damage, with positive early results. 'Produce food while' needs an additional benefit consistent with this, so 'protecting the soil long-term'. 'Using more chemical fertiliser' and 'increasing erosion' describe the problems of intensive farming. 'Abandoning farmland altogether' contradicts producing food. Tip: the final clause usually restates the purpose of the solution the speaker has been describing."
+  },
+  {
+    "id": "smw-09",
+    "topic": "Music and memory",
+    "audio": "Many people find that a song from their teenage years can instantly bring back vivid memories. Researchers believe this happens because music activates several brain areas at once, including those involved in emotion, movement and memory. This connection is now being used in care homes. Patients with dementia who struggle to recognise family members are sometimes able to sing every word of songs they learned decades ago. Listening to familiar music can also reduce agitation and improve mood. Carers report that personalised playlists help residents feel calmer and more connected to the people around them. For this reason, some doctors now see music not as entertainment but as",
+    "options": [
+      "a distraction from treatment",
+      "a useful part of care",
+      "an expensive luxury",
+      "something only for the young",
+      "a cause of memory loss"
+    ],
+    "answer": 1,
+    "explanation": "'Not as entertainment but as' needs a more serious role, and the talk lists clinical benefits: reduced agitation, improved mood, feeling connected. So music is 'a useful part of care'. 'A distraction from treatment' and 'a cause of memory loss' contradict the benefits. 'Something only for the young' clashes with the care-home example. 'An expensive luxury' is closer to entertainment, which the sentence rejects. Tip: 'not as X but as Y' contrasts a trivial view with the speaker's serious one."
+  },
+  {
+    "id": "smw-10",
+    "topic": "Electric vehicles",
+    "audio": "Sales of electric cars have grown rapidly, helped by falling battery prices and government incentives. Electric vehicles produce no exhaust emissions, which improves air quality in cities. However, their overall environmental benefit depends heavily on how the electricity is generated. In a country that relies mainly on coal, charging an electric car still causes significant carbon emissions at the power station. Where electricity comes from wind, solar or hydro power, the benefit is much greater. Battery production also requires mining for metals such as lithium. So, while electric cars are an important step, experts stress that their success ultimately depends on",
+    "options": [
+      "making cars larger and heavier",
+      "building more coal power stations",
+      "banning public transport",
+      "cleaning up the electricity supply"
+    ],
+    "answer": 3,
+    "explanation": "The key idea is that the benefit 'depends heavily on how the electricity is generated', with coal producing emissions and renewables giving a greater benefit. So success depends on 'cleaning up the electricity supply'. 'Building more coal power stations' reverses this. 'Making cars larger and heavier' and 'banning public transport' are never discussed. Tip: when a speaker repeats a condition such as 'depends on', the ending usually returns to it."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ro-01",
+    "topic": "History of tea",
+    "paragraphs": [
+      "Tea was drunk in China for centuries before it became known in Europe.",
+      "It reached Europe in the early seventeenth century, when Dutch traders began importing it from Asia.",
+      "At first, the drink was so expensive that only wealthy households could afford it.",
+      "As trade expanded and import taxes were later reduced, however, prices fell sharply.",
+      "By the nineteenth century, tea had become an everyday drink for people of all social classes in Britain."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) opens: it introduces the topic with a full noun ('Tea') and needs no earlier context.\n(1→2) 'It reached Europe' — 'It' refers back to tea, and 'Europe' follows 'before it became known in Europe'.\n(2→3) 'At first' describes the situation just after arrival.\n(3→4) 'however, prices fell' contrasts with 'so expensive'.\n(4→5) 'By the nineteenth century' completes the time sequence.\nTip: pronouns ('It') and time markers ('At first', 'By the nineteenth century') are the strongest linking clues."
+  },
+  {
+    "id": "ro-02",
+    "topic": "Peer review",
+    "paragraphs": [
+      "Before a scientific paper is published in a reputable journal, it usually undergoes a process known as peer review.",
+      "In this process, the editor sends the manuscript to several independent experts in the same field.",
+      "These reviewers assess whether the methods are sound and whether the conclusions follow from the evidence.",
+      "Based on their reports, the editor then decides to accept the paper, reject it, or ask the authors for revisions.",
+      "Although peer review cannot detect every error, it remains the main quality check in academic publishing."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) introduces and names the topic: 'a process known as peer review'.\n(1→2) 'In this process' points back to peer review.\n(2→3) 'These reviewers' refers to the 'independent experts'.\n(3→4) 'their reports' are the reviewers' assessments, and 'then' shows the next step.\n(4→5) 'Although…' gives an overall evaluation, which suits the final position.\nTip: a sentence that defines a term ('known as…') is usually the opener; one that evaluates the whole process is usually last."
+  },
+  {
+    "id": "ro-03",
+    "topic": "Electric cars and batteries",
+    "paragraphs": [
+      "The first electric cars appeared in the late nineteenth century and were briefly more popular than petrol-powered vehicles.",
+      "Their main weakness was the battery, which was heavy, expensive and could store only a small amount of energy.",
+      "Once cheap petrol and mass-produced engines became available, electric cars almost disappeared from the market.",
+      "Interest returned only in the 1990s, driven by concerns about air pollution and advances in lithium-ion technology.",
+      "Today, these improved batteries allow many electric models to travel more than four hundred kilometres on a single charge."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) opens with the time setting and the full noun 'electric cars'.\n(1→2) 'Their main weakness' — 'Their' refers to the early electric cars.\n(2→3) The weak battery explains why the cars lost out once petrol became cheap.\n(3→4) 'Interest returned' presupposes that the cars had disappeared.\n(4→5) 'these improved batteries' refers back to 'advances in lithium-ion technology', and 'Today' ends the timeline.\nTip: 'returned' and 'these' are backward-pointing words; a sentence containing them cannot come first."
+  },
+  {
+    "id": "ro-04",
+    "topic": "Scholarship application",
+    "paragraphs": [
+      "Applying for a postgraduate scholarship can feel overwhelming, but breaking the process into steps makes it more manageable.",
+      "The first step is to check the eligibility criteria carefully, since many applications are rejected for simple technical reasons.",
+      "Next, applicants should contact potential referees well in advance, giving them at least a month to write their letters.",
+      "While waiting for these references, they can draft the personal statement and ask a tutor or friend to comment on it.",
+      "Finally, all documents should be checked once more against the checklist before the application is submitted."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) introduces the topic and promises 'steps'.\n(1→2) 'The first step' starts the sequence.\n(2→3) 'Next' continues it.\n(3→4) 'these references' refers to the referees' letters in sentence 3, and 'they' refers to 'applicants'.\n(4→5) 'Finally' closes the sequence.\nTip: sequence markers (first, next, finally) give the skeleton; then check the pronouns to confirm it."
+  },
+  {
+    "id": "ro-05",
+    "topic": "Penicillin",
+    "paragraphs": [
+      "In 1928 the Scottish bacteriologist Alexander Fleming returned from holiday to find something unusual in his laboratory.",
+      "A mould had contaminated one of his dishes of bacteria, and the bacteria around it had been destroyed.",
+      "Fleming identified the mould and named the substance it produced penicillin, but he struggled to purify it in useful quantities.",
+      "This problem was solved a decade later by a team at Oxford led by Howard Florey and Ernst Chain.",
+      "Their method allowed penicillin to be mass-produced during the Second World War, saving thousands of soldiers' lives."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) introduces Fleming with his full name and description.\n(1→2) Sentence 2 describes the 'something unusual'.\n(2→3) 'the mould' was introduced as 'A mould' in sentence 2 — indefinite article first, then definite.\n(3→4) 'This problem' refers to the difficulty of purifying penicillin.\n(4→5) 'Their method' refers to Florey and Chain's team.\nTip: 'a mould' must come before 'the mould'; the change from 'a' to 'the' is a reliable pair clue."
+  },
+  {
+    "id": "ro-06",
+    "topic": "Impostor phenomenon",
+    "paragraphs": [
+      "Many high-achieving students secretly believe that they do not deserve their success.",
+      "Psychologists call this pattern the impostor phenomenon, a term first used in a study of successful women in the 1970s.",
+      "People who experience it tend to attribute their achievements to luck or timing rather than to their own ability.",
+      "As a result, they often fear being 'found out' and may overwork to avoid making any mistakes.",
+      "Fortunately, simply learning that such feelings are common can reduce their intensity."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) describes the experience without technical terms, so it makes a natural opener.\n(1→2) 'this pattern' refers to the belief in sentence 1, and sentence 2 gives it a name.\n(2→3) 'it' refers to the impostor phenomenon.\n(3→4) 'As a result' shows the consequence of attributing success to luck.\n(4→5) 'Fortunately' turns to a solution, which suits the end.\nTip: a sentence that names something already described ('this pattern') must follow the description."
+  },
+  {
+    "id": "ro-07",
+    "topic": "Water desalination",
+    "paragraphs": [
+      "As populations grow and droughts become more frequent, many coastal regions are turning to the sea for drinking water.",
+      "The most common method, reverse osmosis, pushes sea water through membranes that block salt and other impurities.",
+      "This technique is reliable but consumes large amounts of electricity, which makes the water relatively expensive.",
+      "In addition, the process leaves behind concentrated brine that can harm marine life if it is released carelessly.",
+      "For these reasons, experts recommend combining desalination with water recycling and efforts to reduce demand."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) sets the context: why regions use sea water.\n(1→2) 'The most common method' — a method of obtaining drinking water from the sea.\n(2→3) 'This technique' refers to reverse osmosis.\n(3→4) 'In addition' adds a second drawback after the cost.\n(4→5) 'For these reasons' sums up both drawbacks and gives a recommendation.\nTip: 'For these reasons' and similar summarising phrases almost always come last."
+  },
+  {
+    "id": "ro-08",
+    "topic": "Silk Road",
+    "paragraphs": [
+      "The Silk Road was not a single road but a network of trade routes linking China with Central Asia, the Middle East and Europe.",
+      "Its name comes from the valuable Chinese silk that was carried westward along these routes.",
+      "Silk, however, was only one of many goods exchanged; spices, glass, horses and paper also changed hands.",
+      "Equally important was the movement of ideas, including religions such as Buddhism, which spread from India into China.",
+      "Unfortunately, the routes also carried diseases, and historians believe the Black Death reached Europe partly through these connections."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) defines the Silk Road, which suits the opening.\n(1→2) 'Its name' refers to the Silk Road.\n(2→3) 'Silk, however, was only one of many goods' qualifies the focus on silk in sentence 2.\n(3→4) 'Equally important' adds ideas to the goods.\n(4→5) 'also carried diseases' adds a negative exchange, ending the list.\nTip: 'however' in sentence 3 shows it reacts to a previous claim, so it cannot open the text."
+  },
+  {
+    "id": "ro-09",
+    "topic": "Marshmallow test",
+    "paragraphs": [
+      "In a famous series of experiments in the 1960s, young children were offered a choice between one sweet immediately or two sweets if they waited.",
+      "The researcher then left the room, and the children's behaviour was observed while they waited.",
+      "Follow-up studies years later reported that those who had waited longer tended to achieve higher test scores as teenagers.",
+      "These findings were widely interpreted to mean that self-control in early childhood predicts later success.",
+      "More recent, larger studies, however, suggest that much of this link is explained by family background rather than willpower."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) introduces the experiment and sets the date.\n(1→2) 'then left the room' describes what happened after the offer.\n(2→3) 'those who had waited longer' depends on the waiting described in sentence 2.\n(3→4) 'These findings' refers to the follow-up results.\n(4→5) 'however' challenges the interpretation in sentence 4 with newer research.\nTip: follow the logic of a research story: method → result → interpretation → later criticism."
+  },
+  {
+    "id": "ro-10",
+    "topic": "Library late fees",
+    "paragraphs": [
+      "For more than a century, public libraries charged small fines when borrowers returned books late.",
+      "The aim was to encourage people to return items on time so that others could borrow them.",
+      "In recent years, however, many libraries have abolished these fines.",
+      "They found that the charges discouraged poorer families from using the library at all, while doing little to speed up returns.",
+      "Since removing fines, several libraries have reported both more visitors and the return of long-overdue books."
+    ],
+    "explanation": "Sentences are numbered in the correct order.\n(1) introduces the topic with a full noun phrase and a time frame.\n(1→2) 'The aim' is the purpose of the fines.\n(2→3) 'however' marks a change, and 'these fines' refers back to sentence 1.\n(3→4) 'They found' gives the libraries' reason for abolishing fines.\n(4→5) 'Since removing fines' reports the results, the natural ending.\nTip: if two sentences both look like openers, choose the one with no pronouns and no contrast words."
+  }
+]

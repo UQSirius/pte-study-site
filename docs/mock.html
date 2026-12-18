@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock test — PTE Study Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="./">PTE Study Hub</a>
+  <nav>
+    <a href="./">Home</a>
+    <a href="practice.html">Practice</a>
+    <a href="mock.html" aria-current="page">Mock test</a>
+    <a href="notes.html">Question types</a>
+    <a href="templates.html">Templates</a>
+    <a href="drills.html">Drills</a>
+    <a href="tracker.html">Score tracker</a>
+  </nav>
+</div></header>
+<main>
+  <div id="intro">
+    <h1>Full mock test</h1>
+    <p class="lead">A complete test in the real order and timing, drawn from this site's question bank. Audio plays once, there is no going back, and answers are only revealed at the end.</p>
+    <div class="card">
+      <h3>What to expect</h3>
+      <div class="table-wrap"><table id="plan-table">
+        <thead><tr><th>Part</th><th>Questions</th><th>Timing</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <p class="small">About two hours. Question counts follow the usual range of the real test; Pearson varies them from test to test. Questions you have seen least in earlier mock tests are drawn first.</p>
+      <p class="small">Machine-marked questions are scored with the real test's rules (including negative marking). Speaking and writing are not machine-scored: you get your recordings, a form check and sample answers to compare against. No 10–90 score is estimated, because that would need Pearson's scoring models.</p>
+    </div>
+    <details class="card" open>
+      <summary>Audio and microphone settings</summary>
+      <div id="settings"></div>
+    </details>
+    <div class="row">
+      <button type="button" id="mic-check">Check microphone</button>
+      <span id="mic-status" class="small"></span>
+    </div>
+    <div class="row"><button type="button" class="primary" id="start">Start mock test</button></div>
+  </div>
+
+  <div id="test" hidden>
+    <div class="section-clock" id="section-clock"></div>
+    <p class="small" id="position"></p>
+    <div class="card" id="stage"></div>
+  </div>
+
+  <div id="report" hidden></div>
+</main>
+<footer><p class="small">Original practice material. Not affiliated with Pearson.</p></footer>
+<script type="module">
+import { TYPES, SECTIONS, loadItems, runItem, review, score, formCheck, h, micReady, micError, voicesReady, countdown } from "./js/engine.js";
+import { settingsForm } from "./js/settings-ui.js";
+
+// [type, count] in test order, by part. Reading and the non-SST listening
+// questions share one clock per part (seconds).
+const PARTS = [
+  { name: SECTIONS[0], clock: null, plan: [["pi", 1], ["ra", 6], ["rs", 10], ["di", 5], ["rl", 2], ["asq", 5], ["sgd", 2], ["rts", 2], ["swt", 2], ["we", 1]] },
+  { name: SECTIONS[1], clock: 30 * 60, plan: [["rwfib", 6], ["rmcm", 1], ["ro", 2], ["rfib", 5], ["rmcs", 1]] },
+  { name: SECTIONS[2], clock: 22 * 60, plan: [["sst", 1], ["lmcm", 1], ["lfib", 2], ["hcs", 1], ["lmcs", 1], ["smw", 1], ["hiw", 2], ["wfd", 3]] },
+];
+const NO_ANSWER = { blanks: [], chosen: [], order: [], clicked: [], text: "" };
+const USED_KEY = "pte-mock-used-v1";
+const used = JSON.parse(localStorage.getItem(USED_KEY) || "{}");
+
+document.getElementById("settings").append(settingsForm());
+const tbody = document.querySelector("#plan-table tbody");
+PARTS.forEach((part) => {
+  const timing = part.clock
+    ? `${part.clock / 60} min for the part${part.plan.some(([t]) => TYPES[t].write) ? ", plus 10 min per summary" : ""}`
+    : "each question timed separately";
+  tbody.append(h("tr", {}, h("td", {}, part.name),
+    h("td", {}, part.plan.map(([t, n]) => `${TYPES[t].name} ×${n}`).join(", ")), h("td", {}, timing)));
+});
+
+const micStatus = document.getElementById("mic-status");
+document.getElementById("mic-check").onclick = async () => {
+  micStatus.textContent = await micReady() ? "Microphone ready." : `No recording possible: ${micError}. Speaking questions will run on the timer only.`;
+};
+
+function draw(items, n) {
+  // Least-used first, random among equals.
+  return items.map((it) => [used[it.id] || 0, Math.random(), it]).sort((a, b) => a[0] - b[0] || a[1] - b[1])
+    .slice(0, n).map((x) => x[2]);
+}
+
+document.getElementById("start").onclick = async () => {
+  await micReady();
+  await voicesReady();
+  const banks = Object.fromEntries(await Promise.all(Object.keys(TYPES).map(async (t) => [t, await loadItems(t)])));
+  const parts = PARTS.map((part) => ({ ...part, questions: part.plan.flatMap(([t, n]) => draw(banks[t], n).map((item) => ({ type: t, item }))) }));
+  parts.flatMap((p) => p.questions).forEach(({ item }) => { used[item.id] = (used[item.id] || 0) + 1; });
+  localStorage.setItem(USED_KEY, JSON.stringify(used));
+
+  document.getElementById("intro").hidden = true;
+  document.getElementById("test").hidden = false;
+  const stage = document.getElementById("stage");
+  const clockEl = document.getElementById("section-clock");
+  const position = document.getElementById("position");
+  const total = parts.reduce((n, p) => n + p.questions.length, 0);
+  let index = 0;
+  const answers = [];
+
+  for (const part of parts) {
+    clockEl.textContent = part.name;
+    let sectionClock = null;
+    for (const q of part.questions) {
+      index += 1;
+      // The part clock starts at the first question it covers (after SST in listening).
+      if (part.clock && !TYPES[q.type].write && !sectionClock) {
+        sectionClock = countdown(clockEl, `${part.name} · time remaining`, part.clock);
+        sectionClock.done.then(() => { sectionClock.over = true; });
+      }
+      if (sectionClock && sectionClock.over) {
+        answers.push({ ...q, response: null });
+        continue;
+      }
+      position.textContent = `Question ${index} of ${total} · ${TYPES[q.type].name}`;
+      const response = await runItem(q.type, q.item, stage, { mode: "mock", abort: TYPES[q.type].write ? null : sectionClock?.done });
+      answers.push({ ...q, response });
+    }
+    sectionClock?.skip();
+  }
+  showReport(answers);
+};
+
+function showReport(answers) {
+  document.getElementById("test").hidden = true;
+  const report = document.getElementById("report");
+  report.hidden = false;
+  report.append(h("h1", {}, "Mock test results"),
+    h("p", { class: "lead" }, "Machine-marked questions use the real test's rules. Listen back to your speaking and compare your writing with the sample answers below."));
+
+  const byType = {};
+  answers.forEach((a) => {
+    const row = byType[a.type] = byType[a.type] || { score: 0, max: 0, count: 0, unanswered: 0, problems: 0 };
+    row.count += 1;
+    if (!a.response) row.unanswered += 1;
+    // An unreached question scores 0 out of its full value.
+    const r = score(a.type, a.item, a.response || NO_ANSWER);
+    if (r) { row.score += r.score; row.max += r.max; }
+    if (a.response && TYPES[a.type].words && formCheck(a.type, a.response.text).problems.length) row.problems += 1;
+  });
+  const rows = Object.entries(byType).map(([t, r]) => h("tr", {},
+    h("td", {}, SECTIONS[TYPES[t].section]), h("td", {}, TYPES[t].name), h("td", { class: "num" }, r.count),
+    h("td", { class: "num" }, r.max ? `${r.score} / ${r.max} (${Math.round((100 * r.score) / r.max)}%)`
+      : TYPES[t].words ? (r.problems ? `${r.problems} form problem(s)` : "form OK") : "self-review"),
+    h("td", { class: "num" }, r.unanswered || "")));
+  report.append(h("div", { class: "card table-wrap" }, h("table", {},
+    h("thead", {}, h("tr", {}, h("th", {}, "Part"), h("th", {}, "Task"), h("th", { class: "num" }, "Questions"),
+      h("th", { class: "num" }, "Result"), h("th", { class: "num" }, "Not reached"))),
+    h("tbody", {}, rows))));
+
+  report.append(h("h2", {}, "Question-by-question review"));
+  answers.forEach((a, i) => {
+    const r = a.response && score(a.type, a.item, a.response);
+    const label = `${i + 1}. ${TYPES[a.type].name} · ${a.item.topic}${r ? ` — ${r.score}/${r.max}` : a.response ? "" : " — not reached"}`;
+    const d = h("details", { class: "card" }, h("summary", {}, label));
+    d.addEventListener("toggle", () => {
+      if (d.open && d.children.length === 1) {
+        d.append(a.response ? review(a.type, a.item, a.response, { withQuestion: true })
+          : h("p", {}, h("a", { href: `practice.html?type=${a.type}&item=${a.item.id}` }, "Practise this question")));
+      }
+    });
+    report.append(d);
+  });
+  report.append(h("p", { class: "small" }, "Recordings are discarded when you leave this page. Log your estimate in the ",
+    h("a", { href: "tracker.html" }, "score tracker"), "."));
+}
+</script>
+</body>
+</html>

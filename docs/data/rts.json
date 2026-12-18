@@ -1,0 +1,72 @@
+[
+  {
+    "id": "rts-01",
+    "topic": "Assignment extension",
+    "situation": "You have been unwell for most of this week and have a doctor's certificate. You have already missed one lecture because of the illness. Your history essay, worth thirty per cent of the final grade, is due on Friday, but you have only completed about half of it. Your lecturer, Dr Morgan, holds office hours on Thursday afternoons. You decide to visit her. Explain your situation to Dr Morgan and ask for an extension.",
+    "sampleAnswer": "Hi Dr Morgan, thanks for seeing me. I'm in your Tuesday history class. Unfortunately, I've been quite sick for most of this week, and I have a doctor's certificate here. Because of that, I've only managed to finish about half of my essay, which is due on Friday. Would it be possible to have an extension until next Wednesday? I'm happy to send you the draft I have so far. Thank you so much for considering it.",
+    "explanation": "The listener is a lecturer, so the tone should be polite and respectful but not overly formal. A high-scoring response greets her, explains the problem with the evidence (the certificate), makes a specific request with a date, offers something in return, and thanks her. Avoid long apologies; one clear request with a reason scores better on appropriacy."
+  },
+  {
+    "id": "rts-02",
+    "topic": "Noisy neighbour",
+    "situation": "You live in a shared apartment building. For the past three nights, your neighbour has played loud music after midnight, and you have an important exam on Monday morning. You have tried earplugs, but they have not helped. You have never spoken to this neighbour before and would like to stay on good terms. You see them in the lift this evening. Speak to your neighbour about the problem.",
+    "sampleAnswer": "Hi, I don't think we've met. I'm Sam, from apartment twelve, just next door. Sorry to bring this up, but for the last few nights the music has been quite loud after midnight, and I can hear it clearly in my bedroom. I've got a big exam on Monday morning, so I really need to sleep. Would you mind keeping the volume down after eleven, at least until then? I'd really appreciate it. Thanks a lot.",
+    "explanation": "This is a stranger, so begin by introducing yourself, then raise the issue gently. State the facts without blaming, give your reason, and make a reasonable, specific request such as a time limit. Friendly phrases like 'Would you mind' and 'I'd really appreciate it' show good appropriacy. An aggressive or vague complaint would lose marks."
+  },
+  {
+    "id": "rts-03",
+    "topic": "Group project",
+    "situation": "You are working on a group project with three classmates. One member, Alex, has missed the last two meetings and has not sent their part of the report, which is due next week. Without Alex's section, the group cannot finish the report, and everyone's mark could suffer. The others have asked you to talk to Alex. You meet Alex in the library. Speak to Alex about the project.",
+    "sampleAnswer": "Hey Alex, have you got a minute? I wanted to check in about our project. We've missed you at the last two meetings, and we haven't received your section of the report yet. Is everything okay? The report is due next Thursday, so we'd need your part by Monday to put it all together. If you're stuck on something, we could go through it together tomorrow. Just let us know how we can help.",
+    "explanation": "Alex is a peer, so a casual but constructive tone works best. A strong answer shows concern before pressure ('Is everything okay?'), states the deadline clearly, gives a concrete earlier date, and offers help. This shows both the task purpose and social awareness, which the appropriacy criterion rewards."
+  },
+  {
+    "id": "rts-04",
+    "topic": "Wrong order",
+    "situation": "You ordered a blue winter jacket in size medium from an online shop. The parcel arrived today, but it contains a red jacket in size large. You need the jacket for a trip in ten days. You call the shop's customer service line. Explain the problem to the customer service officer and say what you would like them to do.",
+    "sampleAnswer": "Hello, I'm calling about an order I received today. My order number is four, five, two, eight. I ordered a blue winter jacket in size medium, but the parcel contains a red jacket in size large. I'm travelling in about ten days and I need the jacket for the trip. Could you please send the correct one by express post? I can return the red jacket straight away if you send me a return label. Thank you.",
+    "explanation": "Customer-service calls need clear, organised information: what you ordered, what arrived, why timing matters, and exactly what you want. Including an order number and offering to return the item makes the response realistic and efficient. Keep the tone polite and firm rather than angry."
+  },
+  {
+    "id": "rts-05",
+    "topic": "Job interview",
+    "situation": "You have a job interview scheduled for tomorrow at ten o'clock with a marketing company. This evening, you were told that your university exam has been moved to the same time. The exam cannot be changed, and you are still very keen on the job. You have the phone number of the recruiter, Ms Patel. Call Ms Patel, explain the situation and ask to reschedule.",
+    "sampleAnswer": "Good evening, Ms Patel. This is Jordan Lee. I have an interview with you tomorrow at ten for the marketing assistant role. I'm very sorry for the short notice, but I've just been told that my university exam has been moved to exactly the same time, and I'm not able to change it. I'm still very interested in the position. Would it be possible to move the interview to the afternoon, or to any time on Thursday? Thank you very much for your understanding.",
+    "explanation": "In a professional context, a formal and apologetic tone is appropriate. Identify yourself and the role, explain the conflict briefly, confirm your continued interest, and suggest specific alternative times. Ending with thanks for her understanding keeps the relationship positive. Avoid casual words such as 'hey' or 'no worries' here."
+  },
+  {
+    "id": "rts-06",
+    "topic": "Recommending a course",
+    "situation": "A friend from another university is deciding which elective to take next semester. Last year you took an elective called Introduction to Urban Design, and you found it very useful. The course was assessed mainly through a practical project rather than exams, and the workload was heavy towards the end. Your friend calls you to ask for your opinion. Tell your friend about the course and give your recommendation.",
+    "sampleAnswer": "Oh, I'd definitely recommend Introduction to Urban Design. I took it last year and it was one of my favourite subjects. The lecturer was really engaging, and instead of lots of exams, most of the marks came from a design project where we redesigned a real street in the city. It's a fair amount of work, especially near the end, but you learn practical skills you can actually use. If you're interested in cities at all, I think you'd really enjoy it.",
+    "explanation": "Talking to a friend calls for an informal, enthusiastic tone. A good response gives a clear recommendation, supports it with two or three specific reasons, mentions one honest drawback, and ends with personalised advice. Specific details, like the street design project, make the answer sound natural and informative."
+  },
+  {
+    "id": "rts-07",
+    "topic": "Accommodation repair",
+    "situation": "You rent a room in a student residence. The heater in your room stopped working three days ago, and the nights are now very cold. You reported it online, but nobody has replied. The temperature has been dropping to near freezing overnight, and you have been struggling to sleep and study. You go to the residence office and speak to the manager. Explain the problem and ask for it to be fixed.",
+    "sampleAnswer": "Hi, good morning. I'm in room two hundred and four in Block B. The heater in my room stopped working three days ago, and it's been really cold at night, especially this week. I reported it through the online form on Monday, but I haven't heard anything back yet. Could someone please come and look at it today or tomorrow? In the meantime, is there a portable heater I could borrow? Thanks for your help.",
+    "explanation": "Give the manager the facts they need: your room, the problem, how long it has lasted and what you have already done. Then make a clear request with a time frame and suggest a temporary solution. This shows practical problem-solving and stays polite while expressing urgency."
+  },
+  {
+    "id": "rts-08",
+    "topic": "Declining an invitation",
+    "situation": "Your manager, Mr Hughes, has invited you to join the team at a dinner on Saturday evening to celebrate the end of a big project. However, you have already promised to attend your cousin's wedding that evening. You do not want to seem uninterested in celebrating with your colleagues. You see Mr Hughes in the office. Thank him for the invitation and explain why you cannot attend.",
+    "sampleAnswer": "Hi Mr Hughes, thank you so much for the invitation to Saturday's dinner. It's a really nice way to celebrate the project. Unfortunately, I won't be able to make it, because my cousin is getting married that evening and I promised the family I'd be there. I'm really sorry to miss it. I hope everyone has a great night, and maybe we could organise a team lunch next week so I can celebrate with you all then.",
+    "explanation": "Declining a manager's invitation needs warmth and tact. Start with thanks, give a genuine reason, express regret and suggest an alternative. This balances politeness and honesty. A flat 'I can't come' would score low for appropriacy even with perfect pronunciation."
+  },
+  {
+    "id": "rts-09",
+    "topic": "Lost property",
+    "situation": "This morning you left your laptop bag on a bench in the university's main library after a study session. When you went back an hour later, it was gone. The bag contains your laptop and your student card. You need the laptop for an assignment due tomorrow. You go to the library's information desk. Explain what happened to the staff member and ask for help.",
+    "sampleAnswer": "Hello, I hope you can help me. I think I left my laptop bag on a bench on the second floor this morning, at about ten o'clock. I went back an hour later and it wasn't there anymore. It's a black backpack with a silver laptop and my student card inside. Has anyone handed it in? If not, could I leave my phone number so you can contact me if it turns up? Thank you.",
+    "explanation": "Describe the item, the time and the place precisely, because that is what staff need. Then ask a direct question and offer contact details as a follow-up. The tone should be polite and calm. Using specific descriptive details demonstrates a good range of language without making the answer too long."
+  },
+  {
+    "id": "rts-10",
+    "topic": "Volunteer coordination",
+    "situation": "You are organising volunteers for a beach clean-up this Sunday. The weather forecast now predicts heavy rain and strong winds on Sunday, but next Saturday looks clear. The meeting point and start time will stay the same, but some people may not be free on the new date. You need to tell the twenty volunteers about the change at the start of a short meeting. Speak to the volunteers about the new plan.",
+    "sampleAnswer": "Hi everyone, thanks for coming. I've got a quick update about the beach clean-up. The forecast for this Sunday now shows heavy rain and strong winds, so for safety reasons we've decided to move the event to next Saturday, when it's expected to be clear. The meeting point and start time stay the same: nine o'clock at the north car park. If you can't make the new date, please let me know by Wednesday. Thanks so much for your flexibility.",
+    "explanation": "Addressing a group requires clear, organised information: the change, the reason, what stays the same and what action people need to take. A friendly opening and closing keep the tone positive. This type of announcement tests whether you can deliver practical information in a confident, structured way within 40 seconds."
+  }
+]

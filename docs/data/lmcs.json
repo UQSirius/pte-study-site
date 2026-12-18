@@ -1,0 +1,147 @@
+[
+  {
+    "id": "lmcs-01",
+    "topic": "Glaciers",
+    "audio": "Mountain glaciers act like natural water towers for hundreds of millions of people. In winter, snow builds up on the upper slopes and slowly turns into ice. In summer, part of that ice melts and feeds rivers just when farms and cities need water most. Over the past century, however, most glaciers have been shrinking. In the short term, faster melting actually increases the amount of water in some rivers, which can give a false sense of security. But once a glacier becomes too small, summer flows begin to fall sharply. Scientists call this moment peak water. Several regions in Asia and South America may reach it within the next few decades, and planners there are now looking at new reservoirs and more efficient irrigation.",
+    "question": "What does the speaker mean by 'peak water'?",
+    "options": [
+      "The season when rivers flood most often",
+      "The moment when a glacier stops growing in winter",
+      "The highest level a reservoir can safely hold",
+      "The point after which glacier meltwater begins to decline"
+    ],
+    "answer": 3,
+    "explanation": "The speaker explains that melting first increases river flow, but 'once a glacier becomes too small, summer flows begin to fall sharply. Scientists call this moment peak water.' So it is the turning point after which meltwater declines. Flooding is not mentioned. Reservoirs come up only as a response. A glacier stopping its winter growth is not described. Tip: when a speaker says 'this is called' or 'scientists call this', the definition is in the sentence just before."
+  },
+  {
+    "id": "lmcs-02",
+    "topic": "Advertising",
+    "audio": "Children today see thousands of advertisements every year, many of them online and mixed with entertainment. A video game might include branded items, or a popular video creator might be paid to feature a toy. Research shows that young children, especially those under about eight, often cannot tell the difference between content and advertising. They tend to trust what they see and do not recognise that someone is trying to persuade them to buy something. For this reason, several countries restrict advertising aimed at children, particularly for foods high in sugar and fat. Critics of these rules say that parents, not governments, should decide what children watch. Supporters reply that it is unrealistic to expect parents to monitor every screen, and that the rules simply create a fairer balance.",
+    "question": "Why are some countries restricting advertising aimed at children?",
+    "options": [
+      "Because children watch less television than before",
+      "Because online advertising is more expensive than television",
+      "Because video creators refuse to promote toys",
+      "Because young children often cannot recognise advertising as persuasion",
+      "Because parents have asked for video games to be banned"
+    ],
+    "answer": 3,
+    "explanation": "The speaker links the restrictions directly to the finding that young children 'cannot tell the difference between content and advertising' and 'tend to trust what they see': 'For this reason, several countries restrict advertising'. Banning video games is never proposed. Advertising costs are not discussed. Creators being paid to feature toys is the opposite of refusing. Television viewing trends are not mentioned. Tip: 'for this reason' points back to the cause, which is the answer to a 'why' question."
+  },
+  {
+    "id": "lmcs-03",
+    "topic": "Student housing",
+    "audio": "Good morning, everyone. Before we begin today's session, I have a quick announcement from the accommodation office. As many of you know, demand for rooms on campus is always much higher than supply. Applications for next year's student residences open on Monday and close at the end of the month. Places are offered on a first come, first served basis, except for a small number of rooms reserved for students with disabilities or medical conditions. If you need one of those rooms, you should not use the online form. Instead, please book an appointment with the student support team, who will help you with the application and any documents required. And one more thing: deposits are not taken until you accept an offer, so please don't send any money with your application.",
+    "question": "What should a student who needs a reserved room do?",
+    "options": [
+      "Wait until the end of the month to apply",
+      "Arrange a meeting with the student support team",
+      "Submit the online form as early as possible",
+      "Send a deposit with the application"
+    ],
+    "answer": 1,
+    "explanation": "The speaker says students needing reserved rooms 'should not use the online form' and should 'book an appointment with the student support team'. Submitting the online form is what other students do, and is explicitly ruled out for this group. Sending a deposit is ruled out for everyone. Waiting until the end of the month contradicts 'first come, first served' and the closing date. Tip: announcements often contain an exception introduced by 'except' or 'instead'; questions frequently target it."
+  },
+  {
+    "id": "lmcs-04",
+    "topic": "Earthquake engineering",
+    "audio": "When we design buildings for earthquake zones, the goal is not to make them completely rigid. A very stiff building can crack when the ground shakes. Instead, engineers aim to let the structure move in a controlled way. Think of a tree bending in the wind rather than snapping. One method that follows this principle is base isolation. The building sits on flexible bearings, often made of layers of rubber and steel, which separate it from the ground. During an earthquake, the ground moves sideways but the bearings absorb much of that motion, so the building above shakes far less. Base isolation is expensive, so it is mostly used for hospitals, emergency centres and historic buildings that must remain usable after a disaster.",
+    "question": "According to the speaker, why is base isolation used mainly for certain types of building?",
+    "options": [
+      "Historic buildings cannot be strengthened in any other way",
+      "It is costly, so it is reserved for buildings that must keep functioning",
+      "It is required by law for every new hospital in the world",
+      "It makes buildings completely rigid",
+      "It only works on very tall structures"
+    ],
+    "answer": 1,
+    "explanation": "The final sentence gives both the reason and the building types: 'Base isolation is expensive, so it is mostly used for hospitals, emergency centres and historic buildings that must remain usable after a disaster.' Height is not mentioned. 'Completely rigid' is the opposite of the speaker's goal. The speaker does not claim historic buildings have no alternative, nor mention any law. Tip: extreme words such as 'only', 'any' and 'every' often mark distractors."
+  },
+  {
+    "id": "lmcs-05",
+    "topic": "Reading habits",
+    "audio": "A recent survey of several hundred university students asked how they read for their courses. Most said they now read primarily on screens, mainly because digital texts are cheaper and easier to carry. Yet when the same students were tested, those who read longer, complex texts on paper tended to recall the main argument more accurately than those who read on a screen. Interestingly, there was no difference for short, simple texts, such as news items or emails. The researchers suggest that people tend to skim when reading on screens, and that this habit is harmful mainly when a text requires careful attention. They do not recommend abandoning digital reading, but suggest printing or slowing down for the most demanding material.",
+    "question": "What did the researchers recommend?",
+    "options": [
+      "Universities should stop providing digital materials",
+      "Students should read short texts on paper only",
+      "Students should adapt their reading approach for difficult texts",
+      "Students should stop reading on screens altogether"
+    ],
+    "answer": 2,
+    "explanation": "The researchers 'do not recommend abandoning digital reading, but suggest printing or slowing down for the most demanding material', which means adapting the approach for difficult texts. Stopping screen reading is explicitly rejected. Short texts showed no difference, so paper is not needed for them. Universities are not mentioned in the recommendation. Tip: when a speaker says 'they do not recommend X, but …', the answer follows 'but'."
+  },
+  {
+    "id": "lmcs-06",
+    "topic": "Insect decline",
+    "audio": "Long-term studies in several countries suggest that the total mass of flying insects has fallen very substantially in many places in recent decades. One well-known piece of evidence comes from drivers, who remember having to clean insects off their windscreens far more often in the past. That is only anecdote, of course, but systematic trapping studies point in the same direction. The causes are probably multiple: loss of wild habitat, heavy pesticide use and climate change all play a part. This matters a great deal for ecosystems and for people, because insects pollinate many crops and form the base of food chains for birds, fish and bats. Researchers stress, however, that data are still limited for many regions, especially in the tropics.",
+    "question": "What is the speaker's view of the windscreen evidence?",
+    "options": [
+      "It is misleading and should be ignored",
+      "It is the main evidence from the tropics",
+      "It proves that insect numbers have collapsed",
+      "It is informal, but it agrees with more rigorous studies",
+      "It shows that pesticides are the only cause"
+    ],
+    "answer": 3,
+    "explanation": "The speaker calls the windscreen memory 'only anecdote' but adds that 'systematic trapping studies point in the same direction'. So it is informal yet consistent with rigorous research. 'Proves' is too strong for an anecdote. The speaker lists several causes, not only pesticides. The speaker does not say it should be ignored. The tropics are mentioned only as a region with limited data. Tip: watch for hedging such as 'only anecdote, of course, but'; the attitude sits in that contrast."
+  },
+  {
+    "id": "lmcs-07",
+    "topic": "Ancient medicine",
+    "audio": "Many plants used in traditional medicine have turned out to contain powerful compounds. One famous example is the bark of the willow tree, which people in ancient Egypt and Greece used to ease pain and fever. In the nineteenth century, chemists identified the active substance in willow bark and later modified it to reduce its side effects on the stomach. The result was aspirin, still one of the most widely used medicines in the world. Today, aspirin is used not only for pain but also, in low doses, to reduce the risk of heart attacks in some patients. This story is often told to show the value of traditional knowledge. But researchers point out that for every success, many other traditional remedies have been tested and shown to have no effect.",
+    "question": "What point does the speaker make in the final sentence?",
+    "options": [
+      "Willow bark should replace aspirin",
+      "Not all traditional remedies are effective when tested",
+      "Traditional remedies are generally more effective than modern drugs",
+      "Aspirin has many dangerous side effects",
+      "Ancient Greeks discovered aspirin"
+    ],
+    "answer": 1,
+    "explanation": "The final sentence balances the success story: 'for every success, many other traditional remedies have been tested and shown to have no effect.' So not all remedies work. The speaker never compares traditional remedies favourably with modern drugs in general. Aspirin was modified to reduce side effects, not described as dangerous. Replacing aspirin with willow bark is not suggested. The Greeks used willow bark; chemists later produced aspirin. Tip: a final 'but' often adds a balancing caution; questions about the speaker's point frequently target it."
+  },
+  {
+    "id": "lmcs-08",
+    "topic": "Open-plan offices",
+    "audio": "Open-plan offices became popular because they were expected to encourage communication and collaboration. Many companies removed walls and private offices, hoping that employees would talk more. However, a study that tracked workers using wearable sensors found something surprising. After two large companies moved to open-plan spaces, face-to-face interaction actually fell by about two thirds, while email and instant messaging increased. The researchers suggest that when people feel constantly observed, they create privacy in other ways, for example by wearing headphones and avoiding conversation. Some employees also reported feeling more distracted and less productive in the open space. The researchers conclude that office design alone cannot create collaboration, and that companies need to think about how people actually prefer to work.",
+    "question": "What was the unexpected finding of the study?",
+    "options": [
+      "Productivity doubled after the walls were removed",
+      "Workers in open-plan offices talked face to face much less",
+      "Employees preferred open-plan offices to private ones",
+      "Workers stopped using email completely"
+    ],
+    "answer": 1,
+    "explanation": "The speaker introduces the result as 'something surprising': face-to-face interaction 'fell by about two thirds'. Email increased rather than stopped. Productivity is not measured in the talk. Employee preferences are not reported, although the headphones example suggests discomfort. Tip: signals such as 'surprisingly', 'however' and 'actually' mark the finding that the question is most likely to test."
+  },
+  {
+    "id": "lmcs-09",
+    "topic": "Language extinction",
+    "audio": "There are around seven thousand languages spoken in the world today, but nearly half of them are considered endangered. Many have only a few elderly speakers, and children are no longer learning them at home. Once children stop learning a language, it can disappear within a generation or two. When a language disappears, we lose more than words. Languages contain knowledge about local plants, animals and landscapes, as well as stories and ways of thinking. Some communities are fighting back. In New Zealand, for example, Maori language nests were set up in the nineteen eighties, where young children are cared for entirely in Maori. Today, the number of young speakers has grown considerably, showing that decline can be reversed with community commitment.",
+    "question": "Why does the speaker mention New Zealand?",
+    "options": [
+      "To argue that only governments can save languages",
+      "To compare the number of languages in different countries",
+      "To show that language loss can be reversed",
+      "To give an example of a language that has already disappeared",
+      "To explain why children stop learning languages"
+    ],
+    "answer": 2,
+    "explanation": "New Zealand is introduced with 'Some communities are fighting back', and the example ends 'showing that decline can be reversed with community commitment'. The Maori language has not disappeared; it is growing. The reasons children stop learning are mentioned only generally. No country comparison is made. The speaker credits community commitment, not only governments. Tip: questions asking 'why does the speaker mention X' are about the function of an example; look at the sentence that introduces it and the one that concludes it."
+  },
+  {
+    "id": "lmcs-10",
+    "topic": "Food labelling",
+    "audio": "Several countries have introduced simple front-of-pack labels on food, such as traffic-light colours or a single letter grade. The idea is to help shoppers make healthier choices quickly, without reading detailed nutrition tables. Some labels show colours for individual nutrients, while others combine everything into one overall score. Evaluations in several countries suggest that these labels do shift purchases slightly towards healthier products. But the larger effect may be on manufacturers. Faced with a red label or a poor grade on their packaging, many companies have quietly changed their recipes, reducing salt, sugar or fat in products that millions of people buy every week. In this way, simple labels can improve the diets of whole populations, even among people who never look at them at all.",
+    "question": "According to the speaker, how can food labels benefit people who ignore them?",
+    "options": [
+      "By replacing nutrition tables completely",
+      "By encouraging manufacturers to reformulate their products",
+      "By banning unhealthy ingredients",
+      "By making healthy food cheaper"
+    ],
+    "answer": 1,
+    "explanation": "The speaker says the larger effect is on manufacturers, who 'quietly changed their recipes', so 'labels can improve diets even for people who never look at them'. Price is not mentioned. Labels supplement nutrition tables rather than replace them. No ban is described; companies changed recipes voluntarily to avoid poor grades. Tip: a 'how' question often matches a cause-and-effect chain; follow the chain to the final effect the question names."
+  }
+]

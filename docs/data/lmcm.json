@@ -1,0 +1,201 @@
+[
+  {
+    "id": "lmcm-01",
+    "topic": "Microplastics",
+    "audio": "Microplastics are pieces of plastic smaller than five millimetres, roughly the size of a grain of rice or less. Some are manufactured at that size, such as the tiny beads once used in face scrubs, but most come from larger items that break down over time. Car tyres release particles as they wear on the road, and synthetic clothes shed fibres every time they are washed. These particles have now been found almost everywhere scientists have looked, from deep ocean sediments to mountain snow and even human blood. What remains uncertain is how harmful they are. Laboratory studies show that high concentrations can damage the cells of small marine animals, but the concentrations used are often much higher than those found in nature. Researchers are therefore calling for better methods to measure exposure in real environments. Meanwhile, some countries have banned microbeads in cosmetics, and washing machine manufacturers are testing filters that capture fibres before they reach the sewers.",
+    "question": "Which of the following are mentioned as sources of microplastics?",
+    "options": [
+      "Deep ocean sediments",
+      "Melting mountain snow",
+      "Washing synthetic clothing",
+      "Wear on car tyres",
+      "Washing machine filters",
+      "Beads in some cosmetic products"
+    ],
+    "answers": [
+      2,
+      3,
+      5
+    ],
+    "explanation": "Sources are where microplastics come from: tyres 'release particles', synthetic clothes 'shed fibres', and beads were 'used in face scrubs'. Mountain snow and ocean sediments are places where microplastics have been found, not sources; this is the main trap. Washing machine filters are a solution being tested, which capture fibres. Remember the scoring: each correct option gains a point and each wrong option loses one, so selecting snow or sediments would cancel a correct answer. Tip: distinguish source, location and solution in your notes."
+  },
+  {
+    "id": "lmcm-02",
+    "topic": "Group work at university",
+    "audio": "Group assignments are a common part of university courses, and they are often unpopular. Students complain that some members do most of the work while others contribute very little, yet everyone receives the same mark. So why do lecturers keep using them, despite the complaints they receive every semester? First, employers consistently say they want graduates who can work in teams, negotiate and manage conflict. Group projects give students a chance to practise these skills before entering the workplace. Second, and just as important, larger projects allow students to tackle more complex problems than they could handle alone. To make group work fairer, many courses now include peer assessment, where students rate each other's contribution, and this rating adjusts individual marks. Some lecturers also ask groups to keep a shared log showing who completed each task. These changes do not remove all problems, but surveys suggest they reduce frustration considerably.",
+    "question": "According to the speaker, which measures are used to make group work fairer?",
+    "options": [
+      "Giving every member exactly the same mark",
+      "Students rating each other's contribution",
+      "Reducing the size of group projects",
+      "Allowing students to work alone if they prefer",
+      "Letting employers assess the projects",
+      "Keeping a record of who completed each task"
+    ],
+    "answers": [
+      1,
+      5
+    ],
+    "explanation": "The speaker names two fairness measures: 'peer assessment, where students rate each other's contribution', and 'a shared log showing who completed each task'. Working alone is never offered. Giving everyone the same mark is the original complaint, not a remedy. Employers are mentioned as wanting teamwork skills, not assessing projects. Smaller projects are not mentioned; in fact the speaker values larger projects. Tip: the question focuses on fairness measures, so ignore the reasons for group work even though they take up much of the talk."
+  },
+  {
+    "id": "lmcm-03",
+    "topic": "Deep-sea mining",
+    "audio": "On large areas of the deep ocean floor lie potato-sized lumps called nodules, rich in metals such as nickel, cobalt and manganese. These metals are in high demand for batteries in electric vehicles and for storing renewable energy. Several companies want to collect the nodules using machines that move across the sea floor. Supporters argue that this could reduce the need for mining on land, which often involves clearing forests and displacing communities. However, marine scientists have serious concerns. The deep sea is one of the least explored environments on Earth, and new species are discovered on almost every expedition. The nodules themselves take millions of years to form and provide the only hard surface for many animals to live on. Mining machines would also create clouds of sediment that could drift for long distances and smother life far from the mining site. Many scientists are therefore calling for a pause until more research has been done.",
+    "question": "What concerns do marine scientists raise about deep-sea mining?",
+    "options": [
+      "Mining on land is less damaging than deep-sea mining",
+      "Many deep-sea species are still unknown",
+      "Nodules provide habitat and form extremely slowly",
+      "The machines are too expensive to build",
+      "Sediment clouds could harm life beyond the mining area",
+      "The metals are not needed for batteries"
+    ],
+    "answers": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Scientists say the deep sea is 'one of the least explored environments' with new species found often, that nodules 'take millions of years to form and provide the only hard surface' for many animals, and that sediment clouds 'could drift for long distances and smother life far from the mining site'. The speaker says the metals are in high demand for batteries, so the claim that they are not needed is false. Land mining is described as damaging, but no one claims it is less damaging. Machine cost is not mentioned. Tip: separate the supporters' arguments from the scientists' concerns in your notes."
+  },
+  {
+    "id": "lmcm-04",
+    "topic": "Library design",
+    "audio": "University libraries have changed a great deal in the last twenty years. As more journals and books became available online, some people predicted that libraries would become empty. In fact, many are busier than ever, but they are used differently. Fewer shelves are needed for printed material, so space has been converted into group study rooms, quiet zones and areas with powerful computers for data analysis. Some libraries now stay open twenty-four hours during exam periods, and many have added cafés where students can take a break without leaving the building. Librarians have also changed their role. Rather than simply helping students find books, they teach skills such as evaluating online sources, managing references and understanding copyright. Printed collections still matter, particularly in the humanities, where older books may not be available digitally. Most libraries now store less frequently used items in off-site warehouses and deliver them on request within a day or two.",
+    "question": "Which changes in university libraries does the speaker describe?",
+    "options": [
+      "Shelf space has been turned into study areas",
+      "Libraries have become almost empty",
+      "Students must now pay to use computers",
+      "Libraries have stopped buying printed books",
+      "Librarians teach research skills such as evaluating sources",
+      "Less used items are stored off-site"
+    ],
+    "answers": [
+      0,
+      4,
+      5
+    ],
+    "explanation": "The speaker describes space 'converted into group study rooms, quiet zones' and computer areas, librarians teaching skills 'such as evaluating online sources', and items stored 'in off-site warehouses'. Printed collections 'still matter', so libraries have not stopped buying print. 'Empty' was a prediction that turned out wrong: libraries are 'busier than ever'. Payment for computers is never mentioned. Tip: be careful with predictions that the speaker then rejects; they are common distractors."
+  },
+  {
+    "id": "lmcm-05",
+    "topic": "Placebo effect",
+    "audio": "A placebo is a treatment with no active ingredient, such as a sugar pill. Yet patients who receive placebos in clinical trials often report real improvements, particularly for symptoms like pain, nausea and fatigue. Several factors seem to explain this, and researchers have studied them carefully over the past few decades. One is expectation: if people believe a treatment will help, the brain can release natural painkilling chemicals. Another is the experience of being cared for. Patients who spend time with a warm and attentive doctor tend to report better outcomes, even when the treatment is the same. Surprisingly, some studies have found that placebos can work even when patients are told openly that the pills contain nothing active. However, placebos do not shrink tumours or cure infections. Their effects are mainly on how people feel, not on the underlying disease, which is why they cannot replace proven medical treatment.",
+    "question": "According to the speaker, which statements about placebos are true?",
+    "options": [
+      "They should replace proven medical treatment",
+      "They mainly affect how people feel rather than the disease itself",
+      "They can cure bacterial infections",
+      "They can reduce symptoms such as pain",
+      "They may work even when patients know they are placebos",
+      "They only work if the doctor is unfriendly"
+    ],
+    "answers": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "The speaker says patients report improvements in 'pain, nausea and fatigue', that placebos 'can work even when patients are told openly', and that 'their effects are mainly on how people feel, not on the underlying disease'. Placebos 'do not … cure infections'. A warm doctor improves outcomes, the opposite of unfriendly. The speaker states they 'cannot replace proven medical treatment'. Tip: in multiple-answer questions, negative statements in the talk ('do not', 'cannot') usually eliminate distractors."
+  },
+  {
+    "id": "lmcm-06",
+    "topic": "Wildlife corridors",
+    "audio": "When roads, farms and towns divide natural areas, animals can become trapped in small patches of habitat. Small, isolated populations are more vulnerable. They have fewer mates to choose from, which reduces genetic diversity, and a single fire or disease outbreak can wipe them out. One solution is the wildlife corridor, a strip of habitat that links separate areas. Corridors can be as simple as a line of trees along a river, or as ambitious as bridges covered in vegetation that cross busy highways. In Canada, crossings built over a major highway through a national park have been used by bears, wolves and deer hundreds of thousands of times, and collisions between vehicles and large animals have fallen by more than eighty percent. The crossings were expensive, but the savings from fewer accidents are expected to repay the cost over time. Corridors are not a complete answer, however. They work best when the areas they connect are themselves large and well protected.",
+    "question": "What problems of isolated animal populations does the speaker mention?",
+    "options": [
+      "Too many predators in small areas",
+      "Reduced genetic diversity",
+      "Fewer potential mates",
+      "Increased collisions with vehicles on bridges",
+      "Overcrowding in national parks",
+      "Vulnerability to a single disaster such as fire"
+    ],
+    "answers": [
+      1,
+      2,
+      5
+    ],
+    "explanation": "Isolated populations have 'fewer mates to choose from, which reduces genetic diversity', and 'a single fire or disease outbreak can wipe them out'. Predators are not mentioned as a problem. Collisions fell after the crossings were built, and they relate to roads, not bridges. Overcrowding in parks is not discussed. Tip: when one sentence gives a cause and its consequence, such as fewer mates and lower diversity, both can be separate correct options."
+  },
+  {
+    "id": "lmcm-07",
+    "topic": "Ageing populations",
+    "audio": "In many countries, people are living longer and having fewer children. As a result, the share of the population over sixty-five is rising quickly. This trend is already well advanced in Japan and much of Europe, and it is beginning in many middle-income countries as well. It creates real challenges. Pension systems in most countries were designed many decades ago, at a time when there were many workers for every retiree, and that ratio is now falling. Health care costs also rise, because older people are more likely to have long-term conditions. Governments are responding in several ways. Some are gradually raising the retirement age. Others are encouraging immigration of working-age people, or offering support to parents, such as subsidised childcare, in the hope of raising birth rates. It is worth remembering, though, that older people also contribute a great deal, through volunteering, caring for grandchildren and, increasingly, continuing in paid work.",
+    "question": "Which government responses to ageing populations are mentioned?",
+    "options": [
+      "Reducing health care spending for older people",
+      "Supporting parents with childcare",
+      "Closing pension systems",
+      "Raising the retirement age",
+      "Banning volunteer work",
+      "Encouraging immigration of working-age people"
+    ],
+    "answers": [
+      1,
+      3,
+      5
+    ],
+    "explanation": "The speaker lists raising the retirement age, encouraging immigration of working-age people, and subsidised childcare for parents. Health care costs are said to rise, but cutting spending is not proposed. Volunteering is mentioned as a contribution of older people, not something banned. Pension systems are under pressure, but closing them is not mentioned. Tip: lists introduced by 'governments are responding in several ways' usually contain the answers; note each item as a short keyword."
+  },
+  {
+    "id": "lmcm-08",
+    "topic": "Citizen science",
+    "audio": "Citizen science projects invite members of the public to take part in scientific research. Volunteers might count birds in their gardens, photograph plants, or classify images of distant galaxies on their computers. The scale of these projects can be truly impressive: some projects have hundreds of thousands of participants and have produced data sets that professional scientists could never collect alone. Many projects now run through smartphone apps, which make it easy to upload photographs and locations. Citizen science has led to real discoveries, including new types of galaxies and early warnings of invasive species. Critics sometimes question the quality of volunteer data. In response, projects use careful training, simple and clear tasks, and statistical methods that compare results from many volunteers to filter out mistakes. There are benefits for the participants too. Surveys show that volunteers often gain a deeper understanding of science and feel more connected to their local environment.",
+    "question": "How do citizen science projects address concerns about data quality?",
+    "options": [
+      "By designing simple, clear tasks",
+      "By paying volunteers for accurate results",
+      "By limiting projects to small numbers of participants",
+      "By allowing only professional scientists to classify images",
+      "By comparing results from many volunteers",
+      "By training volunteers"
+    ],
+    "answers": [
+      0,
+      4,
+      5
+    ],
+    "explanation": "The speaker says projects use 'careful training, simple and clear tasks, and statistical methods that compare results from many volunteers'. Payment is never mentioned. Volunteers, not only professionals, classify images. Projects are praised for their large scale, so limiting participants contradicts the talk. Tip: 'in response' after a criticism introduces the solutions, which are the answers to a 'how do they address' question."
+  },
+  {
+    "id": "lmcm-09",
+    "topic": "Fermentation",
+    "audio": "Fermentation is one of the oldest food technologies known to humans. Long before refrigeration, people discovered that microorganisms such as bacteria and yeast could transform foods and make them last longer. Milk became yoghurt and cheese, cabbage became sauerkraut or kimchi, and grains became bread and beer. During fermentation, microbes consume sugars and produce acids, gases or alcohol. The acid in turn prevents harmful bacteria from growing, which is why fermented foods keep well. Fermentation can also make nutrients easier to absorb and create new flavours. Different cultures developed their own fermented foods, so the variety found around the world is enormous. Today there is great interest in the possible health benefits of fermented foods for the gut. Some studies suggest that eating them regularly increases the variety of bacteria in the digestive system, although researchers caution that many claims made on product labels go far beyond the current evidence.",
+    "question": "According to the speaker, what are the effects of fermentation on food?",
+    "options": [
+      "It always cures digestive problems",
+      "It removes all sugars from food",
+      "It makes food unsafe without refrigeration",
+      "It can create new flavours",
+      "It can make nutrients easier to absorb",
+      "It helps food last longer"
+    ],
+    "answers": [
+      3,
+      4,
+      5
+    ],
+    "explanation": "The speaker says fermentation makes foods 'last longer', and can 'make nutrients easier to absorb and create new flavours'. Microbes consume sugars, but the talk never says all sugars are removed. Fermented foods keep well because acid prevents harmful bacteria, so they are not unsafe. 'Always cures' is far stronger than the cautious health claims, which the speaker says go beyond the evidence. Tip: absolute words such as 'all' and 'always' rarely match a careful academic speaker."
+  },
+  {
+    "id": "lmcm-10",
+    "topic": "Procrastination",
+    "audio": "Most students procrastinate at some point, delaying tasks they know they should start. It is tempting to see this as laziness or poor time management, but psychologists increasingly describe it as a problem of managing emotions. When a task feels boring, difficult or threatening, putting it off brings immediate relief from those unpleasant feelings. The cost, of course, comes later, in stress and lower quality work. In other words, the problem is not that students cannot organise their time, but that they want to escape a bad feeling. Understanding this suggests different strategies. Breaking a large task into very small first steps makes it feel less threatening. Some students find it useful to work for a fixed short period, such as twenty-five minutes, followed by a break. Being kind to yourself after procrastinating also helps; studies show that students who forgave themselves for delaying study for one exam procrastinated less before the next.",
+    "question": "Which strategies for reducing procrastination does the speaker mention?",
+    "options": [
+      "Dividing a task into small first steps",
+      "Studying without any breaks until the task is done",
+      "Criticising yourself strongly after delaying",
+      "Forgiving yourself for past procrastination",
+      "Avoiding difficult subjects altogether",
+      "Working in short fixed periods with breaks"
+    ],
+    "answers": [
+      0,
+      3,
+      5
+    ],
+    "explanation": "The speaker recommends 'breaking a large task into very small first steps', working 'for a fixed short period … followed by a break', and 'being kind to yourself', with evidence that forgiving yourself reduces later procrastination. Studying without breaks contradicts the second strategy. Strong self-criticism is the opposite of self-forgiveness. Avoiding difficult subjects is not suggested; avoidance is the problem itself. Tip: opposites of correct strategies are common distractors, so listen for the speaker's direction, kind or harsh, with or without breaks."
+  }
+]

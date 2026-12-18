@@ -7,6 +7,10 @@
   --text-secondary: #666666;
   --grid: #ececea;
   --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --cat-0: #257de0; --cat-1: #f47230; --cat-2: #00b894; --cat-3: #f2a600;
+  --cat-4: #ee7fac; --cat-5: #008a17; --cat-6: #6a4ce2; --cat-7: #ec4647;
   --accent: #257de0;
   --good: #008a17;
   --bad: #c8322b;
@@ -22,6 +26,10 @@
     --text-secondary: #9c9c9c;
     --grid: #2a2a2a;
     --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --cat-0: #338ced; --cat-1: #e76624; --cat-2: #00a888; --cat-3: #d28e05;
+    --cat-4: #e24d8b; --cat-5: #0aac23; --cat-6: #9887ef; --cat-7: #eb6263;
     --accent: #338ced;
     --good: #0aac23;
     --bad: #ef5b52;
@@ -163,3 +171,55 @@ mark { background: var(--mark-bg); color: inherit; }
 .tooltip[hidden] { display: none; }
 
 footer { max-width: 960px; margin: 0 auto; padding: 0 20px 32px; }
+
+/* practice engine */
+.instructions { font-weight: 600; }
+.status-box { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; min-height: 2.2em; margin: 8px 0; }
+.status-box .row { margin: 0; }
+.phase { font-variant-numeric: tabular-nums; }
+.passage p { margin: 0 0 10px; }
+.passage.big { font-size: 1.12rem; line-height: 1.7; }
+.passage select.blank, .passage input.blank { margin: 0 2px; padding: 1px 4px; }
+.question { font-weight: 600; }
+.choices { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
+label.choice { flex-direction: row; align-items: flex-start; gap: 8px; font-size: 1rem; color: var(--text-primary); }
+label.choice input { margin-top: 5px; }
+.answer-box { min-height: 220px; }
+.answer-line { width: 100%; }
+ol.reorder { padding-left: 24px; }
+ol.reorder li { margin: 6px 0; }
+ol.reorder li { display: list-item; }
+.ro-text { display: inline; }
+.ro-buttons { display: inline-flex; gap: 4px; margin-left: 8px; vertical-align: middle; }
+.ro-buttons button { padding: 0 8px; }
+.hiw-word { cursor: pointer; border-radius: 3px; padding: 0 1px; }
+.hiw-word.on { background: var(--mark-bg); outline: 1px solid var(--text-secondary); }
+.di-figure { margin: 8px 0; }
+.di-figure figcaption { font-weight: 600; margin-bottom: 6px; }
+.di-figure svg { width: 100%; max-width: 680px; height: auto; display: block; }
+.di-figure .gridline { stroke: var(--grid); }
+.di-figure .chart-text { fill: var(--text-secondary); font-size: 12px; }
+.di-figure .chart-line { fill: none; stroke-width: 2; }
+.di-figure .chart-dot { stroke: var(--surface-1); stroke-width: 2; }
+.di-figure .pie-slice { stroke: var(--surface-1); stroke-width: 2; }
+ol.process { counter-reset: step; list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+ol.process li { border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; background: var(--bg); }
+ol.process li:not(:last-child)::after { content: " →"; color: var(--text-secondary); }
+.review { border-top: 1px solid var(--border); margin-top: 16px; padding-top: 12px; }
+.score-line { font-size: 1.15rem; }
+.opt-right { color: var(--good); font-weight: 600; }
+.opt-wrong { color: var(--bad); text-decoration: line-through; }
+ul.options-review { list-style: none; padding-left: 0; }
+ul.options-review li { margin: 4px 0; }
+.explanation { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; margin-top: 12px; }
+.explanation h3 { margin-top: 0; }
+details { margin: 8px 0; }
+summary { cursor: pointer; color: var(--text-secondary); }
+.item-picker { display: flex; flex-wrap: wrap; gap: 6px; }
+.item-picker button.done-good { border-color: var(--good); }
+.item-picker button.done-bad { border-color: var(--bad); }
+.item-picker button[aria-current="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.type-list a { display: flex; justify-content: space-between; text-decoration: none; color: var(--text-primary); padding: 6px 0; border-bottom: 1px solid var(--border); }
+.type-list a:last-child { border-bottom: 0; }
+.progress { color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.section-clock { position: sticky; top: 0; background: var(--surface-1); border-bottom: 1px solid var(--border); padding: 6px 0; z-index: 2; font-weight: 600; font-variant-numeric: tabular-nums; }
