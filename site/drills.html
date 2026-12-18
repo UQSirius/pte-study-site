@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drills — PTE Study Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="./">PTE Study Hub</a>
+  <nav>
+    <a href="./">Home</a>
+    <a href="notes.html">Question types</a>
+    <a href="templates.html">Templates</a>
+    <a href="drills.html" aria-current="page">Drills</a>
+    <a href="tracker.html">Score tracker</a>
+  </nav>
+</div></header>
+<main>
+  <h1>Drills</h1>
+  <p class="lead">Practise under exam timing. Nothing here is recorded or uploaded.</p>
+
+  <h2 id="timer">Exam timer</h2>
+  <div class="card">
+    <div class="row">
+      <label>Task
+        <select id="timer-task"></select>
+      </label>
+      <button type="button" class="primary" id="timer-start">Start</button>
+      <button type="button" id="timer-skip">Skip phase</button>
+      <button type="button" id="timer-stop">Stop</button>
+    </div>
+    <div class="phase" id="timer-phase">Ready</div>
+    <div class="clock" id="timer-clock">0:00</div>
+    <p class="small">A short beep marks the start of each phase, like the tone before recording in the test. Speak to a phone recorder alongside to review your answers.</p>
+  </div>
+
+  <h2 id="counter">Word counter</h2>
+  <div class="card">
+    <div class="row">
+      <label>Task
+        <select id="counter-task">
+          <option value="swt">Summarize Written Text (one sentence, 5–75)</option>
+          <option value="we">Write Essay (200–300)</option>
+          <option value="sst">Summarize Spoken Text (50–70)</option>
+        </select>
+      </label>
+      <button type="button" id="counter-timer">Start writing timer</button>
+      <span class="clock" id="counter-clock" style="font-size:1.4rem;margin:0"></span>
+    </div>
+    <textarea id="counter-text" placeholder="Type or paste your answer here" spellcheck="false"></textarea>
+    <p id="counter-result" aria-live="polite"></p>
+    <p class="small">Spellcheck is off on purpose: the test editor has none.</p>
+  </div>
+
+  <h2 id="wfd">Dictation checker</h2>
+  <div class="card">
+    <p class="small">For Write from Dictation and Repeat Sentence practice. Paste a sentence from your practice material, hide it, play it with your browser's voice, then type what you heard and check. Scoring follows the test: one point per reference word you wrote correctly.</p>
+    <label style="display:flex">Reference sentence
+      <input type="text" id="wfd-ref" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="row">
+      <button type="button" id="wfd-hide">Hide sentence</button>
+      <button type="button" id="wfd-play">Play once</button>
+      <label>Voice
+        <select id="wfd-voice"></select>
+      </label>
+      <label>Speed
+        <select id="wfd-rate">
+          <option value="0.85">Slow</option>
+          <option value="1" selected>Normal</option>
+          <option value="1.1">Fast</option>
+        </select>
+      </label>
+    </div>
+    <label style="display:flex">Your answer
+      <input type="text" id="wfd-answer" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="row"><button type="button" class="primary" id="wfd-check">Check</button></div>
+    <div id="wfd-result" aria-live="polite"></div>
+  </div>
+</main>
+<footer><p class="small">Unofficial study tools. Not affiliated with Pearson.</p></footer>
+<script src="drills.js"></script>
+</body>
+</html>

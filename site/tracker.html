@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Score tracker — PTE Study Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="./">PTE Study Hub</a>
+  <nav>
+    <a href="./">Home</a>
+    <a href="notes.html">Question types</a>
+    <a href="templates.html">Templates</a>
+    <a href="drills.html">Drills</a>
+    <a href="tracker.html" aria-current="page">Score tracker</a>
+  </nav>
+</div></header>
+<main>
+  <h1>Score tracker</h1>
+  <p class="lead">Your entries are saved only in this browser on this device. Use Export to keep a backup or move them to another device.</p>
+
+  <h2>Add a result</h2>
+  <form class="card" id="entry-form">
+    <div class="row">
+      <label>Date <input type="date" name="date" required></label>
+      <label>Source
+        <select name="source">
+          <option>Mock test</option>
+          <option>Practice set</option>
+          <option>Official test</option>
+        </select>
+      </label>
+      <label>Overall <input type="number" name="overall" min="10" max="90" required style="width:5.5em"></label>
+      <label>Speaking <input type="number" name="speaking" min="10" max="90" style="width:5.5em"></label>
+      <label>Writing <input type="number" name="writing" min="10" max="90" style="width:5.5em"></label>
+      <label>Reading <input type="number" name="reading" min="10" max="90" style="width:5.5em"></label>
+      <label>Listening <input type="number" name="listening" min="10" max="90" style="width:5.5em"></label>
+    </div>
+    <div class="row">
+      <label style="flex:1">Notes <input type="text" name="notes" placeholder="e.g. RS fluency weak, WFD 80%"></label>
+      <button type="submit" class="primary">Add</button>
+    </div>
+  </form>
+
+  <h2>Trend</h2>
+  <div class="card">
+    <div class="row">
+      <label>Score
+        <select id="metric">
+          <option value="overall">Overall</option>
+          <option value="speaking">Speaking</option>
+          <option value="writing">Writing</option>
+          <option value="reading">Reading</option>
+          <option value="listening">Listening</option>
+        </select>
+      </label>
+      <label>Target <input type="number" id="target" min="10" max="90" style="width:5.5em"></label>
+    </div>
+    <div class="chart" id="chart"></div>
+    <p class="small" id="chart-empty">Add at least one result to see the trend.</p>
+  </div>
+
+  <h2>All results</h2>
+  <div class="card table-wrap">
+    <table>
+      <thead><tr>
+        <th>Date</th><th>Source</th><th class="num">Overall</th><th class="num">S</th><th class="num">W</th><th class="num">R</th><th class="num">L</th><th>Notes</th><th></th>
+      </tr></thead>
+      <tbody id="entries"></tbody>
+    </table>
+    <div class="row">
+      <button type="button" id="export">Export JSON</button>
+      <label>Import JSON <input type="file" id="import" accept="application/json"></label>
+    </div>
+  </div>
+</main>
+<footer><p class="small">Unofficial study tools. Not affiliated with Pearson.</p></footer>
+<script src="tracker.js"></script>
+</body>
+</html>
