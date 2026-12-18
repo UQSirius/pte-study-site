@@ -129,7 +129,7 @@ In conclusion, [issue] is mainly caused by [cause 1] and [cause 2], but measures
 <script>
 document.querySelectorAll("[data-copy]").forEach(function (button) {
   button.addEventListener("click", function () {
-    // The site is served over plain http, where navigator.clipboard is unavailable.
+    // execCommand works on both http and https; navigator.clipboard needs https.
     var range = document.createRange();
     range.selectNodeContents(button.nextElementSibling);
     var selection = window.getSelection();
